@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ben and Robo: A Day in My Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <link rel="stylesheet" href="hark-charts.css" />
+    <style>
+      .x-player { display: grid; gap: 16px; }
+      .x-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+      .x-progress { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; flex: 1 1 220px; }
+      .x-progress span { height: 8px; border-radius: var(--r-pill); background: var(--fill-tertiary); transition: background var(--dur-quick) ease; }
+      .x-progress span.is-done { background: var(--fill-system-green); }
+      .x-progress span.is-now { background: var(--fill-primary); }
+      .x-stars { font: var(--type-label); display: inline-flex; gap: 6px; align-items: center; }
+      .x-stars b { font-weight: var(--weight-bold); }
+      /* stage */
+      .x-screen { position: relative; color-scheme: light; color: var(--text-primary); }
+      .x-stage { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-l); overflow: hidden; border: 1px solid var(--stroke-primary); background: var(--fill-tertiary); container-type: inline-size; isolation: isolate; }
+      .x-copy { position: absolute; right: 8px; bottom: 6px; z-index: 6; pointer-events: none; padding: 2px 8px; border-radius: var(--r-pill); background: color-mix(in srgb, var(--fill-primary-on) 68%, transparent); font: var(--type-caption); color: var(--text-primary); }
+      .x-shot { position: absolute; inset: 0; opacity: 0; transition: opacity 0.8s ease; }
+      .x-shot.is-on { opacity: 1; z-index: 1; }
+      .x-kb { position: absolute; inset: 0; animation: 22s ease-in-out infinite alternate; will-change: transform; }
+      .x-kb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+      .x-kb1 { animation-name: x-kb1; transform-origin: 20% 30%; }
+      .x-kb2 { animation-name: x-kb2; transform-origin: 80% 40%; }
+      .x-kb3 { animation-name: x-kb3; transform-origin: 50% 60%; }
+      .x-kb4 { animation-name: x-kb4; transform-origin: 30% 70%; }
+      .x-kb5 { animation-name: x-kb5; transform-origin: 70% 30%; }
+      .x-kb6 { animation-name: x-kb6; transform-origin: 50% 30%; }
+      .x-kb7 { animation-name: x-kb7; transform-origin: 75% 45%; }
+      @keyframes x-kb1 { from { transform: scale(1.02) translate(0, 0); } to { transform: scale(1.14) translate(2%, 1%); } }
+      @keyframes x-kb2 { from { transform: scale(1.14) translate(-2%, 0); } to { transform: scale(1.03) translate(1%, 1%); } }
+      @keyframes x-kb3 { from { transform: scale(1.04) translate(-2%, 1%); } to { transform: scale(1.12) translate(2%, -1%); } }
+      @keyframes x-kb4 { from { transform: scale(1.12) translate(2%, -1%); } to { transform: scale(1.03) translate(-2%, 1%); } }
+      @keyframes x-kb5 { from { transform: scale(1.03) translate(1%, -1%); } to { transform: scale(1.13) translate(-2%, 1%); } }
+      @keyframes x-kb6 { from { transform: scale(1.1) translate(0, 1%); } to { transform: scale(1.02) translate(0, -1%); } }
+      @keyframes x-kb7 { from { transform: scale(1.02); } to { transform: scale(1.08) translate(-1%, 0); } }
+      /* overlays: sun rays, sparkles, stars */
+      .x-fx { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+      .x-fx--sun::before { content: ""; position: absolute; width: 90%; aspect-ratio: 1; top: -45%; right: -30%; border-radius: 50%; background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--hero-text) 30%, transparent) 0deg 6deg, transparent 6deg 18deg); -webkit-mask: radial-gradient(closest-side, #000, transparent); mask: radial-gradient(closest-side, #000, transparent); mix-blend-mode: screen; opacity: 0.5; animation: x-spin 60s linear infinite; }
+      .x-fx i { position: absolute; width: var(--s, 8px); height: var(--s, 8px); background: var(--hero-text); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); opacity: 0; animation: x-twinkle 4s ease-in-out infinite; mix-blend-mode: screen; }
+      .x-fx--sun i { animation-name: x-float; }
+      .x-fx--stars { inset: 2% 23% 60% 29%; }
+      @keyframes x-spin { to { transform: rotate(360deg); } }
+      @keyframes x-twinkle { 0%, 100% { opacity: 0.1; transform: scale(0.6); } 50% { opacity: 0.95; transform: scale(1); } }
+      @keyframes x-float { 0% { opacity: 0; transform: translateY(10px) scale(0.5); } 40% { opacity: 0.8; } 100% { opacity: 0; transform: translateY(-30px) scale(1); } }
+      /* chalkboard text on scene 7 */
+      .x-chalk { position: absolute; left: 65.5%; top: 23%; width: 25%; height: 46%; display: flex; flex-direction: column; justify-content: center; gap: 0.4em; transform: perspective(900px) rotateY(-20deg); transform-origin: left center; color: var(--hero-text); font-family: "Chalkduster", "Chalkboard SE", "Chalkboard", "Comic Sans MS", "Segoe Print", cursive; font-size: 18px; font-size: 2.1cqw; line-height: 1.35; text-shadow: 0 0 1px var(--hero-text), 0 0 6px color-mix(in srgb, var(--hero-text) 35%, transparent); opacity: 0.95; }
+      .x-chalk p { margin: 0; }
+      .x-chalk u { text-decoration: underline wavy var(--fill-system-orange) 2px; text-underline-offset: 4px; }
+      .x-chalk.is-writing { animation: x-write 1.4s var(--ease-out) both; }
+      @keyframes x-write { from { clip-path: inset(0 100% 0 0); opacity: 0.3; } to { clip-path: inset(0 0 0 0); opacity: 0.95; } }
+      /* badges */
+      .x-day, .x-clock { position: absolute; top: 12px; z-index: 3; margin: 0; display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: var(--r-pill); background: color-mix(in srgb, var(--fill-primary-on) 68%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); font: var(--type-label); color: var(--text-primary); }
+      .x-day { left: 12px; }
+      .x-day small { color: var(--text-secondary); font: var(--type-caption); }
+      .x-clock { right: 12px; padding: 4px 12px 4px 4px; }
+      .x-clock svg { width: 36px; height: 36px; display: block; }
+      .x-face { fill: var(--fill-primary-on); stroke: var(--text-primary); stroke-width: 2; }
+      .x-tick { stroke: var(--text-secondary); stroke-width: 1.5; stroke-linecap: round; }
+      .x-hand { stroke: var(--text-primary); stroke-linecap: round; transform-origin: 20px 20px; transition: transform 0.8s var(--ease-out); }
+      /* cover */
+      .x-cover { position: absolute; inset: 0; z-index: 5; transition: opacity 0.6s ease, visibility 0.6s; }
+      .x-cover.is-gone { opacity: 0; visibility: hidden; }
+      .x-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .x-cover::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, color-mix(in srgb, var(--hero-surface) 85%, transparent)); }
+      .x-cover__copy { position: absolute; left: 50%; bottom: 5%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); z-index: 1; display: grid; justify-items: center; gap: 8px; padding: 14px 24px; border-radius: var(--r-l); background-color: var(--hero-surface); text-align: center; color: var(--hero-text); }
+      .x-cover__copy h3 { font: var(--type-title); margin: 0; text-shadow: 0 2px 12px var(--hero-surface); }
+      .x-cover__copy p { font: var(--type-label); margin: 0; color: var(--hero-text-muted); }
+      .x-bigplay { width: 80px; height: 80px; border-radius: 50%; border: 0; display: grid; place-items: center; background: var(--fill-primary-on); color: var(--text-primary); font-size: 30px; cursor: pointer; box-shadow: var(--hark-shadow); animation: x-breathe 2.4s ease-in-out infinite; }
+      .x-bigplay span { margin-left: 6px; }
+      @keyframes x-breathe { 50% { transform: scale(1.07); } }
+      /* speaker badge and speech bubble */
+      .x-speak { position: absolute; left: 16px; right: 16px; bottom: 16px; z-index: 4; display: flex; align-items: flex-end; gap: 14px; pointer-events: none; }
+      .x-ava { flex: none; position: relative; display: grid; justify-items: center; gap: 6px; }
+      .x-ava__pic { position: relative; width: 76px; height: 76px; border-radius: 50%; overflow: hidden; border: 3px solid var(--fill-primary-on); box-shadow: var(--hark-shadow); background: var(--fill-tertiary); }
+      .x-ava__pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity var(--dur-quick) ease; }
+      .x-ava__pic img.is-on { opacity: 1; }
+      .x-who { padding: 2px 10px; border-radius: var(--r-pill); background: var(--fill-primary); color: var(--text-primary-on); font: var(--type-tag); }
+      .x-wave { position: absolute; top: 0; right: -8px; display: flex; align-items: center; gap: 2px; height: 22px; padding: 0 5px; border-radius: var(--r-pill); background: var(--fill-primary); opacity: 0; transition: opacity var(--dur-quick) ease; }
+      .x-wave i { width: 3px; height: 12px; border-radius: 2px; background: var(--text-primary-on); transform: scaleY(0.3); }
+      .is-talking .x-wave { opacity: 1; }
+      .is-talking .x-wave i { animation: x-wave 0.7s ease-in-out infinite; }
+      .is-talking .x-wave i:nth-child(2) { animation-delay: -0.25s; }
+      .is-talking .x-wave i:nth-child(3) { animation-delay: -0.5s; }
+      .is-talking .x-wave i:nth-child(4) { animation-delay: -0.1s; }
+      .is-talking .x-ava__pic { animation: x-pulse 0.9s ease-in-out infinite; }
+      @keyframes x-wave { 50% { transform: scaleY(1); } }
+      @keyframes x-pulse { 0%, 100% { transform: translateY(0) scale(1); box-shadow: var(--hark-shadow), 0 0 0 0 color-mix(in srgb, var(--fill-primary-on) 70%, transparent); } 50% { transform: translateY(-4px) scale(1.05); box-shadow: var(--hark-shadow), 0 0 0 8px transparent; } }
+      .x-sub { position: relative; flex: 0 1 auto; max-width: 68%; margin-bottom: 30px; padding: 14px 18px; border-radius: var(--r-l); background: var(--fill-primary-on); border: 2px solid var(--text-primary); box-shadow: 4px 4px 0 var(--text-primary); display: grid; gap: 4px; transform-origin: left bottom; }
+      .x-sub::before { content: ""; position: absolute; left: -14px; bottom: 14px; width: 16px; height: 16px; background: var(--fill-primary-on); border-left: 2px solid var(--text-primary); border-bottom: 2px solid var(--text-primary); clip-path: polygon(0 100%, 100% 0, 100% 100%); transform: skewY(-20deg); }
+      .x-sub[hidden] { display: none; }
+      .x-sub.is-pop { animation: x-pop 0.45s var(--ease-out) both; }
+      @keyframes x-pop { 0% { transform: scale(0.6); opacity: 0; } 70% { transform: scale(1.04); opacity: 1; } 100% { transform: scale(1); } }
+      .x-en { font: var(--type-heading); margin: 0; }
+      .x-ru { font: var(--type-body); color: var(--text-secondary); margin: 0; }
+      .x-beep { display: inline-flex; align-items: center; gap: 3px; padding: 0 8px; border-radius: var(--r-pill); background: var(--fill-tertiary); border: 1px solid var(--stroke-secondary); font: var(--type-tag); font-style: italic; color: var(--text-secondary); vertical-align: 0.15em; white-space: nowrap; }
+      @media (max-width: 640px) {
+        .x-speak { position: static; margin-top: 12px; pointer-events: auto; }
+        .x-ava__pic { width: 60px; height: 60px; }
+        .x-sub { flex: 1 1 auto; max-width: none; margin-bottom: 26px; }
+        .x-day small { display: none; }
+        .x-bigplay { width: 60px; height: 60px; font-size: 22px; }
+        .x-cover__copy h3 { font: var(--type-heading); }
+        .x-cover__copy p { display: none; }
+      }
+      .x-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .x-controls .x-sep { flex: 1; }
+      button.btn { cursor: pointer; font: var(--type-tag); }
+      button.btn[aria-pressed="true"] { background: var(--fill-primary); color: var(--text-primary-on); border-color: var(--fill-primary); }
+      button.btn:disabled { opacity: 0.4; cursor: default; }
+      .x-v { padding: 0 3px; border-radius: 4px; background: color-mix(in srgb, var(--fill-system-green) 18%, transparent); box-shadow: inset 0 -2px 0 var(--fill-system-green); }
+      .x-s { padding: 0 3px; border-radius: 4px; background: color-mix(in srgb, var(--fill-system-orange) 16%, transparent); box-shadow: inset 0 -2px 0 var(--fill-system-orange); }
+      .x-checks { display: grid; gap: 12px; }
+      .x-check { padding: 16px 20px; border-radius: var(--r-m); border: 1px solid var(--stroke-primary); display: grid; gap: 12px; }
+      .x-check[hidden] { display: none; }
+      .x-check h3 { font: var(--type-label); margin: 0; }
+      .x-check .x-q { font: var(--type-body); margin: 0; }
+      .x-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+      .x-opts button { min-height: var(--tap); padding: 0 16px; border-radius: var(--r-s); border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: var(--text-primary); font: var(--type-label); cursor: pointer; }
+      .x-opts button:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-opts button.is-right { background: color-mix(in srgb, var(--fill-system-green) 18%, var(--fill-primary-on)); border-color: var(--fill-system-green); color: var(--text-primary); }
+      .x-opts button:disabled { cursor: default; }
+      .x-opts button:disabled:not(.is-right):not(.is-used) { opacity: 0.55; }
+      .x-vocab button.is-on { background: var(--fill-primary); color: var(--text-primary-on); }
+      .x-vocab button.is-on small { color: var(--text-secondary-on); }
+      .x-opts button.is-wrong { border-color: var(--fill-system-red); color: var(--text-primary); text-decoration: line-through; text-decoration-color: var(--fill-system-red); background: color-mix(in srgb, var(--fill-system-red) 12%, var(--fill-primary-on)); animation: x-shake 0.3s; }
+      .x-opts button.is-used { background: var(--fill-tertiary); color: var(--text-secondary); }
+      .x-built { min-height: var(--tap); padding: 8px 12px; border-radius: var(--r-s); background: var(--fill-tertiary); font: var(--type-label); }
+      .x-built:empty::before { content: "Tap the words in order…"; color: var(--text-secondary); font: var(--type-small); }
+      .x-fb { font: var(--type-small); margin: 0; color: var(--text-secondary); min-height: 1.3em; }
+      .x-fb.is-ok { color: var(--text-primary); font-weight: var(--weight-medium); }
+      .x-vocab { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+      .x-vocab button { display: grid; gap: 4px; text-align: left; padding: 16px; min-height: 96px; border: 0; border-radius: var(--r-l); background: var(--fill-tertiary); color: var(--text-primary); cursor: pointer; transition: transform var(--dur-quick) var(--ease-out); }
+      .x-vocab button:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-vocab button:active { transform: scale(0.97); }
+      .x-vocab .x-emoji { font-size: 28px; line-height: 1; }
+      .x-vocab b { font: var(--type-body-strong); }
+      .x-vocab small { font: var(--type-small); color: var(--text-secondary); }
+      .x-result { font: var(--type-heading); margin: 0; }
+      .x-big { font-size: 40px; letter-spacing: 4px; }
+      @keyframes x-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .x-kb, .x-fx::before, .x-fx i, .x-bigplay, .is-talking .x-ava__pic, .is-talking .x-wave i, .x-sub.is-pop, .x-chalk.is-writing { animation: none !important; }
+        .x-fx i { opacity: 0.6; }
+        .x-shot, .x-cover, .x-hand { transition-duration: 0.2s; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <div class="links"><a class="btn" href="../../index.html" >🏠 На главную</a></div>
+        <section class="hero">
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Year 4 English · Present Simple · Daily life</p>
+            <h1>Ben and Robo: A Day in My Life</h1>
+            <p class="hero__meta">Daily routine words and telling the time. Grammar: Present Simple (I / you). Talk about your day.</p>
+            <p class="hero__sub">Watch Ben, his little sister Mia and Robo the robot from 7:00 to bedtime. Listen, read, and answer Robo's checks to win stars.</p>
+            <p class="hero__meta">7 scenes · 14 checks · 8-question quiz</p>
+          </div>
+        </section>
+
+        <section class="section" id="cartoon" data-nav="Cartoon">
+          <div class="head">
+            <p class="head__eyebrow">Watch and listen</p>
+            <h2>Press Play and follow Ben's day.</h2>
+            <p class="head__sub"><span class="x-v">green</span> verbs are the base form; <span class="x-s">orange</span> verbs end in -s / -es or say don't / doesn't.</p>
+          </div>
+          <div class="x-player">
+            <div class="x-top">
+              <div class="x-progress" id="progress" aria-label="Lesson progress"></div>
+              <span class="x-stars" aria-live="polite">⭐ <b id="stars">0</b> stars</span>
+            </div>
+            <div class="x-screen">
+              <div class="x-stage" id="stage">
+                <span class="x-copy" aria-hidden="true">©JSG</span>
+                <div class="x-shot is-on"><div class="x-kb x-kb1"><img src="scene1_bedroom.jpg" alt="Ben wakes up in his bedroom at seven, Robo beside the bed" /><div class="x-fx x-fx--sun"></div></div></div>
+                <div class="x-shot"><div class="x-kb x-kb2"><img src="scene2_bathroom.jpg" alt="Ben brushes his teeth in the bathroom while Robo watches" /><div class="x-fx x-fx--sun"></div></div></div>
+                <div class="x-shot"><div class="x-kb x-kb3"><img src="scene3_kitchen.jpg" alt="Ben, Mia and Robo at breakfast in the kitchen" /><div class="x-fx x-fx--sun"></div></div></div>
+                <div class="x-shot"><div class="x-kb x-kb4"><img src="scene4_school.jpg" alt="Ben walks to school with Robo" /><div class="x-fx x-fx--sun"></div></div></div>
+                <div class="x-shot"><div class="x-kb x-kb5"><img src="scene5_park.jpg" alt="Ben rides his bike and Mia plays on the swings in the park" /></div></div>
+                <div class="x-shot"><div class="x-kb x-kb6"><img src="scene6_evening.jpg" alt="Evening in the living room: Ben does homework, Mia and Robo on the sofa" /><div class="x-fx x-fx--stars"></div></div></div>
+                <div class="x-shot"><div class="x-kb x-kb7"><img src="scene7_board.jpg" alt="Robo points at the chalkboard while Ben and Mia raise their hands" /><div class="x-chalk" id="chalk" aria-live="polite"></div></div></div>
+                <p class="x-day" id="day">Morning</p>
+                <div class="x-clock" role="img" id="clock-badge" aria-label="7:00">
+                  <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <circle class="x-face" cx="20" cy="20" r="18" />
+                    <path class="x-tick" d="M20 5v3M35 20h-3M20 35v-3M5 20h3" />
+                    <line class="x-hand" id="h-hour" x1="20" y1="20" x2="20" y2="11" stroke-width="3" />
+                    <line class="x-hand" id="h-min" x1="20" y1="20" x2="20" y2="7" stroke-width="2" />
+                    <circle cx="20" cy="20" r="2" fill="var(--text-primary)" />
+                  </svg>
+                  <span id="clock">7:00</span>
+                </div>
+                <div class="x-cover" id="cover">
+                  <img src="characters.jpg" alt="Ben, his little sister Mia and Robo the robot" />
+                  <div class="x-cover__copy">
+                    <p>A cartoon in 7 scenes · with sound</p>
+                    <h3>Ben and Robo: A Day in My Life</h3>
+                    <button class="x-bigplay" id="cover-play" type="button" aria-label="Play the cartoon"><span aria-hidden="true">▶</span></button>
+                  </div>
+                </div>
+              </div>
+              <div class="x-speak" id="speak">
+                <div class="x-ava">
+                  <span class="x-ava__pic">
+                    <img src="avatar_ben.jpg" alt="" data-who="Ben" />
+                    <img src="avatar_mia.jpg" alt="" data-who="Mia" />
+                    <img src="avatar_robo.jpg" alt="" data-who="Robo" class="is-on" />
+                  </span>
+                  <span class="x-wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                  <span class="x-who" id="who">Robo</span>
+                </div>
+                <div class="x-sub" id="sub" aria-live="polite" hidden>
+                  <p class="x-en" id="en"></p>
+                  <p class="x-ru" id="ru" hidden></p>
+                </div>
+              </div>
+            </div>
+            <div class="x-controls">
+              <button class="btn" id="b-back" type="button">◀ Back</button>
+              <button class="btn" id="b-play" type="button">▶ Play</button>
+              <button class="btn" id="b-replay" type="button">↻ Replay line</button>
+              <button class="btn" id="b-next" type="button">Next ▶</button>
+              <button class="btn" id="b-auto" type="button" aria-pressed="false">⏵⏵ Autoplay</button>
+              <span class="x-sep"></span>
+              <button class="btn" id="t-ru" type="button" aria-pressed="false">Translation</button>
+              <button class="btn" id="t-sub" type="button" aria-pressed="false">Subtitles</button>
+            </div>
+            <div class="links"><a class="btn" href="../../index.html" >🏠 На главную</a></div>
+            <div class="x-checks" id="checks"></div>
+          </div>
+        </section>
+
+        <section class="section" id="script" data-nav="Script">
+          <div class="head">
+            <p class="head__eyebrow">Read along</p>
+            <h2>The whole script, scene by scene.</h2>
+          </div>
+          <div class="steps" id="script-list"></div>
+        </section>
+
+        <section class="section" id="words" data-nav="Words">
+          <div class="head">
+            <p class="head__eyebrow">Vocabulary</p>
+            <h2>Tap a card to hear the word.</h2>
+          </div>
+          <div class="x-vocab" id="vocab"></div>
+        </section>
+
+        <section class="section" id="grammar" data-nav="Grammar">
+          <div class="head">
+            <p class="head__eyebrow">Grammar corner</p>
+            <h2>He, she, it: add -s.</h2>
+            <p class="head__sub">We use the Present Simple for things we do every day.</p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th scope="col">Who</th><th scope="col">Yes +</th><th scope="col">No −</th><th scope="col">Question ?</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">I, you, we, they</th><td>I <span class="x-v">play</span>.</td><td>I <span class="x-s">don't</span> <span class="x-v">play</span>.</td><td>Do you <span class="x-v">play</span>?</td></tr>
+                <tr class="is-highlight"><th scope="row">he, she, it</th><td>He <span class="x-s">plays</span>.</td><td>He <span class="x-s">doesn't</span> <span class="x-v">play</span>.</td><td>Does he <span class="x-v">play</span>?</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="cards">
+            <div><h3>Most verbs: + s</h3><p>play → <span class="x-s">plays</span>, eat → <span class="x-s">eats</span>, walk → <span class="x-s">walks</span>, wake up → <span class="x-s">wakes up</span></p></div>
+            <div><h3>-sh, -ch, -o, -x: + es</h3><p>brush → <span class="x-s">brushes</span>, watch → <span class="x-s">watches</span>, go → <span class="x-s">goes</span>, do → <span class="x-s">does</span></p></div>
+            <div><h3>Special</h3><p>have → <span class="x-s">has</span></p><p class="quote">After doesn't the verb has no -s: Robo doesn't <span class="x-v">eat</span>.</p></div>
+            <div><h3>Time words</h3><ul><li>every day, every morning</li><li>at seven o'clock, at half past eight</li><li>in the morning, in the evening</li></ul></div>
+          </div>
+        </section>
+
+        <section class="section" id="quiz" data-nav="Quiz">
+          <div class="head">
+            <p class="head__eyebrow">Final quiz</p>
+            <h2>Eight questions, up to three stars.</h2>
+          </div>
+          <div class="x-checks" id="quiz-list"></div>
+          <div class="x-check" id="quiz-result" hidden>
+            <p class="x-big" id="quiz-stars"></p>
+            <p class="x-result" id="quiz-score"></p>
+            <div class="links"><button class="btn" id="quiz-again" type="button">Try again</button></div>
+          </div>
+        </section>
+
+        <section class="section" id="teacher" data-nav="Teacher">
+          <div class="head">
+            <p class="head__eyebrow">Для учителя</p>
+            <h2 lang="ru">Как провести урок</h2>
+          </div>
+          <div class="cards" lang="ru" id="teacher-note">
+            <div><h3>Цель урока</h3><p>Учащиеся рассказывают о своём распорядке дня в Present Simple, используют окончания -s/-es в 3-м лице единственного числа и отрицания don't/doesn't.</p></div>
+            <div><h3>Ход урока (40 минут)</h3><ul><li>5 мин — слова: карточки, слушаем и повторяем.</li><li>15 мин — мультфильм по сценам, проверки Робо после каждой сцены.</li><li>10 мин — уголок грамматики, правило -s/-es.</li><li>10 мин — итоговый тест и рассказ «My day».</li></ul></div>
+            <div><h3>Советы</h3><ul><li>Сначала смотрите без перевода, кнопку Translation включайте только при необходимости.</li><li>После каждой реплики нажимайте «Replay line» и просите класс повторить хором.</li><li>Обращайте внимание на цвета: зелёный — основа глагола, оранжевый — -s/-es и don't/doesn't.</li></ul></div>
+            <div><h3>Домашнее задание</h3><p>Написать 5–6 предложений «My day» и 3 предложения о члене семьи (he/she): <i lang="en">My mum gets up at seven.</i></p><p class="fineprint">Озвучка встроена в страницу и работает без интернета (iPad, Chrome, Safari, Edge). Если звука нет, проверьте громкость или читайте субтитры вслух.</p></div>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p class="fineprint">©JSG. Все права защищены</p>
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+    <script src="audio-data.js"></script>
+    <script>
+var SCENES = [
+  { title: "Good morning!", day: "Morning", clock: "7:00", bg: "bedroom", lines: [
+    { who: "Robo", en: "Beep! Good morning, Ben! It's seven o'clock.", ru: "Бип! Доброе утро, Бен! Семь часов." },
+    { who: "Ben", en: "Good morning, Robo! I *wake up* at seven every day.", ru: "Доброе утро, Робо! Я просыпаюсь в семь каждый день." },
+    { who: "Robo", en: "What do you do then?", ru: "А что ты делаешь потом?" },
+    { who: "Ben", en: "I *get up* and I *make* my bed.", ru: "Я встаю и заправляю кровать." },
+    { who: "Robo", en: "Ben **wakes up** at seven. Beep!", ru: "Бен просыпается в семь. Бип!" }
+  ], checks: [
+    { type: "mc", q: "Ben ___ up at seven.", options: ["wake", "wakes", "waking"], answer: 1 },
+    { type: "mc", q: "True or false? Ben gets up at nine o'clock.", options: ["True", "False"], answer: 1 }
+  ]},
+  { title: "In the bathroom", day: "Morning", clock: "7:15", bg: "bathroom", lines: [
+    { who: "Ben", en: "I *wash* my face and I *brush* my teeth.", ru: "Я умываюсь и чищу зубы." },
+    { who: "Robo", en: "Robots **don't** wash. I **don't** have teeth!", ru: "Роботы не умываются. У меня нет зубов!" },
+    { who: "Ben", en: "Ha-ha! Robo **doesn't** brush his teeth.", ru: "Ха-ха! Робо не чистит зубы." },
+    { who: "Robo", en: "But I *clean* my buttons every morning.", ru: "Но я чищу свои кнопки каждое утро." }
+  ], checks: [
+    { type: "mc", q: "Robo ___ have teeth.", options: ["don't", "doesn't", "isn't"], answer: 1 },
+    { type: "mc", q: "Choose the correct form: Ben ___ his teeth.", options: ["brushs", "brushes", "brush"], answer: 1 }
+  ]},
+  { title: "Breakfast time", day: "Morning", clock: "7:30", bg: "kitchen", lines: [
+    { who: "Ben", en: "I *have* breakfast at half past seven.", ru: "Я завтракаю в половине восьмого." },
+    { who: "Mia", en: "Hello! I'm Mia. I *eat* porridge.", ru: "Привет! Я Мия. Я ем кашу." },
+    { who: "Ben", en: "My sister Mia **eats** porridge. I *drink* milk.", ru: "Моя сестра Мия ест кашу. Я пью молоко." },
+    { who: "Robo", en: "Ben **drinks** milk. I *drink* electricity!", ru: "Бен пьёт молоко. А я пью электричество!" },
+    { who: "Mia", en: "Robo **doesn't** eat porridge!", ru: "Робо не ест кашу!" }
+  ], checks: [
+    { type: "mc", q: "What does Mia eat for breakfast?", options: ["Toast", "Porridge", "Eggs"], answer: 1 },
+    { type: "order", q: "Put the words in order.", items: ["Ben", "drinks", "milk", "for", "breakfast."] }
+  ]},
+  { title: "Off to school", day: "Morning", clock: "8:30", bg: "school", lines: [
+    { who: "Ben", en: "I *go* to school at half past eight.", ru: "Я хожу в школу в половине девятого." },
+    { who: "Robo", en: "Do you *go* by bus?", ru: "Ты ездишь на автобусе?" },
+    { who: "Ben", en: "No, I **don't**. I *walk* to school.", ru: "Нет. Я хожу в школу пешком." },
+    { who: "Robo", en: "Ben **goes** to school on foot. Beep!", ru: "Бен ходит в школу пешком. Бип!" },
+    { who: "Ben", en: "Lessons *start* at nine. I *like* English!", ru: "Уроки начинаются в девять. Я люблю английский!" }
+  ], checks: [
+    { type: "mc", q: "Ben ___ to school at half past eight.", options: ["go", "gos", "goes"], answer: 2 },
+    { type: "mc", q: "Does Ben go to school by bus?", options: ["Yes, he does.", "No, he doesn't."], answer: 1 }
+  ]},
+  { title: "In the park", day: "Afternoon", clock: "4:00", bg: "park", lines: [
+    { who: "Mia", en: "After school we *play* in the park.", ru: "После школы мы играем в парке." },
+    { who: "Ben", en: "I *ride* my bike and Mia **plays** on the swings.", ru: "Я катаюсь на велосипеде, а Мия качается на качелях." },
+    { who: "Robo", en: "I **don't** ride bikes. I *watch* and I *count*: one, two, three!", ru: "Я не катаюсь на велосипеде. Я смотрю и считаю: раз, два, три!" },
+    { who: "Mia", en: "Robo **watches** us every day.", ru: "Робо смотрит за нами каждый день." }
+  ], checks: [
+    { type: "mc", q: "Mia ___ on the swings.", options: ["play", "plays", "playes"], answer: 1 },
+    { type: "mc", q: "Robo ___ Ben and Mia every day.", options: ["watchs", "watches", "watch"], answer: 1 }
+  ]},
+  { title: "Evening", day: "Evening", clock: "6:00", bg: "evening", lines: [
+    { who: "Ben", en: "In the evening I *do* my homework.", ru: "Вечером я делаю домашнее задание." },
+    { who: "Robo", en: "Ben **does** his homework at six. Then he **has** dinner.", ru: "Бен делает уроки в шесть. Потом он ужинает." },
+    { who: "Mia", en: "I *help* Mum. Then we *watch* TV.", ru: "Я помогаю маме. Потом мы смотрим телевизор." },
+    { who: "Ben", en: "I *go* to bed at nine o'clock. Good night, Robo!", ru: "Я ложусь спать в девять часов. Спокойной ночи, Робо!" },
+    { who: "Robo", en: "Good night, Ben! Robo **goes** to sleep mode. Beep… beep…", ru: "Спокойной ночи, Бен! Робо переходит в спящий режим. Бип… бип…" }
+  ], checks: [
+    { type: "order", q: "Put Ben's day in order.", items: ["wakes up", "has breakfast", "goes to school", "plays in the park", "goes to bed"] },
+    { type: "mc", q: "Ben ___ his homework at six.", options: ["do", "dos", "does"], answer: 2 }
+  ]},
+  { title: "Robo's board", day: "Review", clock: "Review", bg: "board", lines: [
+    { who: "Robo", en: "Let's remember! I, you, we, they: I *play*, they *play*.", ru: "Давайте запомним! I, you, we, they: I play, they play." },
+    { who: "Robo", en: "He, she, it: add -s or -es. He **plays**, she **watches**, it **goes**.", ru: "He, she, it: добавляем -s или -es." },
+    { who: "Ben", en: "No? Use don't and doesn't. I **don't** swim. Robo **doesn't** sleep.", ru: "Нет? Используй don't и doesn't. Я не плаваю. Робо не спит." },
+    { who: "Mia", en: "Good job! Now try the quiz!", ru: "Молодцы! Теперь пройдите тест!" }
+  ], checks: [
+    { type: "mc", q: "She ___ TV every evening.", options: ["watch", "watchs", "watches"], answer: 2 },
+    { type: "mc", q: "They ___ like porridge.", options: ["don't", "doesn't"], answer: 0 }
+  ]}
+];
+
+var VOCAB = [
+  ["⏰", "wake up", "просыпаться"], ["🛏️", "get up", "вставать"], ["🧼", "wash my face", "умываться"],
+  ["🪥", "brush my teeth", "чистить зубы"], ["🥣", "have breakfast", "завтракать"], ["🏫", "go to school", "ходить в школу"],
+  ["🚶", "walk", "ходить пешком"], ["🚲", "ride a bike", "кататься на велосипеде"], ["⚽", "play", "играть"],
+  ["📚", "do homework", "делать уроки"], ["🍽️", "have dinner", "ужинать"], ["📺", "watch TV", "смотреть телевизор"],
+  ["🌙", "go to bed", "ложиться спать"], ["🔁", "every day", "каждый день"]
+];
+
+var QUIZ = [
+  { type: "mc", q: "1. My mum ___ up at six o'clock.", options: ["get", "gets", "getes"], answer: 1 },
+  { type: "mc", q: "2. We ___ football after school.", options: ["play", "plays", "playes"], answer: 0 },
+  { type: "mc", q: "3. Robo ___ porridge.", options: ["don't eat", "doesn't eats", "doesn't eat"], answer: 2 },
+  { type: "mc", q: "4. Mia ___ TV in the evening.", options: ["watchs", "watches", "watch"], answer: 1 },
+  { type: "mc", q: "5. ___ Ben walk to school?", options: ["Do", "Does", "Is"], answer: 1 },
+  { type: "mc", q: "6. True or false? Ben has breakfast at half past seven.", options: ["True", "False"], answer: 0 },
+  { type: "mc", q: "7. He ___ his homework at six.", options: ["does", "dos", "do"], answer: 0 },
+  { type: "mc", q: "8. I ___ to bed at nine o'clock.", options: ["goes", "go", "gos"], answer: 1 }
+];
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function mark(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<span class="x-s">$1</span>').replace(/\*(.+?)\*/g, '<span class="x-v">$1</span>'); }
+  function beep(html, re) { return html.replace(re, '<span class="x-beep"><span aria-hidden="true">🔊</span>$1</span>'); }
+  function plain(s) { return s.replace(/\*/g, ""); }
+
+  /* ---------- scenes ---------- */
+  var SHOTS = document.querySelectorAll("#stage .x-shot");
+  var OFFSET = [], total = 0;
+  SCENES.forEach(function (sc) { OFFSET.push(total); total += sc.lines.length; });
+  var BOARD = [
+    "<p>I, you, we, they</p><p>→ I play, they play</p>",
+    "<p>he, she, it + -s / -es</p><p>he play<u>s</u></p><p>she watch<u>es</u></p><p>it go<u>es</u></p>",
+    "<p>− don't / doesn't + verb</p><p>I don't swim.</p><p>Robo doesn't sleep.</p>",
+    "<p>Good job! ⭐</p><p>Now try the quiz!</p>"
+  ];
+  document.querySelectorAll("#stage .x-fx").forEach(function (fx) {
+    var night = fx.classList.contains("x-fx--stars"), n = night ? 16 : 9;
+    for (var k = 0; k < n; k++) {
+      var s = document.createElement("i");
+      s.style.left = (Math.random() * 96).toFixed(1) + "%";
+      s.style.top = (night ? Math.random() * 90 : 5 + Math.random() * 55).toFixed(1) + "%";
+      s.style.setProperty("--s", (night ? 5 + Math.random() * 7 : 6 + Math.random() * 8).toFixed(0) + "px");
+      s.style.animationDelay = (-Math.random() * 4).toFixed(2) + "s";
+      s.style.animationDuration = (3 + Math.random() * 3).toFixed(2) + "s";
+      fx.appendChild(s);
+    }
+  });
+  function setClock(t) {
+    var m = /^(\d+):(\d+)$/.exec(t);
+    $("clock").textContent = t;
+    $("clock-badge").setAttribute("aria-label", m ? "Clock: " + t : t);
+    if (!m) return;
+    var h = +m[1] % 12, mi = +m[2];
+    $("h-hour").style.transform = "rotate(" + (h * 30 + mi / 2) + "deg)";
+    $("h-min").style.transform = "rotate(" + (mi * 6) + "deg)";
+  }
+  function hideCover() { $("cover").classList.add("is-gone"); }
+  $("cover-play").onclick = function () { $("b-play").click(); };
+
+  /* ---------- voice: recorded audio, speech synthesis as fallback ---------- */
+  var AD = window.AUDIO_DATA && window.AUDIO_DATA.lines ? window.AUDIO_DATA : null;
+  var audio = null, synth = window.speechSynthesis, voice = null, speakId = 0, timer = null;
+  function pickVoice() {
+    if (!synth) return;
+    var v = synth.getVoices();
+    voice = v.find(function (x) { return x.lang === "en-GB"; }) || v.find(function (x) { return x.lang === "en-US"; }) || v.find(function (x) { return /^en/.test(x.lang); }) || null;
+  }
+  if (synth) { pickVoice(); if ("onvoiceschanged" in synth) synth.onvoiceschanged = pickVoice; }
+  function setTalking(on) { $("speak").classList.toggle("is-talking", !!on); }
+  function stopSpeech() {
+    speakId++; clearTimeout(timer);
+    try { synth && synth.cancel(); } catch (e) {}
+    if (audio) { audio.onended = audio.onerror = audio.onplaying = null; try { audio.pause(); } catch (e) {} }
+    setTalking(false);
+  }
+  function tts(text, who, id, finish, gap, talk) {
+    var t = plain(text);
+    timer = setTimeout(finish, 1500 + t.length * 85);
+    try {
+      if (!synth) return;
+      var u = new SpeechSynthesisUtterance(t);
+      if (voice) u.voice = voice;
+      u.lang = voice ? voice.lang : "en-GB";
+      u.rate = 0.85;
+      u.pitch = who === "Robo" ? 1.6 : who === "Mia" ? 1.3 : 1.05;
+      u.onstart = function () { if (id === speakId && talk) setTalking(true); };
+      u.onend = function () { if (id !== speakId) return; setTalking(false); clearTimeout(timer); timer = setTimeout(finish, gap); };
+      synth.speak(u);
+    } catch (e) {}
+  }
+  /* src: a recorded clip (data URI) or null; opts.gap: pause after it ends; opts.talk: animate the speaker badge */
+  function say(src, text, who, done, opts) {
+    stopSpeech();
+    opts = opts || {};
+    var id = speakId, gap = opts.gap == null ? 500 : opts.gap, talk = !!opts.talk, fell = false;
+    var finish = function () { if (id !== speakId) return; clearTimeout(timer); setTalking(false); done && done(); };
+    var fallback = function () { if (fell || id !== speakId) return; fell = true; clearTimeout(timer); tts(text, who, id, finish, gap, talk); };
+    if (!src) return fallback();
+    if (!audio) { audio = new Audio(); audio.preload = "auto"; audio.setAttribute("playsinline", ""); }
+    audio.onplaying = function () { if (id === speakId && talk) setTalking(true); };
+    audio.onended = function () { if (id !== speakId) return; setTalking(false); timer = setTimeout(finish, gap); };
+    audio.onerror = fallback;
+    try {
+      audio.src = src;
+      var p = audio.play();
+      if (p && p.catch) p.catch(function (err) { if (!err || err.name !== "AbortError") fallback(); });
+    } catch (e) { fallback(); }
+  }
+  function lineSrc() { return AD ? AD.lines[OFFSET[si] + li] || null : null; }
+
+  /* ---------- checks ---------- */
+  var stars = 0, SOLVED = {};
+  function shuffled(a) {
+    var b = a.slice();
+    for (var k = 0; k < 6 && b.join() === a.join(); k++) b.sort(function () { return Math.random() - 0.5; });
+    if (b.join() === a.join()) b.reverse();
+    return b;
+  }
+  function makeCheck(c, key, opts) {
+    var box = document.createElement("div");
+    box.className = "x-check";
+    box.innerHTML = (opts.title ? "<h3>" + opts.title + "</h3>" : "") + '<p class="x-q">' + esc(c.q) + "</p>" +
+      (c.type === "order" ? '<div class="x-built" aria-live="polite"></div>' : "") + '<div class="x-opts"></div><p class="x-fb"></p>';
+    var row = box.querySelector(".x-opts"), fb = box.querySelector(".x-fb"), built = box.querySelector(".x-built");
+    var missed = false, done = !!SOLVED[key];
+    function lock() { row.querySelectorAll("button").forEach(function (x) { x.disabled = true; }); }
+    function solve() {
+      done = true;
+      lock();
+      var first = !missed;
+      if (!opts.quiz && !SOLVED[key]) { SOLVED[key] = true; if (first) { stars++; $("stars").textContent = stars; } }
+      fb.textContent = first ? "Correct! ⭐" : "Correct!";
+      fb.className = "x-fb is-ok";
+      opts.onDone && opts.onDone(first);
+    }
+    var list = c.type === "order" ? shuffled(c.items) : c.options, pos = 0;
+    list.forEach(function (o, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = o;
+      if (done && c.type === "mc" && i === c.answer) b.className = "is-right";
+      b.addEventListener("click", function () {
+        if (done) return;
+        if (c.type === "mc") {
+          if (i === c.answer) { b.className = "is-right"; solve(); }
+          else {
+            missed = true; b.className = ""; void b.offsetWidth; b.className = "is-wrong";
+            fb.textContent = "Not quite. Try again!"; fb.className = "x-fb";
+            if (opts.quiz) { row.children[c.answer].className = "is-right"; done = true; lock(); fb.textContent = "The answer is: " + c.options[c.answer]; opts.onDone && opts.onDone(false); }
+          }
+        } else {
+          if (b.classList.contains("is-used")) return;
+          if (o === c.items[pos]) {
+            b.className = "is-used"; b.disabled = true; pos++;
+            built.textContent = c.items.slice(0, pos).join(" ");
+            if (pos === c.items.length) solve();
+          } else {
+            missed = true; b.className = ""; void b.offsetWidth; b.className = "is-wrong";
+            fb.textContent = "Not that one yet."; fb.className = "x-fb";
+          }
+        }
+      });
+      row.appendChild(b);
+    });
+    if (done) {
+      if (built) { built.textContent = c.items.join(" "); row.querySelectorAll("button").forEach(function (b) { b.className = "is-used"; b.disabled = true; }); }
+      fb.textContent = "Correct!"; fb.className = "x-fb is-ok";
+      lock();
+    }
+    return box;
+  }
+
+  /* ---------- player ---------- */
+  var si = 0, li = 0, playing = false, auto = false, replaying = false, shownScene = -1, seen = {};
+  var prog = $("progress");
+  SCENES.forEach(function (sc, i) { var s = document.createElement("span"); s.title = (i + 1) + ". " + sc.title; prog.appendChild(s); });
+  var shownLine = "";
+  function render() {
+    var sc = SCENES[si], ln = sc.lines[li];
+    if (shownScene !== si) {
+      [].forEach.call(SHOTS, function (s, i) { s.classList.toggle("is-on", i === si); });
+      $("day").innerHTML = esc(sc.day) + " <small>" + (si + 1) + "/7 · " + esc(sc.title) + "</small>";
+      setClock(sc.clock);
+      shownScene = si;
+    }
+    if (shownLine !== si + "-" + li) {
+      shownLine = si + "-" + li;
+      $("who").textContent = ln.who;
+      $("speak").querySelectorAll(".x-ava__pic img").forEach(function (im) { im.classList.toggle("is-on", im.getAttribute("data-who") === ln.who); });
+      var isRobo = ln.who === "Robo";
+      $("en").innerHTML = isRobo ? beep(mark(ln.en), /\b(Beep|beep)\b/g) : mark(ln.en);
+      if (isRobo) $("ru").innerHTML = beep(esc(ln.ru), /(Бип|бип)/g); else $("ru").textContent = ln.ru;
+      var sub = $("sub"); sub.classList.remove("is-pop"); void sub.offsetWidth; sub.classList.add("is-pop");
+      if (sc.bg === "board") { var ck = $("chalk"); ck.innerHTML = BOARD[li] || ""; ck.classList.remove("is-writing"); void ck.offsetWidth; ck.classList.add("is-writing"); }
+    }
+    [].forEach.call(prog.children, function (s, i) {
+      var allDone = SCENES[i].checks.every(function (c, k) { return SOLVED[i + "-" + k]; });
+      s.className = i === si ? "is-now" : allDone ? "is-done" : "";
+    });
+    if (li === sc.lines.length - 1) seen[si] = true;
+    var ch = $("checks");
+    ch.innerHTML = "";
+    if (seen[si]) sc.checks.forEach(function (c, k) {
+      ch.appendChild(makeCheck(c, si + "-" + k, { title: "Robo's check " + (k + 1) + " of " + sc.checks.length, onDone: render0 }));
+    });
+    $("b-back").disabled = si === 0 && li === 0;
+    $("b-next").disabled = si === SCENES.length - 1 && li === SCENES[si].lines.length - 1;
+    updateBtns();
+  }
+  function updateBtns() {
+    $("b-play").textContent = (playing || replaying) ? "❚❚ Pause" : "▶ Play";
+    $("b-auto").setAttribute("aria-pressed", auto ? "true" : "false");
+  }
+  function advance() {
+    if (li < SCENES[si].lines.length - 1) { li++; playLine(); }
+    else if (auto && si < SCENES.length - 1) { si++; li = 0; playLine(); }
+    else { playing = false; auto = false; render(); }
+  }
+  function render0() {
+    [].forEach.call(prog.children, function (s, i) {
+      var allDone = SCENES[i].checks.every(function (c, k) { return SOLVED[i + "-" + k]; });
+      s.className = i === si ? "is-now" : allDone ? "is-done" : "";
+    });
+  }
+  function playLine() {
+    render();
+    var ln = SCENES[si].lines[li];
+    say(lineSrc(), ln.en, ln.who, function () {
+      if (!playing) return;
+      advance();
+    }, { talk: true, gap: 500 });
+  }
+  function move(d) {
+    stopSpeech(); hideCover();
+    replaying = false;
+    if (auto) { auto = false; playing = false; }
+    var n = SCENES[si].lines.length;
+    if (d > 0) { if (li < n - 1) li++; else if (si < SCENES.length - 1) { si++; li = 0; } }
+    else { if (li > 0) li--; else if (si > 0) { si--; li = SCENES[si].lines.length - 1; } }
+    if (playing) playLine(); else render();
+  }
+  $("b-play").onclick = function () {
+    if (playing || replaying) { playing = false; auto = false; replaying = false; stopSpeech(); updateBtns(); return; }
+    hideCover(); playing = true; playLine();
+  };
+  $("b-auto").onclick = function () {
+    if (auto) { playing = false; auto = false; replaying = false; stopSpeech(); updateBtns(); return; }
+    hideCover(); replaying = false; auto = true; playing = true; playLine();
+  };
+  $("b-replay").onclick = function () { hideCover(); replaying = true; updateBtns(); var ln = SCENES[si].lines[li]; say(lineSrc(), ln.en, ln.who, function () { replaying = false; if (playing) advance(); else updateBtns(); }, { talk: true, gap: 500 }); };
+  $("b-next").onclick = function () { move(1); };
+  $("b-back").onclick = function () { move(-1); };
+  function toggle(btn, fn) { btn.onclick = function () { var on = btn.getAttribute("aria-pressed") !== "true"; btn.setAttribute("aria-pressed", on); fn(on); }; }
+  toggle($("t-sub"), function (on) { $("sub").hidden = !on; });
+  toggle($("t-ru"), function (on) { $("ru").hidden = !on; });
+  render();
+
+  /* ---------- script ---------- */
+  $("script-list").innerHTML = SCENES.map(function (sc, i) {
+    return '<article class="step"><div class="step__intro"><p class="step__num">0' + (i + 1) + '</p><p class="step__eyebrow">' + esc(sc.clock) + " · " + esc(sc.day) + "</p></div><div><h3>" + esc(sc.title) + "</h3>" +
+      sc.lines.map(function (l) { return "<p><b>" + l.who + ":</b> " + mark(l.en) + '<br><small class="fineprint" lang="ru">' + esc(l.ru) + "</small></p>"; }).join("") + "</div></article>";
+  }).join("");
+
+  /* ---------- vocabulary ---------- */
+  $("vocab").innerHTML = VOCAB.map(function (v, i) {
+    return '<button type="button" data-i="' + i + '"><span class="x-emoji" aria-hidden="true">' + v[0] + "</span><b>" + esc(v[1]) + '</b><small lang="ru">' + esc(v[2]) + "</small></button>";
+  }).join("");
+  $("vocab").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return;
+    $("vocab").querySelectorAll(".is-on").forEach(function (x) { x.classList.remove("is-on"); x.removeAttribute("aria-pressed"); });
+    b.classList.add("is-on"); b.setAttribute("aria-pressed", "true");
+    var word = VOCAB[b.getAttribute("data-i")][1];
+    playing = false; auto = false; replaying = false; updateBtns();
+    say(AD && AD.vocab ? AD.vocab[word] || null : null, word, "Ben", function () { b.classList.remove("is-on"); b.removeAttribute("aria-pressed"); }, { gap: 0 }); });
+
+  /* ---------- quiz ---------- */
+  function buildQuiz() {
+    var list = $("quiz-list"), answered = 0, score = 0;
+    list.innerHTML = ""; $("quiz-result").hidden = true;
+    QUIZ.forEach(function (q, i) {
+      list.appendChild(makeCheck(q, "quiz-" + i, { quiz: true, onDone: function (ok) {
+        answered++; if (ok) score++;
+        if (answered === QUIZ.length) {
+          var n = score >= 7 ? 3 : score >= 5 ? 2 : 1;
+          $("quiz-stars").textContent = Array(n + 1).join("⭐") + Array(4 - n).join("☆");
+          $("quiz-score").textContent = "You got " + score + " out of 8. " + (n === 3 ? "Excellent!" : n === 2 ? "Well done!" : "Good try! Watch the cartoon again.");
+          $("quiz-result").hidden = false;
+        }
+      } }));
+    });
+  }
+  $("quiz-again").onclick = buildQuiz;
+  buildQuiz();
+})();
+    </script>
+  </body>
+</html>

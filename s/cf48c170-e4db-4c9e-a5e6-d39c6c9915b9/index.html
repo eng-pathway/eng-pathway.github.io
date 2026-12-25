@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <!-- beep sfx update 2026-12-01 -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ben and Robo 5 класс · Урок 10 The Best Trip Ever</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      .x-lessons { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+      .x-lcard { display: grid; gap: 8px; align-content: start; text-align: left; padding: 18px 20px; border-radius: var(--r-m); background: var(--fill-tertiary); border: 2px solid transparent; color: var(--text-primary); font: var(--type-body); text-decoration: none; cursor: pointer; transition: box-shadow var(--dur-quick) ease, border-color var(--dur-quick) ease; }
+      .x-lcard:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-lcard[aria-current="true"] { border-color: var(--text-primary); }
+      .x-lcard__n { font: var(--type-label); color: var(--text-secondary); }
+      .x-lcard h3 { font: var(--type-heading); }
+      .x-lcard__topic { font: var(--type-small); color: var(--text-secondary); }
+      .x-desc { font: var(--type-small); color: var(--text-secondary); max-width: 80ch; }
+      .x-lcard__foot { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-top: 4px; font: var(--type-label); }
+
+      .x-bar { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 10px); z-index: 30; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 8px 10px 8px 16px; border-radius: var(--r-l); background: var(--mat-agent); -webkit-backdrop-filter: var(--hark-blur); backdrop-filter: var(--hark-blur); border: 1px solid var(--stroke-primary); box-shadow: var(--hark-shadow); }
+      .x-bar__tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font: var(--type-label); color: var(--text-secondary); }
+      .x-tab { min-width: var(--tap); min-height: var(--tap); display: inline-grid; place-items: center; padding: 0 10px; border-radius: var(--r-pill); border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: var(--text-primary); font: var(--type-body-strong); text-decoration: none; cursor: pointer; }
+      .x-tab:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-tab[aria-current="true"] { background: var(--fill-primary); color: var(--text-primary-on); border-color: var(--fill-primary); }
+      .x-bar__right { display: flex; align-items: center; gap: 10px; }
+      .x-counter { font: var(--weight-bold) var(--size-heading)/1 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .x-bar .btn, .x-ctrl .btn, .x-teach .btn { min-height: var(--tap); padding-inline: 14px; font: var(--type-label); cursor: pointer; }
+
+      #lesson { scroll-margin-top: 90px; display: grid; gap: 0; min-width: 0; }
+      .x-sec { scroll-margin-top: 96px; font-size: 17px; }
+      .x-lhead { padding-top: 24px; display: grid; gap: 14px; }
+      .x-lhead h2 { font: var(--type-display); }
+      .x-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+      .x-pills .pill { font: var(--type-label); padding: 4px 10px; }
+      .x-ru { color: var(--text-secondary); font-size: var(--size-body); margin-top: 6px; }
+
+      .x-vocab { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); gap: 12px; }
+      .x-word { display: grid; justify-items: start; gap: 4px; padding: 16px 18px; border-radius: var(--r-m); background: var(--fill-tertiary); border: 0; color: var(--text-primary); text-align: left; cursor: pointer; font: var(--type-body); }
+      .x-word:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-word__emo { font-size: 44px; line-height: 1.1; }
+      .x-word__en { font: var(--weight-bold) 22px/1.2 var(--sans); }
+      .x-word__ru { color: var(--text-secondary); }
+      .x-word__play { margin-top: 6px; font: var(--type-tag); padding: 4px 10px; border-radius: var(--r-pill); background: var(--fill-primary-on); border: 1px solid var(--stroke-primary); }
+      .is-playing .x-word__play, .x-play.is-playing, .btn.is-playing { background: var(--fill-primary); color: var(--text-primary-on); }
+
+      .x-player { display: grid; gap: 12px; }
+      .x-stage { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-l); overflow: hidden; background: var(--hero-surface); }
+      .x-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 300ms var(--ease-out); }
+      .x-stage img.is-on { opacity: 1; }
+      .x-stage__tag, .x-stage__copy { position: absolute; padding: 4px 10px; border-radius: var(--r-pill); background: var(--hero-scrim-strong); color: var(--hero-text); font: var(--type-caption); }
+      .x-stage__tag { top: 12px; left: 12px; font: var(--type-tag); }
+      .x-stage__copy { right: 10px; bottom: 10px; }
+      .x-prog { height: 8px; border-radius: var(--r-pill); background: var(--fill-tertiary); overflow: hidden; }
+      .x-prog i { display: block; height: 100%; width: 0; background: var(--fill-primary); border-radius: inherit; transition: width 300ms var(--ease-out); }
+      .x-sub { display: grid; gap: 10px; padding: 20px 24px; border-radius: var(--r-m); background: var(--fill-tertiary); min-height: 150px; align-content: start; }
+      .x-who { justify-self: start; padding: 4px 14px; border-radius: var(--r-pill); font: var(--weight-bold) 18px/1.3 var(--sans); }
+      .x-who--ben { background: #c62828; color: #fff; }
+      .x-who--mia { background: #ffd43b; color: #1d1d1f; }
+      .x-who--robo { background: #4fc3f7; color: #1d1d1f; }
+      .x-who--other { background: var(--fill-primary); color: var(--text-primary-on); }
+      .x-line { font: var(--weight-medium) clamp(22px, 2.8vw, 38px)/1.3 var(--sans); }
+      .x-tr { font: var(--weight-regular) clamp(17px, 1.8vw, 24px)/1.3 var(--sans); color: var(--text-secondary); }
+      .x-hl { background: color-mix(in srgb, #ffd43b 55%, transparent); color: inherit; font-weight: var(--weight-bold); padding: 0 4px; border-radius: 6px; }
+      .x-hl-i { font-style: italic; text-decoration: underline; text-decoration-color: var(--fill-system-orange); text-underline-offset: 4px; }
+      .x-ctrl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .x-ctrl .btn[aria-pressed="true"] { background: var(--fill-primary); color: var(--text-primary-on); }
+      .x-ctrl .btn:disabled, .x-teach .btn:disabled { opacity: 0.4; cursor: default; box-shadow: none; }
+      .x-ctrl__sp { flex: 1; }
+
+      .x-quiz { display: grid; gap: 12px; }
+      .x-q { display: grid; gap: 12px; padding: 16px 18px; border-radius: var(--r-m); border: 1px solid var(--stroke-secondary); }
+      .x-q.is-solved { background: color-mix(in srgb, var(--fill-system-green) 8%, transparent); border-color: color-mix(in srgb, var(--fill-system-green) 40%, transparent); }
+      .x-q__top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+      .x-q__n { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--fill-tertiary); font: var(--type-label); }
+      .x-q__text { font: var(--weight-medium) 19px/1.35 var(--sans); flex: 1 1 240px; }
+      .x-play { flex: none; width: var(--tap); height: var(--tap); border-radius: 50%; border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: var(--text-primary); font-size: 16px; cursor: pointer; }
+      .x-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+      .x-opt { min-height: 52px; padding: 10px 18px; border-radius: var(--r-s); border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: var(--text-primary); font: var(--weight-medium) 17px/1.3 var(--sans); text-align: left; cursor: pointer; }
+      .x-opt:hover:not(:disabled) { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-opt.is-ok { background: var(--fill-system-green); border-color: var(--fill-system-green); color: #fff; }
+      .x-opt.is-bad { background: color-mix(in srgb, var(--fill-system-red) 14%, transparent); border-color: var(--fill-system-red); }
+      .x-opt:disabled { cursor: default; }
+      .x-fb { font: var(--type-label); min-height: 1.3em; }
+      .x-fb.is-ok { color: var(--fill-system-green); }
+      .x-fb.is-bad { color: var(--fill-system-red); }
+
+      .x-rule { display: grid; gap: 10px; padding: 20px 24px; border-radius: var(--r-m); background: var(--fill-tertiary); font-size: 18px; max-width: 80ch; }
+      .x-text { padding: 22px 26px; border-radius: var(--r-m); background: var(--fill-tertiary); font-size: clamp(18px, 1.8vw, 22px); line-height: 1.55; max-width: 75ch; }
+      .x-text h3 { font: var(--type-heading); margin-bottom: 8px; }
+      .x-instr { font: var(--type-lede); max-width: 70ch; }
+      .x-note { font-size: var(--size-small); color: var(--text-secondary); }
+
+      .x-teach { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 16px; border-radius: var(--r-m); border: 1.5px dashed var(--stroke-primary); }
+      .x-teach__stars { font-size: 22px; letter-spacing: 2px; }
+      .x-teach__stars s { text-decoration: none; opacity: 0.25; }
+
+      .x-ticks { display: grid; gap: 6px; list-style: none; padding: 0; margin: 0; }
+      .x-ticks label { display: flex; align-items: center; gap: 12px; min-height: var(--tap); cursor: pointer; }
+      .x-ticks input { width: 22px; height: 22px; accent-color: var(--fill-system-green); }
+      .x-ticks input:checked + span { text-decoration: line-through; text-decoration-color: var(--text-tertiary); color: var(--text-secondary); }
+
+      .x-area { width: 100%; min-height: 180px; padding: 16px 18px; border-radius: var(--r-m); border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: var(--text-primary); font: var(--weight-regular) 20px/1.5 var(--sans); resize: vertical; }
+      .x-bank { display: flex; flex-wrap: wrap; gap: 8px; }
+      .x-bank button { min-height: var(--tap); padding: 6px 14px; border-radius: var(--r-pill); border: 0; background: var(--fill-tertiary); color: var(--text-primary); font: var(--type-label); font-size: 16px; cursor: pointer; }
+      .x-bank button:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-model summary { cursor: pointer; font: var(--type-label); min-height: var(--tap); display: flex; align-items: center; }
+      .x-model > div { margin-top: 8px; padding: 18px 22px; border-radius: var(--r-m); background: var(--fill-tertiary); font-size: 18px; line-height: 1.5; }
+
+      .x-award { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; padding: 22px 24px; border-radius: var(--r-l); background: var(--fill-tertiary); }
+      .x-award__emo { font-size: 64px; line-height: 1; }
+      .x-award.is-locked .x-award__emo { filter: grayscale(1); opacity: 0.4; }
+      .x-award h3 { font: var(--type-heading); }
+
+      .x-modal { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: var(--gutter); background: rgb(22 31 57 / 0.55); }
+      .x-modal[hidden] { display: none; }
+      .x-modal .callout { max-width: 480px; text-align: center; justify-items: center; padding: 28px; }
+      .x-modal__emo { font-size: 96px; line-height: 1; }
+      .x-modal .callout__lead { font-size: 24px; }
+      .x-modal .btn { justify-self: center; min-height: var(--tap); padding-inline: 20px; cursor: pointer; }
+      @media (prefers-reduced-motion: reduce) { .x-stage img, .x-prog i { transition: none; } }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <main class="main">
+        <section class="hero">
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Ben and Robo · 5 класс · A2-</p>
+            <h1>Урок 10 · The Best Trip Ever</h1>
+            <p class="hero__sub">Comparing places. Grammar: superlatives (the highest, the most beautiful, the best). Speaking: compare places.</p>
+            <p class="hero__meta">Мультфильм, слова, задания и звёзды · ⭐ за каждое верное задание</p>
+          </div>
+        </section>
+
+        <section class="x-lessons" aria-label="Уроки модуля">
+        </section>
+
+        <div class="x-bar" role="toolbar" aria-label="Выбор урока">
+          <div class="x-bar__tabs" id="tabs">
+            <span>Урок</span>
+          </div>
+          <div class="x-bar__right">
+            <a class="btn" href="../../index.html" >🏠 На главную</a>
+            <span class="x-counter" id="counter" aria-live="polite">⭐ 0 / 0</span>
+            <button class="btn" type="button" id="reset">Начать заново</button>
+          </div>
+        </div>
+
+        <div id="lesson"></div>
+      </main>
+      <footer class="foot">
+        <p>©JSG. Все права защищены</p>
+      </footer>
+    </div>
+
+    <div class="x-modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="callout">
+        <p class="x-modal__emo" id="modal-emo">🏅</p>
+        <p class="callout__head" id="modal-head">Значок урока</p>
+        <p class="callout__lead" id="modal-title"><strong></strong></p>
+        <p class="fineprint" id="modal-text"></p>
+        <button class="btn" type="button" id="modal-close">Ура! Закрыть</button>
+      </div>
+    </div>
+
+    <div id="imgbank" hidden>
+      <img data-img="L10_s1.jpg" src="L10_s1.jpg" alt="Урок 10, сцена 1" />
+      <img data-img="L10_s2.jpg" src="L10_s2.jpg" alt="Урок 10, сцена 2" />
+      <img data-img="L10_s3.jpg" src="L10_s3.jpg" alt="Урок 10, сцена 3" />
+    </div>
+
+    <script src="hark.js"></script>
+    <script src="m2_lessons.js"></script>
+    <script src="m2_audio.js"></script>
+    <script>
+      (function () {
+        var LESSONS = (window.LESSONS || []).slice().sort(function (a, b) { return a.n - b.n; });
+        var DESC = {"10": "Comparing places. Grammar: superlatives (the highest, the most beautiful, the best). Speaking: compare places."};
+        function descHtml(n) { return DESC[n] ? '<p class="x-desc" lang="en">' + esc(DESC[n]) + "</p>" : ""; }
+        var AUDIO = window.AUDIO || {};
+        var SPK = { ben: "👦", mia: "👧", robo: "🤖" };
+        var SKILL = { listening: "Аудирование", reading: "Чтение", grammar: "Грамматика", vocabulary: "Слова", mediation: "Медиация", speaking: "Говорение", writing: "Письмо" };
+        var $ = function (id) { return document.getElementById(id); };
+        var lessonEl = $("lesson");
+        var bank = $("imgbank");
+
+        function esc(s) {
+          return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+          });
+        }
+        function fmt(s) {
+          return esc(s)
+            .replace(/\*\*([^*]+?)\*\*/g, '<mark class="x-hl">$1</mark>')
+            .replace(/\*([^*]+?)\*/g, '<em class="x-hl-i">$1</em>')
+            .replace(/\n/g, "<br>");
+        }
+        function fileOf(p) { return String(p || "").split("/").pop(); }
+        function audioSrc(p) { return p ? AUDIO[fileOf(p)] || null : null; }
+
+        /* ---------- audio ---------- */
+        var au = new Audio();
+        var playingBtn = null;
+        function clearPlaying() { if (playingBtn) { playingBtn.classList.remove("is-playing"); if (playingBtn.id === "p-play") playingBtn.textContent = "▶ Play"; playingBtn = null; } }
+        function stopAudio() {
+          au.onended = null;
+          try { au.pause(); au.currentTime = 0; } catch (e) {}
+          clearPlaying();
+        }
+        function play(path, btn, onend) {
+          stopAudio();
+          var src = audioSrc(path);
+          if (!src) return false;
+          if (au.getAttribute("src") !== src) au.src = src;
+          try { au.currentTime = 0; } catch (e) {}
+          if (btn) { btn.classList.add("is-playing"); if (btn.id === "p-play") btn.textContent = "❚❚ Pause"; playingBtn = btn; }
+          au.onended = function () { clearPlaying(); if (onend) onend(); };
+          var pr = au.play();
+          if (pr && pr.catch) pr.catch(function () { clearPlaying(); });
+          return true;
+        }
+
+        /* ---------- answers ---------- */
+        function norm(s) { return String(s).trim().toLowerCase().replace(/\s+/g, " ").replace(/[.!?]+$/, ""); }
+        var TRUTHY = ["true", "t", "yes", "правда", "верно", "да"];
+        function optionsOf(it) {
+          if (it.options && it.options.length) return it.options;
+          if (typeof it.answer === "boolean" || /^(true|false)$/i.test(String(it.answer))) return ["True", "False"];
+          return [];
+        }
+        function isCorrect(it, j) {
+          var a = it.answer, ops = optionsOf(it), o = ops[j];
+          if (o == null) return false;
+          if (typeof a === "boolean") return TRUTHY.indexOf(norm(o)) >= 0 === a;
+          if (typeof a === "number") {
+            var asText = ops.some(function (x) { return norm(x) === String(a); });
+            return asText ? norm(o) === String(a) : j === a;
+          }
+          a = String(a);
+          if (ops.some(function (x) { return norm(x) === norm(a); })) return norm(o) === norm(a);
+          if (/^(true|false)$/i.test(a)) return TRUTHY.indexOf(norm(o)) >= 0 === (a.toLowerCase() === "true");
+          if (/^\d+$/.test(a.trim())) return j === +a;
+          return false;
+        }
+
+        /* ---------- state (memory only) ---------- */
+        var state = {};
+        function st(n) { return state[n] || (state[n] = { auto: {}, teacher: {}, shown: {} }); }
+        var cur = null, REG = {};
+        function earned(l) {
+          var s = st(l.n), t = 0, k;
+          for (k in s.auto) t += s.auto[k];
+          for (k in s.teacher) t += s.teacher[k];
+          return Math.min(Math.round(t * 100) / 100, l.stars_total || 0);
+        }
+        function show(x) { return Math.round(x); }
+        function trophyNeed(l) {
+          var m = l.trophy && String(l.trophy.condition_ru || "").match(/(\d+)\s*\+/);
+          return m ? +m[1] : l.stars_total;
+        }
+        function sectionStars(l) {
+          var t = 0;
+          if (l.listening) t += +l.listening.stars || 0;
+          if (l.reading) t += +l.reading.stars || 0;
+          if (l.grammar_tasks) t += l.grammar_stars != null ? +l.grammar_stars : l.grammar_tasks.length;
+          if (l.quiz) t += +l.quiz.stars || 0;
+          if (l.project) t += +l.project.stars || 0;
+          ["speaking", "writing", "mediation"].forEach(function (k) { if (l[k]) t += +l[k].stars || 0; });
+          return t;
+        }
+
+        /* ---------- top cards and tabs ---------- */
+        var cardsEl = document.querySelector(".x-lessons");
+        var tabsEl = $("tabs");
+        LESSONS.forEach(function (l) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "x-lcard";
+          b.dataset.open = l.n;
+          b.innerHTML =
+            '<span class="x-lcard__n">Урок ' + l.n + (l.review ? " · повторение" : "") + "</span>" +
+            "<h3>" + esc(l.title) + "</h3>" + descHtml(l.n) +
+            '<span class="x-lcard__topic">' + esc(l.topic) + "</span>" +
+            '<span class="x-lcard__topic">' + esc(l.grammar) + "</span>" +
+            '<span class="x-lcard__foot"><span id="x-cs-' + l.n + '">⭐ 0 / ' + l.stars_total + '</span><span class="pill">' + esc(l.badge) + "</span></span>";
+          cardsEl.appendChild(b);
+          var t = document.createElement("button");
+          t.type = "button";
+          t.className = "x-tab";
+          t.dataset.open = l.n;
+          t.textContent = l.n;
+          t.setAttribute("aria-label", "Урок " + l.n + ": " + l.title);
+          tabsEl.appendChild(t);
+        });
+        document.addEventListener("click", function (e) {
+          var o = e.target.closest("[data-open]");
+          if (o) { openLesson(+o.dataset.open, true); }
+        });
+
+        /* ---------- builders ---------- */
+        function qItem(it, key, per, num, hide) {
+          REG[key] = { it: it, per: per, hide: hide };
+          var ops = optionsOf(it);
+          var playBtn = it.audio ? '<button type="button" class="x-play" data-audio="' + esc(it.audio) + '" aria-label="Слушать">▶</button>' : "";
+          var text = hide ? '<span class="x-hide">🎧 Слово ' + num + "</span>" : fmt(it.q);
+          var skill = it.skill ? '<span class="pill">' + esc(SKILL[it.skill] || it.skill) + "</span>" : "";
+          return (
+            '<div class="x-q" data-key="' + key + '"><div class="x-q__top"><span class="x-q__n">' + num + "</span>" + playBtn +
+            '<p class="x-q__text">' + text + "</p>" + skill + '</div><div class="x-opts">' +
+            ops.map(function (o, j) { return '<button type="button" class="x-opt" data-j="' + j + '">' + esc(o) + "</button>"; }).join("") +
+            '</div><p class="x-fb" aria-live="polite"></p></div>'
+          );
+        }
+        function quiz(items, prefix, stars, hide) {
+          if (!items || !items.length) return "";
+          var per = (stars != null ? +stars : items.length) / items.length;
+          return '<div class="x-quiz">' + items.map(function (it, i) { return qItem(it, prefix + "-" + i, per, i + 1, hide); }).join("") + "</div>";
+        }
+        function teach(key, max, note) {
+          if (!max) return "";
+          return (
+            '<div class="x-teach" data-teach="' + key + '" data-max="' + max + '"><button type="button" class="btn x-teach__add">Учитель: ⭐</button>' +
+            '<span class="x-teach__stars" aria-live="polite"></span><button type="button" class="btn x-teach__undo" aria-label="Убрать одну звезду">−1</button>' +
+            '<span class="x-note">' + esc(note || "до " + max + " ⭐") + "</span></div>"
+          );
+        }
+        function ticks(list, title) {
+          if (!list || !list.length) return "";
+          return (
+            '<div><p class="x-note">' + esc(title) + '</p><ul class="x-ticks">' +
+            list.map(function (t) { return '<li><label><input type="checkbox" /><span>' + esc(t) + "</span></label></li>"; }).join("") + "</ul></div>"
+          );
+        }
+        function model(m, label) {
+          if (!m) return "";
+          var body = Array.isArray(m) ? m.map(fmt).join("<br>") : fmt(m);
+          return '<details class="x-model"><summary>' + esc(label || "Показать образец") + "</summary><div>" + body + "</div></details>";
+        }
+        function instr(s) { return s ? '<p class="x-instr">' + fmt(s) + "</p>" : ""; }
+        function starPill(n) { return n ? "⭐ " + n : ""; }
+
+        /* ---------- lesson ---------- */
+        var P = { lines: [], idx: 0, auto: false, ru: false, en: false };
+
+        function returnImgs() {
+          lessonEl.querySelectorAll(".x-stage img").forEach(function (img) { img.classList.remove("is-on"); bank.appendChild(img); });
+        }
+
+        function renderLesson(l) {
+          stopAudio();
+          P = { lines: [], idx: 0, auto: false, ru: false, en: false };
+          returnImgs();
+          REG = {};
+          var num = 0, jumps = [], html = "";
+          function sec(id, nav, title, sub, body) {
+            num++;
+            jumps.push('<a class="btn" href="#s-' + id + '">' + num + " " + esc(nav) + "</a>");
+            html += '<section class="section x-sec" id="s-' + id + '"><div class="head"><p class="head__eyebrow">' + num + " · " + esc(nav) + "</p><h2>" + fmt(title) + "</h2>" +
+              (sub ? '<p class="head__sub">' + esc(sub) + "</p>" : "") + "</div>" + body + "</section>";
+          }
+          var extra = Math.max(0, (l.stars_total || 0) - sectionStars(l));
+
+          if (l.warmup && l.warmup.length)
+            sec("warmup", "Разминка", "Warm-up", "Поговорим с классом",
+              '<div class="cards">' + l.warmup.map(function (w) { return '<div><p class="quote">' + fmt(w.en) + '</p><p class="x-ru">' + esc(w.ru) + "</p></div>"; }).join("") + "</div>");
+
+          if (l.vocab && l.vocab.length)
+            sec("vocab", "Слова", "New words", "Нажми на карточку, чтобы услышать слово",
+              '<div class="x-vocab">' + l.vocab.map(function (v) {
+                return '<button type="button" class="x-word" data-audio="' + esc(v.audio || "") + '"><span class="x-word__emo" aria-hidden="true">' + esc(v.emoji || "") +
+                  '</span><span class="x-word__en">' + esc(v.en) + '</span><span class="x-word__ru">' + esc(v.ru) + '</span><span class="x-word__play">▶ play</span></button>';
+              }).join("") + "</div>" + teach("extra", extra, "за разминку и слова, до " + extra + " ⭐"));
+
+          if (l.scenes && l.scenes.length) {
+            l.scenes.forEach(function (s, si) { (s.lines || []).forEach(function (ln, li) { P.lines.push({ s: si, li: li, ln: ln }); }); });
+            sec("cartoon", "Мультфильм", "Cartoon", l.scenes.length + " сцены · " + P.lines.length + " реплик",
+              '<div class="x-player" id="player"><div class="x-stage" id="stage"><span class="x-stage__tag" id="p-scene"></span><span class="x-stage__copy">©JSG. Все права защищены</span></div>' +
+              '<div class="x-prog" role="progressbar" aria-label="Прогресс мультфильма" aria-valuemin="0" aria-valuemax="100" id="p-prog"><i></i></div>' +
+              '<div class="x-sub"><span class="x-who" id="p-who"></span><p class="x-line" id="p-line" lang="en"></p><p class="x-tr" id="p-tr" hidden></p></div>' +
+              '<div class="x-ctrl"><button type="button" class="btn" id="p-back">◀ Back</button><button type="button" class="btn" id="p-play">▶ Play</button>' +
+              '<button type="button" class="btn" id="p-replay">↻ Replay line</button><button type="button" class="btn" id="p-next">Next ▶</button>' +
+              '<button type="button" class="btn" id="p-auto" aria-pressed="false">⏵⏵ Autoplay</button><span class="x-ctrl__sp"></span>' +
+              '<button type="button" class="btn" id="p-ru" aria-pressed="false">Translation</button><button type="button" class="btn" id="p-en" aria-pressed="false">Subtitles</button></div><p class="fineprint" id="p-count"></p>' +
+              '<div class="links"><a class="btn" href="../../index.html" >🏠 На главную</a></div></div>');
+          }
+
+          if (l.listening) {
+            var L = l.listening, hide = L.type === "sound" || !!L.note_ru;
+            sec("listening", "Аудирование", "Listening", starPill(L.stars),
+              instr(L.instruction_ru) +
+              (hide ? '<p class="x-note">Слово появится после верного ответа: сначала только слушаем.</p>' : "") +
+              (/мультфильм/i.test(L.instruction_ru || "") ? '<div class="links"><a class="btn" href="#s-cartoon">▶ К мультфильму</a></div>' : "") +
+              quiz(L.items, "listening", L.stars, hide));
+          }
+
+          if (l.reading) {
+            var R = l.reading;
+            var tt = R.timetable && R.timetable.length
+              ? '<div class="table-wrap"><table><caption>Расписание</caption><thead><tr><th scope="col">Day</th><th scope="col">День</th><th scope="col">Activity</th></tr></thead><tbody>' +
+                R.timetable.map(function (r) { return '<tr><th scope="row">' + esc(r.day) + '</th><td class="muted">' + esc(r.ru) + "</td><td>" + esc(r.activity) + "</td></tr>"; }).join("") +
+                "</tbody></table></div>" : "";
+            sec("reading", "Чтение", R.title || "Reading", starPill(R.stars),
+              instr(R.instruction_ru) + '<div class="x-text" lang="en">' + (R.title ? "<h3>" + esc(R.title) + "</h3>" : "") + "<p>" + fmt(R.text) + "</p></div>" + tt + quiz(R.questions, "reading", R.stars));
+          }
+
+          if (l.grammar_rule || (l.grammar_tasks && l.grammar_tasks.length)) {
+            var gs = l.grammar_stars != null ? l.grammar_stars : (l.grammar_tasks || []).length;
+            sec("grammar", "Грамматика", l.grammar || "Grammar", starPill(gs),
+              (l.grammar_rule ? '<div class="x-rule">' + String(l.grammar_rule).split("\n").map(function (p) { return "<p>" + fmt(p) + "</p>"; }).join("") + "</div>" : "") +
+              quiz(l.grammar_tasks, "grammar", gs));
+          }
+
+          if (l.quiz) {
+            var Q = l.quiz;
+            sec("quiz", "Викторина", "Robo's Quiz", starPill(Q.stars),
+              instr(Q.instruction_ru) +
+              (Q.reading_text ? '<div class="x-text" lang="en"><h3>Прочитай текст для вопросов</h3><p>' + fmt(Q.reading_text) + "</p></div>" : "") +
+              quiz(Q.items, "quiz", Q.stars));
+          }
+
+          if (l.project) {
+            var PR = l.project;
+            sec("project", "Проект", PR.title || "Project", starPill(PR.stars),
+              instr(PR.instruction_ru) + ticks(PR.checklist_ru, "Чек-лист проекта") + model(PR.model, "Показать образец") +
+              ticks(PR.teacher_ticks, "Учитель оценивает") + teach("project", PR.stars));
+          }
+
+          if (l.speaking) {
+            var S = l.speaking;
+            sec("speaking", "Говорение", "Speaking", starPill(S.stars),
+              instr(S.instruction_ru) +
+              (S.cards && S.cards.length ? '<div class="cards">' + S.cards.map(function (c) { return '<div><p class="quote" lang="en">' + fmt(c) + "</p></div>"; }).join("") + "</div>" : "") +
+              model(S.model) + ticks(S.teacher_ticks, "Учитель отмечает") + teach("speaking", S.stars));
+          }
+
+          if (l.writing) {
+            var W = l.writing;
+            var wb = W.word_bank && W.word_bank.length
+              ? '<div><p class="x-note">Банк слов: нажми, чтобы вставить</p><div class="x-bank">' + W.word_bank.map(function (w) { return '<button type="button" data-word="' + esc(w) + '">' + esc(w) + "</button>"; }).join("") + "</div></div>" : "";
+            var see = W.see ? '<div class="aside"><h3>Смотри раздел «Проект»</h3><p class="fineprint">Подписи к комиксу оцениваются вместе с проектом.</p><div class="links"><a class="btn" href="#s-' + esc(W.see) + '">К разделу</a></div></div>' : "";
+            sec("writing", "Письмо", "Writing", starPill(W.stars),
+              instr(W.instruction_ru) + see +
+              (W.see ? "" : '<textarea class="x-area" id="w-area" lang="en" spellcheck="false" aria-label="Твой текст" placeholder="Write here…"></textarea>') +
+              wb + model(W.model) + teach("writing", W.stars));
+          }
+
+          if (l.mediation) {
+            var M = l.mediation;
+            var seeM = M.see ? '<div class="aside"><h3>Смотри «Викторину»</h3><p class="fineprint">Вопросы 11–12 викторины — это медиация.</p><div class="links"><a class="btn" href="#s-' + esc(M.see) + '">К викторине</a></div></div>' : "";
+            sec("mediation", "Медиация", M.type === "sort" ? "Sort the sounds" : "Mediation", starPill(M.stars),
+              instr(M.instruction_ru) + seeM + quiz(M.items, "mediation", M.stars) +
+              (M.followup_ru ? '<div class="aside"><h3>Объясни другу</h3><p>' + fmt(M.followup_ru) + "</p></div>" : "") +
+              (M.items ? "" : teach("mediation", M.stars)));
+          }
+
+          if (l.trophy) {
+            var T = l.trophy;
+            sec("trophy", "Награда", T.name || "Трофей", "",
+              '<div class="x-award is-locked" id="award"><span class="x-award__emo" aria-hidden="true">' + esc(T.emoji || "🏆") + '</span><div><h3>' + esc(T.name) + '</h3><p>' + esc(T.text_ru) +
+              '</p><p class="x-note">' + esc(T.condition_ru) + '</p><p class="x-note" id="award-status"></p></div></div>');
+          } else if (l.badge) {
+            sec("badge", "Значок", l.badge, "",
+              '<div class="x-award is-locked" id="award"><span class="x-award__emo" aria-hidden="true">🏅</span><div><h3>' + esc(l.badge) +
+              '</h3><p>Значок урока ' + l.n + '.</p><p class="x-note" id="award-status"></p></div></div>');
+          }
+
+          var headHtml =
+            '<div class="x-lhead"><div class="head"><p class="head__eyebrow">Урок ' + l.n + " из 24 · Модуль 2 «Travel and Holidays»</p><h2>" + esc(l.title) + "</h2>" + descHtml(l.n) + '<p class="head__sub">' + esc(l.focus || "") +
+            '</p></div><div class="x-pills"><span class="pill">' + esc(l.topic) + '</span><span class="pill">' + esc(l.grammar) + '</span><span class="pill">' + esc(l.badge) + '</span><span class="pill">⭐ ' + l.stars_total +
+            '</span></div><div class="links">' + jumps.join("") + "</div></div>";
+          lessonEl.innerHTML = headHtml + html;
+
+          var stage = $("stage");
+          if (stage) {
+            l.scenes.forEach(function (s, si) {
+              var img = bank.querySelector('img[data-img="' + fileOf(s.img) + '"]');
+              if (img) { img.dataset.scene = si; stage.insertBefore(img, stage.firstChild); }
+            });
+            renderPlayer();
+          }
+          restore(l);
+          updateAll();
+        }
+
+        function restore(l) {
+          var s = st(l.n);
+          Object.keys(s.auto).forEach(function (key) {
+            var box = lessonEl.querySelector('.x-q[data-key="' + key + '"]');
+            var r = REG[key];
+            if (!box || !r) return;
+            var j = optionsOf(r.it).findIndex(function (_, k) { return isCorrect(r.it, k); });
+            solve(box, r, j, true);
+          });
+        }
+
+        /* ---------- player ---------- */
+        function renderPlayer() {
+          if (!P.lines.length || !$("p-line")) return;
+          var c = P.lines[P.idx], ln = c.ln, who = String(ln.who || ""), k = who.toLowerCase();
+          var cls = SPK[k] ? k : "other";
+          $("stage").querySelectorAll("img").forEach(function (img) { img.classList.toggle("is-on", +img.dataset.scene === c.s); });
+          $("p-scene").textContent = "Сцена " + (c.s + 1) + " / " + cur.scenes.length;
+          var w = $("p-who");
+          w.className = "x-who x-who--" + cls;
+          w.textContent = (SPK[k] ? SPK[k] + " " : "") + who;
+          $("p-line").innerHTML = fmt(ln.en);
+          $("p-line").hidden = !P.en;
+          $("p-tr").textContent = ln.ru || "";
+          $("p-tr").hidden = !P.ru;
+          var pct = Math.round(((P.idx + 1) / P.lines.length) * 100);
+          $("p-prog").firstChild.style.width = pct + "%";
+          $("p-prog").setAttribute("aria-valuenow", pct);
+          $("p-count").textContent = "Реплика " + (P.idx + 1) + " из " + P.lines.length + " · ←/→ листать, пробел — Play";
+          $("p-back").disabled = P.idx === 0;
+          $("p-next").disabled = P.idx === P.lines.length - 1;
+          $("p-play").disabled = $("p-replay").disabled = !audioSrc(ln.audio);
+          $("p-auto").setAttribute("aria-pressed", P.auto ? "true" : "false");
+          $("p-ru").setAttribute("aria-pressed", P.ru ? "true" : "false");
+          $("p-en").setAttribute("aria-pressed", P.en ? "true" : "false");
+        }
+        function playLine() {
+          var ln = P.lines[P.idx].ln;
+          var ok = play(ln.audio, $("p-play"), function () {
+            if (P.auto && P.idx < P.lines.length - 1) {
+              setTimeout(function () { if (!P.auto) return; P.idx++; renderPlayer(); playLine(); }, 600);
+            } else if (P.auto) { P.auto = false; renderPlayer(); }
+          });
+          if (!ok && P.auto) { P.auto = false; renderPlayer(); }
+        }
+        function go(d) {
+          var n = P.idx + d;
+          if (n < 0 || n >= P.lines.length) return;
+          stopAudio();
+          P.auto = false;
+          P.idx = n;
+          renderPlayer();
+        }
+
+        /* ---------- answering ---------- */
+        function solve(box, r, j, silent) {
+          box.classList.add("is-solved");
+          box.querySelectorAll(".x-opt").forEach(function (b, k) {
+            b.disabled = true;
+            b.classList.remove("is-bad");
+            if (k === j) { b.classList.add("is-ok"); b.textContent = "✓ " + b.textContent.replace(/^✓ /, ""); }
+          });
+          if (r.hide) { var h = box.querySelector(".x-hide"); if (h) h.textContent = r.it.q; }
+          var fb = box.querySelector(".x-fb");
+          fb.className = "x-fb is-ok";
+          fb.textContent = "✓ Верно! +⭐";
+        }
+        function answer(btn) {
+          var box = btn.closest(".x-q"), key = box.dataset.key, r = REG[key];
+          if (!r || box.classList.contains("is-solved")) return;
+          var j = +btn.dataset.j;
+          if (isCorrect(r.it, j)) {
+            st(cur.n).auto[key] = r.per;
+            solve(box, r, j);
+            updateAll();
+          } else {
+            btn.classList.add("is-bad");
+            btn.disabled = true;
+            var fb = box.querySelector(".x-fb");
+            fb.className = "x-fb is-bad";
+            fb.textContent = "✗ Не так. Попробуй ещё раз!";
+          }
+        }
+
+        /* ---------- counters and awards ---------- */
+        function updateTeach() {
+          var s = st(cur.n);
+          lessonEl.querySelectorAll(".x-teach").forEach(function (t) {
+            var k = t.dataset.teach, max = +t.dataset.max, c = s.teacher[k] || 0;
+            t.querySelector(".x-teach__stars").innerHTML = "⭐".repeat(c) + "<s>" + "⭐".repeat(Math.max(0, max - c)) + "</s>";
+            t.querySelector(".x-teach__add").disabled = c >= max;
+            t.querySelector(".x-teach__undo").disabled = c <= 0;
+          });
+        }
+        function updateAll() {
+          if (!cur) return;
+          LESSONS.forEach(function (l) { var e = $("x-cs-" + l.n); if (e) e.textContent = "⭐ " + show(earned(l)) + " / " + l.stars_total; });
+          var x = earned(cur), total = cur.stars_total;
+          $("counter").textContent = "⭐ " + show(x) + " / " + total;
+          updateTeach();
+          var s = st(cur.n), aw = $("award"), status = $("award-status");
+          if (cur.trophy) {
+            var need = trophyNeed(cur), got = x >= need;
+            if (aw) aw.classList.toggle("is-locked", !got);
+            if (status) status.textContent = got ? "Кубок получен! ⭐ " + show(x) + " / " + total : "Сейчас ⭐ " + show(x) + ", нужно " + need + ".";
+            if (got && !s.shown.trophy) { s.shown.trophy = true; modal(cur.trophy.emoji || "🏆", "Награда модуля", cur.trophy.name, cur.trophy.text_ru); }
+            else if (x >= total && !s.shown.badge && s.shown.trophy) { s.shown.badge = true; modal("🌟", "Все звёзды собраны", cur.badge, "⭐ " + total + " / " + total + ". Отличная работа!"); }
+          } else {
+            var done = x >= total;
+            if (aw) aw.classList.toggle("is-locked", !done);
+            if (status) status.textContent = done ? "Значок получен! ⭐ " + total + " / " + total : "Откроется, когда соберёшь все ⭐: сейчас " + show(x) + " / " + total + ".";
+            if (done && !s.shown.badge) { s.shown.badge = true; modal("🏅", "Урок " + cur.n + " пройден", cur.badge, "Собраны все ⭐ " + total + " / " + total + ". Поздравляем!"); }
+          }
+        }
+        var lastFocus = null;
+        function modal(emo, head, title, text) {
+          lastFocus = document.activeElement;
+          $("modal-emo").textContent = emo;
+          $("modal-head").textContent = head;
+          $("modal-title").firstChild.textContent = title;
+          $("modal-text").textContent = text || "";
+          $("modal").hidden = false;
+          $("modal-close").focus();
+        }
+        function closeModal() { $("modal").hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+        $("modal-close").addEventListener("click", closeModal);
+        $("modal").addEventListener("click", function (e) { if (e.target === this) closeModal(); });
+
+        /* ---------- events ---------- */
+        lessonEl.addEventListener("click", function (e) {
+          var t = e.target;
+          var opt = t.closest(".x-opt");
+          if (opt) return answer(opt);
+          var id = (t.closest("button") || {}).id;
+          if (id === "p-back") return go(-1);
+          if (id === "p-next") return go(1);
+          if (id === "p-play") { if (playingBtn === $("p-play") && !au.paused) { P.auto = false; stopAudio(); renderPlayer(); } else playLine(); return; }
+          if (id === "p-replay") return playLine();
+          if (id === "p-auto") { P.auto = !P.auto; renderPlayer(); if (P.auto) playLine(); else stopAudio(); return; }
+          if (id === "p-ru") { P.ru = !P.ru; renderPlayer(); return; }
+          if (id === "p-en") { P.en = !P.en; renderPlayer(); return; }
+          var a = t.closest("[data-audio]");
+          if (a) {
+            if (playingBtn === a && !au.paused) stopAudio();
+            else { P.auto = false; if ($("p-auto")) renderPlayer(); play(a.dataset.audio, a); }
+            return;
+          }
+          var tw = t.closest(".x-teach");
+          if (tw && t.closest(".btn")) {
+            var s = st(cur.n), k = tw.dataset.teach, max = +tw.dataset.max, c = s.teacher[k] || 0;
+            if (t.closest(".x-teach__add")) c = Math.min(max, c + 1);
+            else c = Math.max(0, c - 1);
+            s.teacher[k] = c;
+            return updateAll();
+          }
+          var wb = t.closest("[data-word]");
+          if (wb) {
+            var ta = $("w-area");
+            if (!ta) return;
+            var w = wb.dataset.word, st0 = ta.selectionStart || ta.value.length, en = ta.selectionEnd || st0;
+            var before = ta.value.slice(0, st0), after = ta.value.slice(en);
+            var pad = before && !/\s$/.test(before) ? " " : "";
+            ta.value = before + pad + w + " " + after;
+            var pos = (before + pad + w + " ").length;
+            ta.focus();
+            ta.setSelectionRange(pos, pos);
+          }
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !$("modal").hidden) return closeModal();
+          if (!$("p-line") || e.target.closest("textarea, input, select, [contenteditable]")) return;
+          if (!$("modal").hidden) return;
+          if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+          else if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+          else if (e.key === " " && !e.target.closest("button, a")) { e.preventDefault(); playLine(); }
+        });
+        $("reset").addEventListener("click", function () {
+          if (!cur) return;
+          state[cur.n] = { auto: {}, teacher: {}, shown: {} };
+          renderLesson(cur);
+          lessonEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+
+        function openLesson(n, scroll) {
+          var l = LESSONS.find(function (x) { return x.n === n; });
+          if (!l) return;
+          cur = l;
+          document.querySelectorAll("[data-open]").forEach(function (b) { b.setAttribute("aria-current", +b.dataset.open === n ? "true" : "false"); });
+          renderLesson(l);
+          if (scroll) lessonEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        function linkedLesson() {
+          var m = String(location.hash || "").match(/^#lesson-(\d+)$/i);
+          if (!m) m = String(location.search || "").match(/[?&]lesson=(\d+)/i);
+          if (!m) return null;
+          var n = +m[1];
+          return LESSONS.some(function (x) { return x.n === n; }) ? n : null;
+        }
+        var startN = linkedLesson();
+        if (startN != null) openLesson(startN, true);
+        else if (LESSONS.length) openLesson(LESSONS[0].n, false);
+        window.addEventListener("hashchange", function () {
+          var n = linkedLesson();
+          if (n != null && /^#lesson-/i.test(location.hash)) openLesson(n, true);
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "iteration": 0,
+  "url": "https://hark-media-prod.s3.us-west-2.amazonaws.com/sessions/dbe3c890-b08d-448e-be1d-7f991f3ff095/artifacts/77472e34-2a1/website/index.html?X-Amz-Algorithm=AWS4-HMAC-SHA256\u0026X-Amz-Checksum-Mode=ENABLED\u0026X-Amz-Credential=ASIAYDK6IPIWXUUOLX3H%2F20261222%2Fus-west-2%2Fs3%2Faws4_request\u0026X-Amz-Date=20261222T114940Z\u0026X-Amz-Expires=900\u0026X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGMaCXVzLXdlc3QtMiJGMEQCIEg1GM4QhGklZftX12hWPikbGe%2BVQsF%2BU%2F4PiQBBmMEYAiA6JojDNg%2Fz9P6kKf1sfGH9kavQyqmh2a04OtdtzNL6MSrzBAgsEAAaDDU1NjkzMjgyMzU5NyIM4CwIv7bti%2FatpCkLKtAEiOfqu%2F6%2F0FZlHIIcK33WYhnBs%2Fq2IDaVGqWQMGcc03UtV52oG6cqSOgM%2BidAPlHNiOhXRW1JtgiW4dMV97LOxLqXwnQplbh6CUnDoF9haT1kh9aRHHW3xMvLfFZspnxS3EEDz%2BjTtIw8aJmsUI6grgDJItJLP9TUla5tr%2FD227fezLPInkUq0gV4MC53y3fD5fTPV1AzKeppKfAJtbYDUIt69M7LK5EvRxGoxYoLn30ndr4pK38Jx92IaObuKV%2FBc8iXsD8USJcykbJcjo4Orrto4ksCdX%2BCxm%2B16OVVcSCPl7XVhD3Owjwig%2FqbhVTwmPo5oFObKnM0KT705oKkAnA7s2DbO7%2Bfr2UOwfcNCX3zWYK2BlByEay%2Fu6QHI0vGpHU%2B6llJwy11FqUAA3j%2FSO%2BKZQINKn%2FEiXQraQ1ZRreqBAPfpVwYBoMgnt7%2FNgniqJlwRWGLwNFuRCbJpgfsehMcL7udI3QPr0j9IbPqgSTw7561rabPy1CJzo0JP4WtbUCsQpRQV0sVxoM5GAdikquiLeZ9yrnQeMlXJ4zvqDyIGHNnJMjtN4YlWNsoJ%2Bfg1A7en1npNSUDDv7V83sNv0AvQzTq1jX7cgfhYMhMrkV6iDStPFJe3HLMiu8mYtBniFQO7KP%2BS6pE0uU5KprBDBKXSBt4oGskFwmfCLh9UkVsAcGO13UWdNEfg62Ma4QR9lA0qyqEB%2FhaGdlDoMtqa5vz1lRlh31bY%2FP5Ki76%2ByfRKKVvvB7we%2FvmrsD28NOSbQGIX%2FJ1mYnJKlPhGm6r5zDJsanZBjqZAVLKai3qe7oXancdvs45Icxsu7TqPxHnotgpxQ280PhIhpXviLHYseYWJNx6%2Bhv5VyKYn0J3IG4%2FGHKfgBNN5ALjfpOiPDpcW79vSxv2ZdeqrRJI6MKm%2BE2iZJhAdGscENIv%2B10wkCbZGfm1SnOYTn4gFfcq6I3FiY8HiKLuPKempb5TqjkG3HdkGdWPkmLv3mj2jqFxzR8SnQ%3D%3D\u0026X-Amz-SignedHeaders=host\u0026x-id=GetObject\u0026X-Amz-Signature=5436fe9f9bd7dae9b60d8fd07ae2850c37d1eefec3e123d9c33c666bb6c4dbe7",
+  "viewports": [
+    {
+      "width": 375,
+      "height": 667
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "buttons_skipped": true,
+      "low_contrast": [
+        {
+          "selector": "main.main \u003e section.hero \u003e div.hero__copy \u003e p.fineprint",
+          "text": "Daily routine words and telling the time",
+          "ratio": 2.72,
+          "fg": "#636366",
+          "bg": "#161f39",
+          "required": 4.5
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800
+    }
+  ]
+}

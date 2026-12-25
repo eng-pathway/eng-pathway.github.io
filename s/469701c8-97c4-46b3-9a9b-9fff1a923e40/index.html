@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>English Pathway главная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <style>
+      /* Extra scrim in the lower-left so the title stays readable over the bright illustration */
+      .x-scrim {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background: radial-gradient(ellipse 75% 85% at 0% 100%, var(--hero-scrim-strong) 0%, var(--hero-scrim-soft) 55%, transparent 80%);
+      }
+      .x-grades {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+        gap: 12px;
+      }
+      .x-grade {
+        display: grid;
+        gap: 6px;
+        align-content: start;
+        min-height: 112px;
+        padding: 16px 18px;
+        border-radius: var(--r-m);
+        border: 1px solid var(--stroke-primary);
+        background: var(--fill-primary-on);
+        color: var(--text-primary);
+        font: var(--type-body);
+        text-align: left;
+        cursor: pointer;
+        transition: background var(--dur-quick) var(--ease-out), color var(--dur-quick) var(--ease-out);
+      }
+      .x-grade:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-grade:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+      .x-grade__name { font: var(--type-heading); }
+      .x-grade__level { font: var(--type-small); color: var(--text-secondary); }
+      .x-grade__badge {
+        justify-self: start;
+        margin-top: 4px;
+        padding: 3px 10px;
+        border-radius: var(--r-pill);
+        border: 1px solid var(--stroke-primary);
+        font: var(--type-tag);
+      }
+      .x-grade.is-ready .x-grade__badge { border-color: var(--fill-system-green); }
+      .x-grade[aria-pressed="true"] { background: var(--fill-primary); color: var(--text-primary-on); border-color: var(--fill-primary); }
+      .x-grade[aria-pressed="true"] .x-grade__level { color: var(--text-secondary-on); }
+      .x-grade[aria-pressed="true"] .x-grade__badge { border-color: var(--stroke-primary-on); }
+      .x-mod-links { margin: 0 0 8px; }
+      .checklist__item .x-summary { display: block; margin-top: 2px; font: var(--type-caption); color: var(--text-secondary); }
+      .x-soon .checklist__item { color: var(--text-secondary); font-weight: var(--weight-medium); }
+      .x-flow {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+        gap: 12px;
+        counter-reset: x-flow;
+      }
+      .x-flow li {
+        display: grid;
+        gap: 8px;
+        padding: 18px 20px;
+        border-radius: var(--r-m);
+        background: var(--fill-tertiary);
+        font: var(--type-body-strong);
+        counter-increment: x-flow;
+      }
+      .x-flow li::before { content: counter(x-flow); font: var(--type-figure); font-variant-numeric: tabular-nums; }
+      #grade { scroll-margin-top: 80px; }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="pathway_hero.png" alt="Дорожка от кубиков ABC к выпускной шапочке и глобусу, по ней идут ученики всех возрастов" />
+          <div class="x-scrim" aria-hidden="true"></div>
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Учитель JSG · 1–11 класс</p>
+            <h1>English Pathway</h1>
+            <p class="hero__sub">Английский с 1 по 11 класс: от алфавита до B2/C1. Каждый урок: аудирование, чтение, говорение, письмо, медиация и звёзды ⭐</p>
+            <p class="hero__meta" id="hero-meta">11 классов · 4 модуля и 24 урока в каждом</p>
+          </div>
+          <aside class="callout" aria-label="Готово сейчас">
+            <p class="callout__head">Готово сейчас</p>
+            <p class="callout__lead"><strong>4 класс открыт.</strong> Все 24 урока можно проводить уже сегодня.</p>
+            <a class="btn" href="#grade" data-grade="4">Открыть 4 класс</a>
+          </aside>
+        </section>
+
+        <section class="section" id="grades" data-nav="Классы">
+          <div class="head">
+            <p class="head__eyebrow">Шаг 1</p>
+            <h2>Выберите класс</h2>
+            <p class="head__sub">У каждого класса 4 модуля и 24 урока.</p>
+          </div>
+          <div class="x-grades" id="grade-buttons" role="group" aria-label="Классы"></div>
+        </section>
+
+        <section class="section" id="grade" data-nav="Уроки" aria-live="polite">
+          <div class="head">
+            <p class="head__eyebrow">Шаг 2 · модули и уроки</p>
+            <h2 id="grade-title">4 класс</h2>
+            <p class="head__sub" id="grade-heroes"></p>
+          </div>
+          <div class="steps" id="grade-modules"></div>
+          <p class="fineprint">🏆 Уроки 6, 12 и 18: повторение, мини-проект и награда модуля. 🎓 Урок 24: итоговый тест и сертификат.</p>
+        </section>
+
+        <section class="section" id="lesson" data-nav="Урок">
+          <div class="head">
+            <h2>Как устроен урок</h2>
+            <p class="head__sub">Восемь шагов, одинаковых для каждого урока.</p>
+          </div>
+          <ol class="x-flow">
+            <li>Разминка</li>
+            <li>Слова со звуком</li>
+            <li>Мультфильм</li>
+            <li>Аудирование и чтение</li>
+            <li>Грамматика</li>
+            <li>Говорение</li>
+            <li>Письмо и медиация</li>
+            <li>Звёзды и награда</li>
+          </ol>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>©JSG. Все права защищены</p>
+        <nav aria-label="Назад к разделам" data-auto></nav>
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+    <script src="pathway_data.js"></script>
+    <script>
+      /*
+        КАК ДОПОЛНЯТЬ ПРОГРАММУ (всё берётся из window.PATHWAY в pathway_data.js):
+        • Чтобы открыть готовый урок: найдите его в нужном классе и модуле,
+          добавьте url: "https://..." и поставьте status: "Готов".
+          Урок станет ссылкой «Открыть урок» (откроется в новой вкладке).
+        • Если у модуля есть url, в его карточке появится кнопка «Открыть модуль».
+        • ready: true у класса показывает на кнопке класса «Готово ✅ 24 урока».
+      */
+      (function () {
+        var DATA = window.PATHWAY || [];
+        var DEFAULT_GRADE = 4;
+        var esc = function (s) {
+          return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+          });
+        };
+        var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+        var isReady = function (l) { return l.status === "Готов" && !!l.url; };
+
+        var total = 0;
+        DATA.forEach(function (g) { g.modules.forEach(function (m) { total += m.lessons.length; }); });
+        document.getElementById("hero-meta").textContent = DATA.length + " классов · " + total + " уроков · 4 модуля и 24 урока в каждом классе";
+
+        var btnWrap = document.getElementById("grade-buttons");
+        btnWrap.innerHTML = DATA.map(function (g) {
+          var count = 0, all = 0;
+          g.modules.forEach(function (m) { m.lessons.forEach(function (l) { all++; if (isReady(l)) count++; }); });
+          var badge = g.ready ? "Готово ✅ " + count + " урока" : count > 0 ? "Готово " + count + " из " + all : "Скоро";
+          var green = g.ready || count > 0;
+          return '<button type="button" class="x-grade' + (green ? " is-ready" : "") + '" data-grade="' + g.grade + '" aria-pressed="false" aria-controls="grade">' +
+            '<span class="x-grade__name">' + g.grade + " класс</span>" +
+            '<span class="x-grade__level">' + esc(g.level) + "</span>" +
+            '<span class="x-grade__badge">' + esc(badge) + "</span></button>";
+        }).join("");
+
+        function lessonRow(l) {
+          var ready = isReady(l);
+          var icon = l.n === 24 ? " 🎓" : l.n % 6 === 0 ? " 🏆" : "";
+          var note = l.n === 24 ? "Тест + сертификат" : l.n % 6 === 0 ? "Повторение + мини-проект + награда" : "";
+          return '<li class="' + (ready ? "" : "x-soon") + '">' +
+            '<span class="checklist__item">' + l.n + ". " + '<span lang="en">' + esc(l.title) + "</span>" + icon +
+            "<small>" + esc(l.topic) + "</small>" +
+            (l.summary ? '<small class="x-summary" lang="en">' + esc(l.summary) + "</small>" : "") + "</span>" +
+            (ready ? '<span class="chip chip--solid">Готов</span>' : '<span class="chip">Скоро</span>') +
+            '<span class="checklist__note">' + esc(note) + "</span>" +
+            (ready ? '<a class="btn" href="' + esc(l.url) + '" >Открыть урок</a>' : "") +
+            "</li>";
+        }
+
+        function render(n) {
+          var g = DATA.filter(function (x) { return x.grade === n; })[0];
+          if (!g) return;
+          document.getElementById("grade-title").textContent = g.grade + " класс · " + g.level;
+          document.getElementById("grade-heroes").textContent = "Герои: " + g.heroes;
+          document.getElementById("grade-modules").innerHTML = g.modules.map(function (m) {
+            var first = m.lessons[0].n, last = m.lessons[m.lessons.length - 1].n;
+            var done = m.lessons.filter(isReady).length;
+            return '<article class="step">' +
+              '<div class="step__intro"><p class="step__num">' + pad(m.n) + '</p><p class="step__eyebrow">Уроки ' + first + "–" + last + "</p></div>" +
+              "<div><h3>Модуль " + m.n + ': <span lang="en">' + esc(m.title) + "</span></h3>" +
+              '<ul class="step__pills"><li><b>' + m.lessons.length + "</b> уроков</li><li><b>" + done + "</b> готово</li></ul>" +
+              (m.url ? '<div class="links x-mod-links"><a class="btn" href="' + esc(m.url) + '" >Открыть модуль</a></div>' : "") +
+              '<ul class="checklist">' + m.lessons.map(lessonRow).join("") + "</ul></div></article>";
+          }).join("");
+          Array.prototype.forEach.call(btnWrap.querySelectorAll(".x-grade"), function (b) {
+            b.setAttribute("aria-pressed", String(Number(b.dataset.grade) === n));
+          });
+        }
+
+        function choose(n) {
+          render(n);
+          var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          document.getElementById("grade").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        }
+
+        document.addEventListener("click", function (e) {
+          var t = e.target.closest("[data-grade]");
+          if (!t) return;
+          e.preventDefault();
+          choose(Number(t.dataset.grade));
+        });
+
+        render(DEFAULT_GRADE);
+      })();
+    </script>
+  </body>
+</html>

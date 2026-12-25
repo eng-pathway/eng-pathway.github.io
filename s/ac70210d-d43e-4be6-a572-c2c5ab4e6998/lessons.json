@@ -1,0 +1,2719 @@
+[
+  {
+    "grade": 1,
+    "level": "Pre-A1",
+    "heroes": "Ben, Mia and Robo",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Hello, Robo!",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Hello, Ben! Hello, Robo!",
+            "topic": "приветствие, знакомство",
+            "vocab": "hello, hi, bye, I'm",
+            "grammar": "I'm…; интонация приветствия",
+            "skills": "фокус — говорение: мини-диалог (+ все навыки)",
+            "stars": "приветствие, имя, песенка"
+          },
+          {
+            "n": 2,
+            "title": "Robo's Magic Sounds: A–G",
+            "topic": "звуки и буквы A–G устно",
+            "vocab": "apple, ball, cat, dog",
+            "grammar": "звуки [æ] [b] [k]; алфавит устно",
+            "skills": "фокус — аудирование: узнать звук (+ все навыки)",
+            "stars": "узнал звук, повторил слово"
+          },
+          {
+            "n": 3,
+            "title": "Count with Robo: 1–5",
+            "topic": "цифры 1–5",
+            "vocab": "one–five",
+            "grammar": "How many? Five.",
+            "skills": "фокус — аудирование: счёт на слух (+ все навыки)",
+            "stars": "счёт, ответ на How many"
+          },
+          {
+            "n": 4,
+            "title": "Mia's Colours",
+            "topic": "цвета",
+            "vocab": "red, blue, green, yellow",
+            "grammar": "It's red.; звук [r]",
+            "skills": "фокус — аудирование: TPR-игра (+ все навыки)",
+            "stars": "цвета, команда Show me"
+          },
+          {
+            "n": 5,
+            "title": "Robo's Alphabet: H–N",
+            "topic": "звуки H–N, команды",
+            "vocab": "hen, jam, kite, nut; stand up",
+            "grammar": "команды (imperatives)",
+            "skills": "фокус — аудирование: команды (+ все навыки)",
+            "stars": "выполнил команды, назвал звуки"
+          },
+          {
+            "n": 6,
+            "title": "Robo's Review Party: My Name Badge",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Hello, Robo!»",
+            "grammar": "повтор: I'm…, It's…, звуки A–N, команды",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Звёздочка Robo»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "My Toys and Things",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "Ben's Toy Box",
+            "topic": "игрушки",
+            "vocab": "ball, doll, car, teddy",
+            "grammar": "This is a…",
+            "skills": "фокус — говорение: назвать игрушку (+ все навыки)",
+            "stars": "назвал игрушки"
+          },
+          {
+            "n": 8,
+            "title": "An Apple or a Ball?",
+            "topic": "вещи, a/an",
+            "vocab": "apple, egg, bag, pen",
+            "grammar": "a / an",
+            "skills": "фокус — говорение + аудирование (+ все навыки)",
+            "stars": "a/an без ошибок"
+          },
+          {
+            "n": 9,
+            "title": "Count with Robo: 6–10",
+            "topic": "цифры 6–10",
+            "vocab": "six–ten",
+            "grammar": "plural -s: two balls",
+            "skills": "фокус — говорение: счёт предметов (+ все навыки)",
+            "stars": "счёт, окончание -s"
+          },
+          {
+            "n": 10,
+            "title": "Robo's Alphabet: O–U",
+            "topic": "звуки O–U устно",
+            "vocab": "orange, pig, queen, sun",
+            "grammar": "звуки [ɒ] [ʌ] [kw]",
+            "skills": "фокус — аудирование: звуки (+ все навыки)",
+            "stars": "звуки, рифмовка"
+          },
+          {
+            "n": 11,
+            "title": "Have You Got a Pen?",
+            "topic": "школьные вещи",
+            "vocab": "pen, pencil, book, rubber",
+            "grammar": "Have you got…? Yes, I have. (устно)",
+            "skills": "фокус — говорение: диалог (+ все навыки)",
+            "stars": "вопрос и ответ"
+          },
+          {
+            "n": 12,
+            "title": "Robo's Review Party: My Toy Box Poster",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «My Toys and Things»",
+            "grammar": "повтор: This is a/an…, plural -s, Have you got?",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Кубок игрушек»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "My Family and Me",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Meet Mia's Family",
+            "topic": "семья",
+            "vocab": "mum, dad, sister, brother, granny",
+            "grammar": "This is my…",
+            "skills": "фокус — говорение: представить семью (+ все навыки)",
+            "stars": "представил семью"
+          },
+          {
+            "n": 14,
+            "title": "Robo's Alphabet: V–Z",
+            "topic": "звуки V–Z, весь алфавит",
+            "vocab": "van, wolf, box, yo-yo, zoo",
+            "grammar": "алфавитная песня",
+            "skills": "фокус — аудирование: песня (+ все навыки)",
+            "stars": "спел алфавит"
+          },
+          {
+            "n": 15,
+            "title": "I'm Happy, Robo Is Sad",
+            "topic": "эмоции, размер",
+            "vocab": "happy, sad, big, small",
+            "grammar": "I'm… / He's… / It's…",
+            "skills": "фокус — говорение: показать эмоцию (+ все навыки)",
+            "stars": "назвал и показал эмоции"
+          },
+          {
+            "n": 16,
+            "title": "Head, Shoulders, Knees and Toes",
+            "topic": "части тела",
+            "vocab": "head, arms, legs, eyes, nose",
+            "grammar": "команды Touch your…; plural",
+            "skills": "фокус — аудирование: TPR-песня (+ все навыки)",
+            "stars": "показал, спел"
+          },
+          {
+            "n": 17,
+            "title": "Robo Has Got One Wheel",
+            "topic": "описание робота",
+            "vocab": "wheel, arms, eyes, sky-blue",
+            "grammar": "I've got… / It's got… (устно)",
+            "skills": "фокус — говорение: описание (+ все навыки)",
+            "stars": "описал Robo"
+          },
+          {
+            "n": 18,
+            "title": "Robo's Review Party: My Family Tree",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «My Family and Me»",
+            "grammar": "повтор: This is my…, I've got…, команды",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Семейная медаль»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Animals Around Us",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Ben at the Farm",
+            "topic": "домашние животные",
+            "vocab": "cow, hen, duck, horse",
+            "grammar": "It's a… Is it a…?",
+            "skills": "фокус — аудирование: звуки животных (+ все навыки)",
+            "stars": "угадал животных"
+          },
+          {
+            "n": 20,
+            "title": "Wild Animals at the Zoo",
+            "topic": "дикие животные",
+            "vocab": "lion, monkey, tiger, elephant",
+            "grammar": "a/an, plural -s",
+            "skills": "фокус — говорение: назвать и сосчитать (+ все навыки)",
+            "stars": "назвал, сосчитал"
+          },
+          {
+            "n": 21,
+            "title": "My Pet Is Brown",
+            "topic": "питомцы + цвета",
+            "vocab": "cat, dog, fish, rabbit",
+            "grammar": "I've got a… It's brown.",
+            "skills": "фокус — говорение: рассказ о питомце (+ все навыки)",
+            "stars": "рассказал о питомце"
+          },
+          {
+            "n": 22,
+            "title": "Jump Like a Frog!",
+            "topic": "действия животных",
+            "vocab": "jump, swim, run, fly",
+            "grammar": "команды: Jump! Swim!",
+            "skills": "фокус — аудирование: TPR (+ все навыки)",
+            "stars": "выполнил команды"
+          },
+          {
+            "n": 23,
+            "title": "Mia's Animal Riddles",
+            "topic": "обобщение года",
+            "vocab": "животные, цвета, числа",
+            "grammar": "Is it…? Have you got…?",
+            "skills": "фокус — медиация: объяснить жестом/словом (+ все навыки)",
+            "stars": "загадал, отгадал"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (Pre-A1)",
+            "topic": "Итоговый урок: тест уровня + сертификат",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: Is it a…?, plural, Have you got?, команды",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 2,
+    "level": "Pre-A1/A1",
+    "heroes": "Ben, Mia and Robo",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Letters and Sounds",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Back to School with Ben, Mia and Robo",
+            "topic": "знакомство, буквы",
+            "vocab": "names, letters, friend",
+            "grammar": "to be: I am, you are",
+            "skills": "фокус — говорение: знакомство (+ все навыки)",
+            "stars": "знакомство, буквы"
+          },
+          {
+            "n": 2,
+            "title": "Robo Reads: Closed Syllable",
+            "topic": "закрытый слог",
+            "vocab": "cat, pen, pig, dog, bus",
+            "grammar": "правило закрытого слога",
+            "skills": "фокус — чтение: слова (+ все навыки)",
+            "stars": "прочитал слова"
+          },
+          {
+            "n": 3,
+            "title": "Robo Reads: Magic E",
+            "topic": "открытый слог, немая e",
+            "vocab": "cake, bike, nose, tube",
+            "grammar": "открытый слог, magic e",
+            "skills": "фокус — чтение: пары слов (+ все навыки)",
+            "stars": "прочитал пары слов"
+          },
+          {
+            "n": 4,
+            "title": "Numbers 11–20 with Mia",
+            "topic": "цифры 11–20, возраст",
+            "vocab": "eleven–twenty",
+            "grammar": "How old are you? I'm…",
+            "skills": "фокус — аудирование: диктант цифр (+ все навыки)",
+            "stars": "диктант цифр"
+          },
+          {
+            "n": 5,
+            "title": "He Is Ben, She Is Mia",
+            "topic": "описание людей",
+            "vocab": "tall, short, happy, friend",
+            "grammar": "to be: he/she/it is, they are",
+            "skills": "фокус — говорение: описание (+ все навыки)",
+            "stars": "предложения с is/are"
+          },
+          {
+            "n": 6,
+            "title": "Robo's Review Party: ABC Book Page",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Letters and Sounds»",
+            "grammar": "повтор: to be, открытый/закрытый слог, 11–20",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Буквенный кубок»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Yummy Food",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "Sh! Ch! Fish and Chips",
+            "topic": "буквосочетания sh, ch",
+            "vocab": "fish, chips, cheese, shop",
+            "grammar": "чтение sh/ch",
+            "skills": "фокус — чтение: слова и фразы (+ все навыки)",
+            "stars": "прочитал sh/ch"
+          },
+          {
+            "n": 8,
+            "title": "Mia's Lunch Box",
+            "topic": "еда",
+            "vocab": "apple, bread, milk, sandwich",
+            "grammar": "have got / has got",
+            "skills": "фокус — говорение: что в ланчбоксе (+ все навыки)",
+            "stars": "составил ланч"
+          },
+          {
+            "n": 9,
+            "title": "I Like Ice Cream",
+            "topic": "любимая еда",
+            "vocab": "ice cream, pizza, juice, soup",
+            "grammar": "I like / I don't like",
+            "skills": "фокус — говорение: опрос (+ все навыки)",
+            "stars": "опрос класса"
+          },
+          {
+            "n": 10,
+            "title": "Three Green Peas: Th and Ee",
+            "topic": "буквосочетания th, ee",
+            "vocab": "three, thin, tree, green",
+            "grammar": "th [θ][ð], ee [iː]",
+            "skills": "фокус — чтение + фонетика (+ все навыки)",
+            "stars": "скороговорка, чтение"
+          },
+          {
+            "n": 11,
+            "title": "Whose Sandwich?",
+            "topic": "еда и принадлежность",
+            "vocab": "sandwich, cake, plate, cup",
+            "grammar": "my / your / his / her",
+            "skills": "фокус — говорение: игра «Чьё?» (+ все навыки)",
+            "stars": "притяжательные верно"
+          },
+          {
+            "n": 12,
+            "title": "Robo's Review Party: Healthy Plate Poster",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Yummy Food»",
+            "grammar": "повтор: have got, sh/ch/th/ee, my/your/his/her",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Золотая ложка»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Clothes and Weather",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Ben's Red Hoodie",
+            "topic": "одежда",
+            "vocab": "hoodie, T-shirt, jeans, shoes",
+            "grammar": "He's got a…",
+            "skills": "фокус — говорение: описание одежды (+ все навыки)",
+            "stars": "описал одежду"
+          },
+          {
+            "n": 14,
+            "title": "Look at the Moon: Oo",
+            "topic": "буквосочетание oo",
+            "vocab": "moon, boot, book, look",
+            "grammar": "oo долгий [uː] / краткий [ʊ]",
+            "skills": "фокус — чтение: слова (+ все навыки)",
+            "stars": "прочитал oo"
+          },
+          {
+            "n": 15,
+            "title": "What's the Weather Like?",
+            "topic": "погода",
+            "vocab": "sunny, rainy, windy, cold",
+            "grammar": "It's sunny.",
+            "skills": "фокус — аудирование: прогноз (+ все навыки)",
+            "stars": "понял прогноз"
+          },
+          {
+            "n": 16,
+            "title": "Robo Can't Swim!",
+            "topic": "умения",
+            "vocab": "swim, ride, sing, dance",
+            "grammar": "can / can't",
+            "skills": "фокус — говорение: диалог (+ все навыки)",
+            "stars": "диалог про умения"
+          },
+          {
+            "n": 17,
+            "title": "Dress Mia for the Weather",
+            "topic": "одежда + погода",
+            "vocab": "coat, hat, scarf, boots",
+            "grammar": "It's cold. Put on…",
+            "skills": "фокус — медиация: совет другу (+ все навыки)",
+            "stars": "подобрал одежду"
+          },
+          {
+            "n": 18,
+            "title": "Robo's Review Party: Weather & Clothes Chart",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Clothes and Weather»",
+            "grammar": "повтор: can/can't, oo, have got",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Радужный зонтик»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "My Home",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Welcome to Robo's House",
+            "topic": "комнаты",
+            "vocab": "kitchen, bedroom, bathroom, hall",
+            "grammar": "There is / There are",
+            "skills": "фокус — говорение: описание дома (+ все навыки)",
+            "stars": "описал комнату"
+          },
+          {
+            "n": 20,
+            "title": "Where Is the Cat? In, On, Under",
+            "topic": "предлоги места",
+            "vocab": "in, on, under, next to",
+            "grammar": "prepositions of place",
+            "skills": "фокус — аудирование: найди предмет (+ все навыки)",
+            "stars": "нашёл предметы"
+          },
+          {
+            "n": 21,
+            "title": "Is There a Bed in Mia's Room?",
+            "topic": "мебель",
+            "vocab": "bed, table, chair, sofa",
+            "grammar": "Is there…? Are there…?",
+            "skills": "фокус — говорение: вопросы (+ все навыки)",
+            "stars": "вопросы-ответы"
+          },
+          {
+            "n": 22,
+            "title": "Robo Reads a Story",
+            "topic": "короткая история",
+            "vocab": "лексика дома",
+            "grammar": "все правила чтения слогов",
+            "skills": "фокус — чтение: история (+ все навыки)",
+            "stars": "прочитал историю"
+          },
+          {
+            "n": 23,
+            "title": "My Dream Room",
+            "topic": "описание своей комнаты",
+            "vocab": "лексика дома, цвета",
+            "grammar": "there is/are + предлоги",
+            "skills": "фокус — письмо: 3–4 предложения (+ все навыки)",
+            "stars": "описание комнаты"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (Pre-A1/A1)",
+            "topic": "Итоговый урок: тест уровня + сертификат",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: there is/are, предлоги места",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 3,
+    "level": "A1",
+    "heroes": "Ben, Mia and Robo",
+    "modules": [
+      {
+        "n": 1,
+        "title": "School Days",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Robo Goes to School",
+            "topic": "школа, предметы",
+            "vocab": "Maths, Art, PE, English",
+            "grammar": "to be, have got (повтор)",
+            "skills": "фокус — говорение: рассказ о школе (+ все навыки)",
+            "stars": "рассказ о школе"
+          },
+          {
+            "n": 2,
+            "title": "Our Classroom Rules",
+            "topic": "правила класса",
+            "vocab": "listen, open, don't run",
+            "grammar": "imperatives, Don't…",
+            "skills": "фокус — чтение: правила (+ все навыки)",
+            "stars": "понял правила"
+          },
+          {
+            "n": 3,
+            "title": "Numbers to 100: Robo's Maths",
+            "topic": "цифры до 100",
+            "vocab": "twenty–a hundred",
+            "grammar": "How many…? числа",
+            "skills": "фокус — аудирование: числа (+ все навыки)",
+            "stars": "диктант чисел"
+          },
+          {
+            "n": 4,
+            "title": "Mia's Questions: Who? What? Where?",
+            "topic": "вопросы о школе",
+            "vocab": "who, what, where, when",
+            "grammar": "wh-questions",
+            "skills": "фокус — говорение: интервью (+ все навыки)",
+            "stars": "задал вопросы"
+          },
+          {
+            "n": 5,
+            "title": "Two Children, Three Mice",
+            "topic": "неправильные мн. ч.",
+            "vocab": "children, mice, feet, teeth",
+            "grammar": "irregular plurals",
+            "skills": "фокус — письмо: формы (+ все навыки)",
+            "stars": "правильные формы"
+          },
+          {
+            "n": 6,
+            "title": "Robo's Review Party: My School Timetable",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «School Days»",
+            "grammar": "повтор: imperatives, wh-questions, irregular plurals, 1–100",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Школьный значок»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "My Day",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "What Time Is It, Robo?",
+            "topic": "время",
+            "vocab": "o'clock, half past, quarter",
+            "grammar": "telling the time",
+            "skills": "фокус — аудирование: время (+ все навыки)",
+            "stars": "назвал время"
+          },
+          {
+            "n": 8,
+            "title": "We Get Up at Seven",
+            "topic": "распорядок дня",
+            "vocab": "get up, have breakfast, go to school",
+            "grammar": "Present Simple: I/you/we/they",
+            "skills": "фокус — говорение: мой день (+ все навыки)",
+            "stars": "рассказал распорядок"
+          },
+          {
+            "n": 9,
+            "title": "Do You Like Mondays?",
+            "topic": "дни недели",
+            "vocab": "Monday–Sunday",
+            "grammar": "Do you…? Yes, I do / No, I don't",
+            "skills": "фокус — говорение: диалог (+ все навыки)",
+            "stars": "диалог"
+          },
+          {
+            "n": 10,
+            "title": "Mia's Diary",
+            "topic": "чтение дневника",
+            "vocab": "morning, afternoon, evening",
+            "grammar": "at / on / in (время)",
+            "skills": "фокус — чтение: дневник (+ все навыки)",
+            "stars": "понял текст"
+          },
+          {
+            "n": 11,
+            "title": "Good Night, Robo",
+            "topic": "вечерний распорядок",
+            "vocab": "brush teeth, read, go to bed",
+            "grammar": "PS negatives: don't",
+            "skills": "фокус — письмо: мой вечер (+ все навыки)",
+            "stars": "4 предложения"
+          },
+          {
+            "n": 12,
+            "title": "Robo's Review Party: My Day Clock",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «My Day»",
+            "grammar": "повтор: Present Simple (I/you/we/they), время",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Волшебные часы»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Hobbies and Fun",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "I Like Dancing!",
+            "topic": "хобби",
+            "vocab": "dancing, painting, swimming",
+            "grammar": "like + -ing",
+            "skills": "фокус — говорение: о хобби (+ все навыки)",
+            "stars": "рассказал о хобби"
+          },
+          {
+            "n": 14,
+            "title": "Ben Can Skate, Robo Can't",
+            "topic": "умения, спорт",
+            "vocab": "skate, ski, play chess",
+            "grammar": "can / can't, Can you…?",
+            "skills": "фокус — говорение: опрос (+ все навыки)",
+            "stars": "опрос класса"
+          },
+          {
+            "n": 15,
+            "title": "Look! Mia Is Painting",
+            "topic": "действия сейчас",
+            "vocab": "paint, play, read, run",
+            "grammar": "Present Continuous intro",
+            "skills": "фокус — аудирование: картинка (+ все навыки)",
+            "stars": "описал картинку"
+          },
+          {
+            "n": 16,
+            "title": "Club Day at School",
+            "topic": "школьные кружки",
+            "vocab": "club, music, drama, sport",
+            "grammar": "PS + can",
+            "skills": "фокус — чтение: объявление (+ все навыки)",
+            "stars": "понял объявление"
+          },
+          {
+            "n": 17,
+            "title": "My Favourite Hobby",
+            "topic": "рассказ о хобби",
+            "vocab": "лексика хобби",
+            "grammar": "like + -ing, PS",
+            "skills": "фокус — письмо: мини-текст (+ все навыки)",
+            "stars": "мини-текст"
+          },
+          {
+            "n": 18,
+            "title": "Robo's Review Party: Hobby Club Poster",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Hobbies and Fun»",
+            "grammar": "повтор: like + -ing, can/can't, Present Continuous intro",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Кубок увлечений»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "My Town",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Ben's Town",
+            "topic": "город",
+            "vocab": "park, shop, library, hospital",
+            "grammar": "there is / there are (повтор)",
+            "skills": "фокус — говорение: описание (+ все навыки)",
+            "stars": "описал город"
+          },
+          {
+            "n": 20,
+            "title": "Where's the Library?",
+            "topic": "направления",
+            "vocab": "go straight, turn left/right",
+            "grammar": "between, opposite",
+            "skills": "фокус — аудирование: маршрут (+ все навыки)",
+            "stars": "нашёл путь"
+          },
+          {
+            "n": 21,
+            "title": "Robo on the Bus",
+            "topic": "транспорт",
+            "vocab": "bus, car, bike, train",
+            "grammar": "We go by…; PS",
+            "skills": "фокус — говорение: дорога в школу (+ все навыки)",
+            "stars": "рассказ о дороге"
+          },
+          {
+            "n": 22,
+            "title": "What Are They Doing in the Park?",
+            "topic": "город сейчас",
+            "vocab": "ride, walk, feed, play",
+            "grammar": "PC: they are -ing",
+            "skills": "фокус — говорение: описание (+ все навыки)",
+            "stars": "описал картинку"
+          },
+          {
+            "n": 23,
+            "title": "A Postcard from My Town",
+            "topic": "открытка",
+            "vocab": "лексика города",
+            "grammar": "PS + there is/are",
+            "skills": "фокус — письмо: открытка (+ все навыки)",
+            "stars": "открытка"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (A1)",
+            "topic": "Итоговый урок: тест уровня + сертификат",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: there is/are, PS, PC, предлоги",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 4,
+    "level": "A1+",
+    "heroes": "Ben, Mia and Robo",
+    "modules": [
+      {
+        "n": 1,
+        "title": "My Day",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Ben and Robo: A Day in My Life",
+            "topic": "мой день",
+            "vocab": "get up, wash, have lunch",
+            "grammar": "PS: he/she -s",
+            "skills": "фокус — говорение: день Бена (+ все навыки)",
+            "stars": "рассказ о дне"
+          },
+          {
+            "n": 2,
+            "title": "Does Robo Get Up Early?",
+            "topic": "вопросы о распорядке",
+            "vocab": "early, late, every day",
+            "grammar": "PS: does / doesn't",
+            "skills": "фокус — говорение: интервью (+ все навыки)",
+            "stars": "вопросы с does"
+          },
+          {
+            "n": 3,
+            "title": "Always, Usually, Never",
+            "topic": "частота",
+            "vocab": "always, usually, sometimes, never",
+            "grammar": "adverbs of frequency",
+            "skills": "фокус — письмо: о себе (+ все навыки)",
+            "stars": "предложения с наречиями"
+          },
+          {
+            "n": 4,
+            "title": "Mia's Busy Week",
+            "topic": "неделя, занятия",
+            "vocab": "lessons, training, music school",
+            "grammar": "PS 3 л. + time expressions",
+            "skills": "фокус — чтение: расписание (+ все навыки)",
+            "stars": "понял расписание"
+          },
+          {
+            "n": 5,
+            "title": "Robo Sings: -s, -es, -ies",
+            "topic": "окончания глаголов",
+            "vocab": "watches, goes, flies",
+            "grammar": "произношение -s [s][z][ɪz]",
+            "skills": "фокус — аудирование: окончания (+ все навыки)",
+            "stars": "верные окончания"
+          },
+          {
+            "n": 6,
+            "title": "Robo's Review Party: A Day in My Life Comic",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «My Day»",
+            "grammar": "повтор: PS he/she -s, does, adverbs of frequency",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Комикс-кубок»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Food and Shopping",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "Breakfast with Mia",
+            "topic": "завтрак",
+            "vocab": "cereal, eggs, toast, tea",
+            "grammar": "countable / uncountable",
+            "skills": "фокус — говорение: мой завтрак (+ все навыки)",
+            "stars": "меню завтрака"
+          },
+          {
+            "n": 8,
+            "title": "Some Milk? Any Eggs?",
+            "topic": "продукты",
+            "vocab": "butter, cheese, flour",
+            "grammar": "some / any",
+            "skills": "фокус — говорение: диалог (+ все навыки)",
+            "stars": "some/any верно"
+          },
+          {
+            "n": 9,
+            "title": "At the Shop with Ben",
+            "topic": "покупки",
+            "vocab": "price, kilo, bottle, How much?",
+            "grammar": "How much / How many?",
+            "skills": "фокус — говорение: ролевая игра (+ все навыки)",
+            "stars": "купил продукты"
+          },
+          {
+            "n": 10,
+            "title": "Robo's Pancake Recipe",
+            "topic": "рецепт",
+            "vocab": "mix, add, cook, pour",
+            "grammar": "imperatives + some/any",
+            "skills": "фокус — чтение: рецепт (+ все навыки)",
+            "stars": "понял рецепт"
+          },
+          {
+            "n": 11,
+            "title": "Mia Is Cooking Now",
+            "topic": "сейчас vs обычно",
+            "vocab": "cook, cut, wash",
+            "grammar": "PS vs PC",
+            "skills": "фокус — аудирование: PS или PC (+ все навыки)",
+            "stars": "различил времена"
+          },
+          {
+            "n": 12,
+            "title": "Robo's Review Party: Class Café Menu",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Food and Shopping»",
+            "grammar": "повтор: countable/uncountable, some/any, PS vs PC",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Золотая тарелка»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Weekends and Animals",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Ben's Weekend",
+            "topic": "выходные",
+            "vocab": "go to the park, visit granny",
+            "grammar": "PS vs PC; at the weekend",
+            "skills": "фокус — говорение: мои выходные (+ все навыки)",
+            "stars": "рассказ о выходных"
+          },
+          {
+            "n": 14,
+            "title": "Where Were You Yesterday?",
+            "topic": "вчера",
+            "vocab": "yesterday, last Sunday",
+            "grammar": "was / were",
+            "skills": "фокус — говорение: диалог (+ все навыки)",
+            "stars": "диалог was/were"
+          },
+          {
+            "n": 15,
+            "title": "Robo Visited the Zoo",
+            "topic": "прошлое событие",
+            "vocab": "visited, watched, played",
+            "grammar": "Past Simple regular intro (-ed)",
+            "skills": "фокус — чтение: история (+ все навыки)",
+            "stars": "понял историю"
+          },
+          {
+            "n": 16,
+            "title": "Bigger and Faster: Animal Facts",
+            "topic": "животные, сравнение",
+            "vocab": "bigger, faster, taller",
+            "grammar": "comparatives (-er)",
+            "skills": "фокус — говорение: сравнение (+ все навыки)",
+            "stars": "сравнил животных"
+          },
+          {
+            "n": 17,
+            "title": "Mia's Pet Diary",
+            "topic": "дневник питомца",
+            "vocab": "feed, walk, clean",
+            "grammar": "-ed: [t] [d] [ɪd]",
+            "skills": "фокус — письмо: дневник (+ все навыки)",
+            "stars": "запись в дневнике"
+          },
+          {
+            "n": 18,
+            "title": "Robo's Review Party: Animal Fact File",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Weekends and Animals»",
+            "grammar": "повтор: was/were, Past Simple -ed, comparatives",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Медаль натуралиста»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Jobs and People",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "When I Grow Up",
+            "topic": "профессии",
+            "vocab": "doctor, vet, pilot, teacher",
+            "grammar": "PS: He works…",
+            "skills": "фокус — говорение: о профессии (+ все навыки)",
+            "stars": "описал профессию"
+          },
+          {
+            "n": 20,
+            "title": "Who Helps in Our Town?",
+            "topic": "профессии в городе",
+            "vocab": "firefighter, police officer, nurse",
+            "grammar": "wh-questions with does",
+            "skills": "фокус — аудирование: угадай (+ все навыки)",
+            "stars": "угадал профессию"
+          },
+          {
+            "n": 21,
+            "title": "Robo's Job Day",
+            "topic": "день на работе",
+            "vocab": "office, uniform, help",
+            "grammar": "PS vs PC (повтор)",
+            "skills": "фокус — чтение: текст (+ все навыки)",
+            "stars": "понял текст"
+          },
+          {
+            "n": 22,
+            "title": "More Interesting, More Difficult",
+            "topic": "сравнение профессий",
+            "vocab": "interesting, difficult, dangerous",
+            "grammar": "comparatives: more…",
+            "skills": "фокус — говорение: мнение (+ все навыки)",
+            "stars": "сравнил профессии"
+          },
+          {
+            "n": 23,
+            "title": "My Dream Job Card",
+            "topic": "профессия мечты",
+            "vocab": "лексика профессий",
+            "grammar": "PS + comparatives",
+            "skills": "фокус — письмо + медиация (+ все навыки)",
+            "stars": "карточка профессии"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (A1+)",
+            "topic": "Итоговый урок: тест уровня + сертификат",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: PS, wh-questions with does, comparatives more…",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 5,
+    "level": "A2-",
+    "heroes": "Ben, Mia and Robo",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Looking Back",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Ben's Summer Story",
+            "topic": "летние каникулы",
+            "vocab": "went, saw, had, swam",
+            "grammar": "Past Simple irregular",
+            "skills": "фокус — говорение: моё лето (+ все навыки)",
+            "stars": "рассказ о лете"
+          },
+          {
+            "n": 2,
+            "title": "Did Robo Go to the Sea?",
+            "topic": "вопросы о прошлом",
+            "vocab": "sea, beach, camp",
+            "grammar": "PS: did / didn't",
+            "skills": "фокус — говорение: интервью (+ все навыки)",
+            "stars": "вопросы с did"
+          },
+          {
+            "n": 3,
+            "title": "Granny's Old Photos",
+            "topic": "семья в прошлом",
+            "vocab": "long ago, photo, young",
+            "grammar": "possessive 's + PS",
+            "skills": "фокус — чтение: текст (+ все навыки)",
+            "stars": "понял текст"
+          },
+          {
+            "n": 4,
+            "title": "Robo's Time Machine",
+            "topic": "история",
+            "vocab": "castle, king, knight",
+            "grammar": "PS reg/irreg",
+            "skills": "фокус — аудирование: порядок событий (+ все навыки)",
+            "stars": "порядок событий"
+          },
+          {
+            "n": 5,
+            "title": "Tell Me About It!",
+            "topic": "рассказ о прошлом",
+            "vocab": "first, then, after that",
+            "grammar": "связки последовательности",
+            "skills": "фокус — письмо: история (+ все навыки)",
+            "stars": "история 5 предложений"
+          },
+          {
+            "n": 6,
+            "title": "Robo's Review Party: My Summer Scrapbook",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Looking Back»",
+            "grammar": "повтор: Past Simple reg/irreg, possessive 's, связки",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Машина времени»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Travel and Holidays",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "Pack Your Bag, Robo!",
+            "topic": "путешествия, вещи",
+            "vocab": "suitcase, passport, ticket",
+            "grammar": "going to",
+            "skills": "фокус — говорение: планы (+ все навыки)",
+            "stars": "план поездки"
+          },
+          {
+            "n": 8,
+            "title": "Holidays Around the World",
+            "topic": "праздники",
+            "vocab": "Christmas, New Year, Easter, Halloween",
+            "grammar": "PS / going to",
+            "skills": "фокус — чтение: факты (+ все навыки)",
+            "stars": "факты о праздниках"
+          },
+          {
+            "n": 9,
+            "title": "At the Airport with Mia",
+            "topic": "аэропорт",
+            "vocab": "gate, flight, check-in",
+            "grammar": "must / mustn't",
+            "skills": "фокус — аудирование: объявления (+ все навыки)",
+            "stars": "понял объявления"
+          },
+          {
+            "n": 10,
+            "title": "The Best Trip Ever",
+            "topic": "сравнение мест",
+            "vocab": "the biggest, the most beautiful",
+            "grammar": "superlatives",
+            "skills": "фокус — говорение: сравнение (+ все навыки)",
+            "stars": "сравнил места"
+          },
+          {
+            "n": 11,
+            "title": "A Holiday Postcard to Robo",
+            "topic": "открытка с отдыха",
+            "vocab": "weather, hotel, sights",
+            "grammar": "PS + going to",
+            "skills": "фокус — письмо: открытка (+ все навыки)",
+            "stars": "открытка"
+          },
+          {
+            "n": 12,
+            "title": "Robo's Review Party: Dream Trip Plan",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Travel and Holidays»",
+            "grammar": "повтор: going to, must/mustn't, superlatives",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Паспорт путешественника»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Healthy Me",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "What's the Matter, Ben?",
+            "topic": "болезни",
+            "vocab": "headache, cold, sore throat",
+            "grammar": "have got + illness",
+            "skills": "фокус — говорение: у врача (+ все навыки)",
+            "stars": "диалог у врача"
+          },
+          {
+            "n": 14,
+            "title": "You Must Drink Water",
+            "topic": "здоровые привычки",
+            "vocab": "sleep, exercise, vegetables",
+            "grammar": "must / have to",
+            "skills": "фокус — говорение: советы (+ все навыки)",
+            "stars": "дал советы"
+          },
+          {
+            "n": 15,
+            "title": "How Much Sugar? How Many Apples?",
+            "topic": "питание",
+            "vocab": "sugar, fruit, fat",
+            "grammar": "much / many / a lot of",
+            "skills": "фокус — чтение: этикетки (+ все навыки)",
+            "stars": "верный выбор"
+          },
+          {
+            "n": 16,
+            "title": "Help Me, Help Her",
+            "topic": "забота о других",
+            "vocab": "help, call, give",
+            "grammar": "object pronouns",
+            "skills": "фокус — аудирование: местоимения (+ все навыки)",
+            "stars": "местоимения верно"
+          },
+          {
+            "n": 17,
+            "title": "Mia's Sports Day",
+            "topic": "спорт",
+            "vocab": "race, team, win",
+            "grammar": "PS + comparatives",
+            "skills": "фокус — письмо: отчёт (+ все навыки)",
+            "stars": "отчёт о дне"
+          },
+          {
+            "n": 18,
+            "title": "Robo's Review Party: Healthy Habits Guide",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Healthy Me»",
+            "grammar": "повтор: must/have to, much/many, object pronouns",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Медаль здоровья»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Nature and Planet",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Into the Forest with Robo",
+            "topic": "природа",
+            "vocab": "river, mountain, forest",
+            "grammar": "there was / there were",
+            "skills": "фокус — говорение: пейзаж (+ все навыки)",
+            "stars": "описал пейзаж"
+          },
+          {
+            "n": 20,
+            "title": "The Longest, the Highest",
+            "topic": "рекорды природы",
+            "vocab": "longest river, highest mountain",
+            "grammar": "superlatives (повтор)",
+            "skills": "фокус — чтение: факты (+ все навыки)",
+            "stars": "квиз фактов"
+          },
+          {
+            "n": 21,
+            "title": "Seasons and Weather",
+            "topic": "времена года",
+            "vocab": "spring, autumn, storm, snow",
+            "grammar": "PS vs going to (прогноз)",
+            "skills": "фокус — аудирование: прогноз (+ все навыки)",
+            "stars": "понял прогноз"
+          },
+          {
+            "n": 22,
+            "title": "We Have to Save Water",
+            "topic": "экология",
+            "vocab": "recycle, rubbish, plastic",
+            "grammar": "have to, much/many",
+            "skills": "фокус — говорение: мини-дебаты (+ все навыки)",
+            "stars": "эко-правила"
+          },
+          {
+            "n": 23,
+            "title": "Ben's Nature Diary",
+            "topic": "дневник природы",
+            "vocab": "birds, flowers, insects",
+            "grammar": "PS reg/irreg",
+            "skills": "фокус — письмо + медиация (+ все навыки)",
+            "stars": "запись в дневнике"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (A2-)",
+            "topic": "Итоговый урок: тест уровня + сертификат",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: there was/were, superlatives, have to, much/many",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 6,
+    "level": "A2",
+    "heroes": "Max, Zoe, Leo and AI assistant Nova (school media club)",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Friends and the Media Club",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Welcome to the Media Club",
+            "topic": "знакомство, клуб",
+            "vocab": "club, member, interview",
+            "grammar": "Present tenses (повтор)",
+            "skills": "фокус — говорение: интервью (+ все навыки)",
+            "stars": "интервью-знакомство"
+          },
+          {
+            "n": 2,
+            "title": "Zoe's Best Friend",
+            "topic": "дружба, характер",
+            "vocab": "kind, honest, loyal",
+            "grammar": "adjectives + adverbs of manner",
+            "skills": "фокус — чтение: профиль (+ все навыки)",
+            "stars": "описал друга"
+          },
+          {
+            "n": 3,
+            "title": "What Were You Doing, Leo?",
+            "topic": "история дружбы",
+            "vocab": "when, while, suddenly",
+            "grammar": "Past Continuous",
+            "skills": "фокус — аудирование: история (+ все навыки)",
+            "stars": "PC vs PS"
+          },
+          {
+            "n": 4,
+            "title": "Have You Ever Had a Pen Friend?",
+            "topic": "опыт",
+            "vocab": "ever, never, pen friend",
+            "grammar": "Present Perfect ever/never",
+            "skills": "фокус — говорение: опрос (+ все навыки)",
+            "stars": "опрос класса"
+          },
+          {
+            "n": 5,
+            "title": "Nova's Friendship Tips",
+            "topic": "советы",
+            "vocab": "argue, apologise, share",
+            "grammar": "should / shouldn't",
+            "skills": "фокус — письмо: советы (+ все навыки)",
+            "stars": "5 советов"
+          },
+          {
+            "n": 6,
+            "title": "Media Club Review: Club Profile Page",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Friends and the Media Club»",
+            "grammar": "повтор: Past Continuous, PP ever/never, should, adverbs",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Значок клуба»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Tech Life",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "Max's New Gadget",
+            "topic": "гаджеты",
+            "vocab": "smartphone, tablet, charger",
+            "grammar": "articles a/an/the",
+            "skills": "фокус — говорение: описание (+ все навыки)",
+            "stars": "описал гаджет"
+          },
+          {
+            "n": 8,
+            "title": "Nova Will Help You",
+            "topic": "ИИ и будущее",
+            "vocab": "robot, app, future",
+            "grammar": "will (predictions)",
+            "skills": "фокус — чтение: прогноз (+ все навыки)",
+            "stars": "понял прогноз"
+          },
+          {
+            "n": 9,
+            "title": "We're Going to Make a Vlog",
+            "topic": "планы",
+            "vocab": "vlog, film, edit",
+            "grammar": "will vs going to",
+            "skills": "фокус — говорение: план (+ все навыки)",
+            "stars": "план видео"
+          },
+          {
+            "n": 10,
+            "title": "Screen Time: Too Much?",
+            "topic": "экранное время",
+            "vocab": "a few, a little, lots of",
+            "grammar": "quantifiers",
+            "skills": "фокус — аудирование: опрос (+ все навыки)",
+            "stars": "вывод из опроса"
+          },
+          {
+            "n": 11,
+            "title": "Stay Safe Online",
+            "topic": "безопасность",
+            "vocab": "password, share, post",
+            "grammar": "should, imperatives",
+            "skills": "фокус — письмо + медиация: памятка (+ все навыки)",
+            "stars": "памятка"
+          },
+          {
+            "n": 12,
+            "title": "Media Club Review: Tech Review Video",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Tech Life»",
+            "grammar": "повтор: articles, will vs going to, quantifiers, should",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Кубок блогера»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Sport",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Zoe Runs Fast",
+            "topic": "виды спорта",
+            "vocab": "race, coach, train",
+            "grammar": "adverbs of manner",
+            "skills": "фокус — говорение: спортсмен (+ все навыки)",
+            "stars": "описал спортсмена"
+          },
+          {
+            "n": 14,
+            "title": "The Big Match",
+            "topic": "матч",
+            "vocab": "score, goal, referee",
+            "grammar": "Past Continuous + PS",
+            "skills": "фокус — аудирование: репортаж (+ все навыки)",
+            "stars": "понял репортаж"
+          },
+          {
+            "n": 15,
+            "title": "Have You Ever Tried Curling?",
+            "topic": "необычные виды спорта",
+            "vocab": "curling, surfing, climbing",
+            "grammar": "PP ever/never",
+            "skills": "фокус — говорение: диалог (+ все навыки)",
+            "stars": "диалог"
+          },
+          {
+            "n": 16,
+            "title": "Sport in the UK and the USA",
+            "topic": "спорт англоязычных стран",
+            "vocab": "cricket, baseball, rugby",
+            "grammar": "articles with names",
+            "skills": "фокус — чтение: факты (+ все навыки)",
+            "stars": "факты"
+          },
+          {
+            "n": 17,
+            "title": "Leo's Match Report",
+            "topic": "репортаж",
+            "vocab": "won, lost, draw",
+            "grammar": "PS + adverbs",
+            "skills": "фокус — письмо: репортаж (+ все навыки)",
+            "stars": "репортаж"
+          },
+          {
+            "n": 18,
+            "title": "Media Club Review: Club Sports News",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Sport»",
+            "grammar": "повтор: adverbs of manner, Past Continuous, PP, articles",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Спортивный кубок»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Around the World",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Hello from London",
+            "topic": "Великобритания",
+            "vocab": "capital, palace, double-decker",
+            "grammar": "the with places",
+            "skills": "фокус — чтение: путеводитель (+ все навыки)",
+            "stars": "квиз о Лондоне"
+          },
+          {
+            "n": 20,
+            "title": "Schools Around the World",
+            "topic": "школы мира",
+            "vocab": "uniform, subject, term",
+            "grammar": "quantifiers + PS",
+            "skills": "фокус — говорение: сравнение (+ все навыки)",
+            "stars": "сравнил школы"
+          },
+          {
+            "n": 21,
+            "title": "Thanksgiving and Bonfire Night",
+            "topic": "традиции США и UK",
+            "vocab": "parade, fireworks, festival",
+            "grammar": "Past Continuous",
+            "skills": "фокус — аудирование: рассказ (+ все навыки)",
+            "stars": "понял традиции"
+          },
+          {
+            "n": 22,
+            "title": "Nova Plans a School Exchange",
+            "topic": "школьный обмен",
+            "vocab": "host family, exchange",
+            "grammar": "will vs going to",
+            "skills": "фокус — говорение: ролевая игра (+ все навыки)",
+            "stars": "план обмена"
+          },
+          {
+            "n": 23,
+            "title": "Our School: A Guide for Guests",
+            "topic": "моя школа для иностранцев",
+            "vocab": "лексика школы",
+            "grammar": "should, articles",
+            "skills": "фокус — медиация + письмо (+ все навыки)",
+            "stars": "гид по школе"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (A2)",
+            "topic": "Итоговый урок: тест уровня + сертификат",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: articles with places, quantifiers, will vs going to",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 7,
+    "level": "A2+",
+    "heroes": "Max, Zoe, Leo and AI assistant Nova (school media club)",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Media World",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Breaking News at the Club",
+            "topic": "новости",
+            "vocab": "headline, article, reporter",
+            "grammar": "PP vs PS",
+            "skills": "фокус — чтение: новость (+ все навыки)",
+            "stars": "понял заголовки"
+          },
+          {
+            "n": 2,
+            "title": "Leo Has Run the Blog Since May",
+            "topic": "блог",
+            "vocab": "blog, followers, post",
+            "grammar": "for / since",
+            "skills": "фокус — говорение: о блоге (+ все навыки)",
+            "stars": "for/since верно"
+          },
+          {
+            "n": 3,
+            "title": "TV We Used to Watch",
+            "topic": "медиа прошлого",
+            "vocab": "cartoon, channel, series",
+            "grammar": "used to",
+            "skills": "фокус — говорение: сравнение (+ все навыки)",
+            "stars": "сравнил прошлое"
+          },
+          {
+            "n": 4,
+            "title": "Fake or Real?",
+            "topic": "достоверность новостей",
+            "vocab": "source, fake, check",
+            "grammar": "PP vs PS",
+            "skills": "фокус — аудирование + медиация (+ все навыки)",
+            "stars": "проверил факт"
+          },
+          {
+            "n": 5,
+            "title": "Zoe's Podcast Review",
+            "topic": "рецензия",
+            "vocab": "episode, host, recommend",
+            "grammar": "relative clauses who/which",
+            "skills": "фокус — письмо: отзыв (+ все навыки)",
+            "stars": "рецензия"
+          },
+          {
+            "n": 6,
+            "title": "Media Club Review: Club News Page",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Media World»",
+            "grammar": "повтор: PP vs PS, for/since, used to, relative clauses",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Золотой микрофон»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Green Planet",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "If We Recycle…",
+            "topic": "экология",
+            "vocab": "recycle, pollution, waste",
+            "grammar": "1st conditional",
+            "skills": "фокус — говорение: условия (+ все навыки)",
+            "stars": "условные предложения"
+          },
+          {
+            "n": 8,
+            "title": "Paper Is Made from Trees",
+            "topic": "переработка",
+            "vocab": "made from, produced",
+            "grammar": "passive: Present Simple",
+            "skills": "фокус — чтение: процесс (+ все навыки)",
+            "stars": "пассив верно"
+          },
+          {
+            "n": 9,
+            "title": "The Forest Was Saved",
+            "topic": "экоистории",
+            "vocab": "protect, plant, save",
+            "grammar": "passive: Past Simple",
+            "skills": "фокус — аудирование: новость (+ все навыки)",
+            "stars": "понял новость"
+          },
+          {
+            "n": 10,
+            "title": "Max's Green Challenge",
+            "topic": "эко-челлендж",
+            "vocab": "reduce, reuse, energy",
+            "grammar": "for/since, PP",
+            "skills": "фокус — говорение: челлендж (+ все навыки)",
+            "stars": "описал челлендж"
+          },
+          {
+            "n": 11,
+            "title": "Eco Leaflet",
+            "topic": "листовка",
+            "vocab": "climate, species, plastic",
+            "grammar": "1st conditional + imperatives",
+            "skills": "фокус — письмо + медиация (+ все навыки)",
+            "stars": "листовка"
+          },
+          {
+            "n": 12,
+            "title": "Media Club Review: Green School Campaign",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Green Planet»",
+            "grammar": "повтор: 1st conditional, passive Present/Past Simple",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Зелёный лист»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "City and Country",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Leo Used to Live in a Village",
+            "topic": "деревня и город",
+            "vocab": "village, crowded, quiet",
+            "grammar": "used to",
+            "skills": "фокус — говорение: сравнение (+ все навыки)",
+            "stars": "сравнил жизнь"
+          },
+          {
+            "n": 14,
+            "title": "The Town Where I Live",
+            "topic": "мой город",
+            "vocab": "square, district, sights",
+            "grammar": "relative clauses where/that",
+            "skills": "фокус — письмо: описание (+ все навыки)",
+            "stars": "описание города"
+          },
+          {
+            "n": 15,
+            "title": "City or Countryside?",
+            "topic": "плюсы и минусы",
+            "vocab": "traffic, fresh air, transport",
+            "grammar": "comparatives + 1st conditional",
+            "skills": "фокус — говорение: дебаты (+ все навыки)",
+            "stars": "аргументы"
+          },
+          {
+            "n": 16,
+            "title": "Minsk Was Founded in…",
+            "topic": "история городов",
+            "vocab": "founded, built, destroyed",
+            "grammar": "passive: Past Simple",
+            "skills": "фокус — чтение: факты (+ все навыки)",
+            "stars": "факты о городах"
+          },
+          {
+            "n": 17,
+            "title": "A Weekend on a Farm",
+            "topic": "ферма",
+            "vocab": "harvest, barn, tractor",
+            "grammar": "PP vs PS",
+            "skills": "фокус — аудирование: рассказ (+ все навыки)",
+            "stars": "понял рассказ"
+          },
+          {
+            "n": 18,
+            "title": "Media Club Review: Town Video Tour",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «City and Country»",
+            "grammar": "повтор: used to, relative clauses, passive, PP vs PS",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Ключ от города»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Famous People and Fashion",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "People Who Changed the World",
+            "topic": "известные люди",
+            "vocab": "inventor, scientist, discover",
+            "grammar": "relative clauses who",
+            "skills": "фокус — чтение: биографии (+ все навыки)",
+            "stars": "понял биографии"
+          },
+          {
+            "n": 20,
+            "title": "Nova Interviews a Star",
+            "topic": "интервью",
+            "vocab": "career, award, fan",
+            "grammar": "PP + for/since",
+            "skills": "фокус — говорение: ролевая игра (+ все навыки)",
+            "stars": "интервью"
+          },
+          {
+            "n": 21,
+            "title": "Jeans Were Invented in…",
+            "topic": "история моды",
+            "vocab": "invent, design, wear",
+            "grammar": "passive: Past Simple",
+            "skills": "фокус — аудирование: факты (+ все навыки)",
+            "stars": "факты моды"
+          },
+          {
+            "n": 22,
+            "title": "What Did People Use to Wear?",
+            "topic": "мода прошлого",
+            "vocab": "trend, style, outfit",
+            "grammar": "used to",
+            "skills": "фокус — говорение: сравнение (+ все навыки)",
+            "stars": "сравнил моду"
+          },
+          {
+            "n": 23,
+            "title": "My Hero: A Biography",
+            "topic": "биография",
+            "vocab": "born, became, famous for",
+            "grammar": "PS + relative clauses",
+            "skills": "фокус — письмо + медиация (+ все навыки)",
+            "stars": "биография"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (A2+)",
+            "topic": "Итоговый урок: тест уровня + сертификат",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: relative clauses, passive Past, used to, for/since",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 8,
+    "level": "B1",
+    "heroes": "Max, Zoe, Leo and AI assistant Nova (school media club)",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Teens and Society",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Teen Life Survey",
+            "topic": "жизнь подростков",
+            "vocab": "pressure, freedom, rules",
+            "grammar": "present tenses + PP (повтор)",
+            "skills": "фокус — говорение: опрос (+ все навыки)",
+            "stars": "опрос"
+          },
+          {
+            "n": 2,
+            "title": "I've Been Volunteering",
+            "topic": "волонтёрство",
+            "vocab": "volunteer, charity, community",
+            "grammar": "PP Continuous",
+            "skills": "фокус — говорение: рассказ (+ все навыки)",
+            "stars": "рассказ о деле"
+          },
+          {
+            "n": 3,
+            "title": "If I Were the Head of School",
+            "topic": "права и решения",
+            "vocab": "rights, rule, decision",
+            "grammar": "2nd conditional",
+            "skills": "фокус — говорение: дискуссия (+ все навыки)",
+            "stars": "2nd conditional"
+          },
+          {
+            "n": 4,
+            "title": "Zoe Said She Was Tired",
+            "topic": "общение, конфликты",
+            "vocab": "argue, peer, support",
+            "grammar": "reported statements",
+            "skills": "фокус — аудирование: передать речь (+ все навыки)",
+            "stars": "передал речь"
+          },
+          {
+            "n": 5,
+            "title": "Letter to a Teen Magazine",
+            "topic": "проблемы подростков",
+            "vocab": "advice, worry, solve",
+            "grammar": "should + gerund/infinitive",
+            "skills": "фокус — письмо: письмо-совет (+ все навыки)",
+            "stars": "письмо"
+          },
+          {
+            "n": 6,
+            "title": "Media Club Review: Teen Voice Podcast",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Teens and Society»",
+            "grammar": "повтор: PP Continuous, 2nd conditional, reported statements",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Голос подростка»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Science and Inventions",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "It Must Be a Meteorite!",
+            "topic": "научные загадки",
+            "vocab": "evidence, clue, mystery",
+            "grammar": "modals of deduction must/might/can't",
+            "skills": "фокус — говорение: гипотезы (+ все навыки)",
+            "stars": "гипотезы"
+          },
+          {
+            "n": 8,
+            "title": "Invented, Being Improved",
+            "topic": "изобретения",
+            "vocab": "invent, develop, improve",
+            "grammar": "passive: all tenses",
+            "skills": "фокус — чтение: статья (+ все навыки)",
+            "stars": "пассив верно"
+          },
+          {
+            "n": 9,
+            "title": "Nova Has Been Learning",
+            "topic": "ИИ и обучение",
+            "vocab": "algorithm, data, learn",
+            "grammar": "PP Continuous vs PP",
+            "skills": "фокус — аудирование: лекция (+ все навыки)",
+            "stars": "понял лекцию"
+          },
+          {
+            "n": 10,
+            "title": "Enjoy Experimenting, Decide to Try",
+            "topic": "эксперименты",
+            "vocab": "experiment, result, try",
+            "grammar": "gerund vs infinitive",
+            "skills": "фокус — говорение: опыт (+ все навыки)",
+            "stars": "ger/inf верно"
+          },
+          {
+            "n": 11,
+            "title": "Science Fair Report",
+            "topic": "научный отчёт",
+            "vocab": "hypothesis, method, conclusion",
+            "grammar": "passive в отчётах",
+            "skills": "фокус — письмо + медиация (+ все навыки)",
+            "stars": "отчёт"
+          },
+          {
+            "n": 12,
+            "title": "Media Club Review: Science Fair Stand",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Science and Inventions»",
+            "grammar": "повтор: modals of deduction, passive all tenses, gerund/infinitive",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Кубок изобретателя»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Travel and Culture",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Leo's Travel Blog",
+            "topic": "путешествия",
+            "vocab": "backpack, hostel, sightseeing",
+            "grammar": "PP Continuous, PP",
+            "skills": "фокус — чтение: блог (+ все навыки)",
+            "stars": "понял блог"
+          },
+          {
+            "n": 14,
+            "title": "If I Could Go Anywhere",
+            "topic": "поездка мечты",
+            "vocab": "destination, abroad",
+            "grammar": "2nd conditional",
+            "skills": "фокус — говорение: мечты (+ все навыки)",
+            "stars": "2nd conditional"
+          },
+          {
+            "n": 15,
+            "title": "Culture Shock",
+            "topic": "культурные различия",
+            "vocab": "custom, polite, rude",
+            "grammar": "gerund / infinitive",
+            "skills": "фокус — аудирование: советы (+ все навыки)",
+            "stars": "понял советы"
+          },
+          {
+            "n": 16,
+            "title": "Festivals That Are Celebrated…",
+            "topic": "фестивали мира",
+            "vocab": "celebrated, held, decorated",
+            "grammar": "passive: all tenses",
+            "skills": "фокус — чтение: факты (+ все навыки)",
+            "stars": "факты"
+          },
+          {
+            "n": 17,
+            "title": "A Guide for Foreign Guests",
+            "topic": "гид по Беларуси",
+            "vocab": "sight, cuisine, tradition",
+            "grammar": "modals + passive",
+            "skills": "фокус — медиация + письмо (+ все навыки)",
+            "stars": "гид"
+          },
+          {
+            "n": 18,
+            "title": "Media Club Review: Culture Fest Presentation",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Travel and Culture»",
+            "grammar": "повтор: 2nd conditional, passive, gerund/infinitive",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Глобус культур»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Future Careers",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Jobs That Don't Exist Yet",
+            "topic": "профессии будущего",
+            "vocab": "drone pilot, data analyst",
+            "grammar": "might / could (вероятность)",
+            "skills": "фокус — чтение: статья (+ все навыки)",
+            "stars": "понял статью"
+          },
+          {
+            "n": 20,
+            "title": "What Would You Do If…?",
+            "topic": "выбор профессии",
+            "vocab": "skill, salary, career",
+            "grammar": "2nd conditional",
+            "skills": "фокус — говорение: дискуссия (+ все навыки)",
+            "stars": "дискуссия"
+          },
+          {
+            "n": 21,
+            "title": "The Interviewer Said…",
+            "topic": "собеседование",
+            "vocab": "CV, interview, experience",
+            "grammar": "reported statements",
+            "skills": "фокус — аудирование: интервью (+ все навыки)",
+            "stars": "передал ответы"
+          },
+          {
+            "n": 22,
+            "title": "I'm Good at Organising",
+            "topic": "навыки",
+            "vocab": "teamwork, leadership",
+            "grammar": "gerund after prepositions",
+            "skills": "фокус — говорение: самопрезентация (+ все навыки)",
+            "stars": "самопрезентация"
+          },
+          {
+            "n": 23,
+            "title": "My Career Profile",
+            "topic": "профиль",
+            "vocab": "strengths, goals",
+            "grammar": "все формы года",
+            "skills": "фокус — письмо: CV-лайт (+ все навыки)",
+            "stars": "профиль"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (B1)",
+            "topic": "Итоговый урок: тест уровня + сертификат",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: modals, 2nd conditional, reported statements, gerund",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 9,
+    "level": "B1+",
+    "heroes": "Global Desk: student newsroom & podcast",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Education",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Welcome to Global Desk",
+            "topic": "редакция, роли",
+            "vocab": "editor, reporter, deadline",
+            "grammar": "tenses review",
+            "skills": "фокус — говорение: роли (+ все навыки)",
+            "stars": "распределил роли"
+          },
+          {
+            "n": 2,
+            "title": "Before I Had Started School…",
+            "topic": "школьная система",
+            "vocab": "exam, grade, curriculum",
+            "grammar": "Past Perfect",
+            "skills": "фокус — чтение: хронология (+ все навыки)",
+            "stars": "хронология"
+          },
+          {
+            "n": 3,
+            "title": "Education Around the World",
+            "topic": "образование в мире",
+            "vocab": "gap year, boarding school",
+            "grammar": "Past Perfect vs PS",
+            "skills": "фокус — аудирование: подкаст (+ все навыки)",
+            "stars": "понял подкаст"
+          },
+          {
+            "n": 4,
+            "title": "The Head Asked Us Why…",
+            "topic": "интервью с директором",
+            "vocab": "ask, wonder, explain",
+            "grammar": "reported questions",
+            "skills": "фокус — говорение: интервью (+ все навыки)",
+            "stars": "передал вопросы"
+          },
+          {
+            "n": 5,
+            "title": "Opinion Essay: Homework",
+            "topic": "эссе-мнение",
+            "vocab": "benefit, drawback, firstly",
+            "grammar": "linkers: however, therefore",
+            "skills": "фокус — письмо: эссе (ЦЭ) (+ все навыки)",
+            "stars": "эссе"
+          },
+          {
+            "n": 6,
+            "title": "Global Desk Review: Global Desk: School Issue",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Education»",
+            "grammar": "повтор: Past Perfect, reported questions, linkers",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Пропуск редакции»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Health",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "Healthy Lifestyle, Isn't It?",
+            "topic": "ЗОЖ",
+            "vocab": "diet, fitness, habit",
+            "grammar": "question tags",
+            "skills": "фокус — говорение: беседа (+ все навыки)",
+            "stars": "tags верно"
+          },
+          {
+            "n": 8,
+            "title": "If I Had Slept More…",
+            "topic": "сон и стресс",
+            "vocab": "stress, insomnia, rest",
+            "grammar": "3rd conditional",
+            "skills": "фокус — говорение: сожаления (+ все навыки)",
+            "stars": "3rd conditional"
+          },
+          {
+            "n": 9,
+            "title": "I Wish I Ate Better",
+            "topic": "привычки",
+            "vocab": "junk food, addiction",
+            "grammar": "I wish + past",
+            "skills": "фокус — письмо: желания (+ все навыки)",
+            "stars": "wishes"
+          },
+          {
+            "n": 10,
+            "title": "The Doctor Told Me to Rest",
+            "topic": "у врача",
+            "vocab": "prescription, symptom",
+            "grammar": "reported commands",
+            "skills": "фокус — аудирование: диалог (+ все навыки)",
+            "stars": "передал указания"
+          },
+          {
+            "n": 11,
+            "title": "Health Myths Fact-Check",
+            "topic": "мифы о здоровье",
+            "vocab": "myth, research, evidence",
+            "grammar": "Past Perfect, reported speech",
+            "skills": "фокус — чтение + медиация (+ все навыки)",
+            "stars": "фактчек"
+          },
+          {
+            "n": 12,
+            "title": "Global Desk Review: Health Podcast Episode",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Health»",
+            "grammar": "повтор: question tags, 3rd conditional, I wish, reported commands",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Медаль ведущего»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Media and Global Issues",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Covering the Story",
+            "topic": "журналистика",
+            "vocab": "coverage, bias, source",
+            "grammar": "reported speech (повтор)",
+            "skills": "фокус — чтение: статья (+ все навыки)",
+            "stars": "анализ статьи"
+          },
+          {
+            "n": 14,
+            "title": "Global Problems Map",
+            "topic": "глобальные проблемы",
+            "vocab": "poverty, climate change, hunger",
+            "grammar": "3rd conditional",
+            "skills": "фокус — говорение: дискуссия (+ все навыки)",
+            "stars": "дискуссия"
+          },
+          {
+            "n": 15,
+            "title": "Influencers: Who Are They?",
+            "topic": "соцсети",
+            "vocab": "influencer, sponsor, follower",
+            "grammar": "question tags, I wish",
+            "skills": "фокус — аудирование: подкаст (+ все навыки)",
+            "stars": "понял подкаст"
+          },
+          {
+            "n": 16,
+            "title": "If Only They Had Acted",
+            "topic": "катастрофы",
+            "vocab": "disaster, prevent, warn",
+            "grammar": "I wish / If only + Past Perfect",
+            "skills": "фокус — письмо: реакция (+ все навыки)",
+            "stars": "комментарий"
+          },
+          {
+            "n": 17,
+            "title": "Global Desk Debate",
+            "topic": "дебаты",
+            "vocab": "argue, convince, counterargument",
+            "grammar": "linkers, conditionals",
+            "skills": "фокус — говорение: дебаты (+ все навыки)",
+            "stars": "дебаты"
+          },
+          {
+            "n": 18,
+            "title": "Global Desk Review: Global Issues Report",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Media and Global Issues»",
+            "grammar": "повтор: reported speech, 3rd conditional, I wish / If only",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Кубок репортёра»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Career Choice",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Choosing a Path",
+            "topic": "выбор профессии",
+            "vocab": "vocation, university, college",
+            "grammar": "I wish (повтор)",
+            "skills": "фокус — говорение: обсуждение (+ все навыки)",
+            "stars": "обсуждение"
+          },
+          {
+            "n": 20,
+            "title": "Having Your CV Checked",
+            "topic": "резюме",
+            "vocab": "CV, cover letter",
+            "grammar": "have something done",
+            "skills": "фокус — чтение: советы (+ все навыки)",
+            "stars": "have sth done"
+          },
+          {
+            "n": 21,
+            "title": "Job Interview Practice",
+            "topic": "собеседование",
+            "vocab": "strength, weakness",
+            "grammar": "reported questions",
+            "skills": "фокус — аудирование + говорение (+ все навыки)",
+            "stars": "интервью"
+          },
+          {
+            "n": 22,
+            "title": "My Mentor Told Me…",
+            "topic": "наставники",
+            "vocab": "mentor, advice",
+            "grammar": "reported commands, Past Perfect",
+            "skills": "фокус — говорение: рассказ (+ все навыки)",
+            "stars": "передал советы"
+          },
+          {
+            "n": 23,
+            "title": "Formal Letter: Application",
+            "topic": "письмо-заявка",
+            "vocab": "apply, position, enclose",
+            "grammar": "formal style",
+            "skills": "фокус — письмо: формат ЦЭ (+ все навыки)",
+            "stars": "письмо"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (B1+)",
+            "topic": "Итоговый урок: тест уровня + сертификат (формат ЦЭ/ЦТ)",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: have something done, reported questions/commands, formal style",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 10,
+    "level": "B2-",
+    "heroes": "Global Desk: student newsroom & podcast",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Tech and Ethics",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "AI in the Newsroom",
+            "topic": "ИИ в медиа",
+            "vocab": "automation, ethics",
+            "grammar": "tenses review",
+            "skills": "фокус — говорение: дискуссия (+ все навыки)",
+            "stars": "дискуссия"
+          },
+          {
+            "n": 2,
+            "title": "By 2040 We Will Have…",
+            "topic": "технологии будущего",
+            "vocab": "breakthrough, implant",
+            "grammar": "Future Perfect / Continuous",
+            "skills": "фокус — чтение: прогнозы (+ все навыки)",
+            "stars": "понял прогнозы"
+          },
+          {
+            "n": 3,
+            "title": "Privacy: Should We Have Shared?",
+            "topic": "приватность",
+            "vocab": "data, consent, surveillance",
+            "grammar": "past modals: should have",
+            "skills": "фокус — говорение: кейсы (+ все навыки)",
+            "stars": "past modals"
+          },
+          {
+            "n": 4,
+            "title": "If We Hadn't Invented the Internet…",
+            "topic": "история интернета",
+            "vocab": "network, connected",
+            "grammar": "mixed conditionals",
+            "skills": "фокус — аудирование: лекция (+ все навыки)",
+            "stars": "понял лекцию"
+          },
+          {
+            "n": 5,
+            "title": "For and Against: AI in Schools",
+            "topic": "эссе за и против",
+            "vocab": "regulation, benefit",
+            "grammar": "linkers: whereas, moreover",
+            "skills": "фокус — письмо: эссе (+ все навыки)",
+            "stars": "эссе"
+          },
+          {
+            "n": 6,
+            "title": "Global Desk Review: Tech Ethics Podcast",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Tech and Ethics»",
+            "grammar": "повтор: Future Perfect/Continuous, past modals, mixed conditionals",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Этический компас»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Economy and Work",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "The Gig Economy",
+            "topic": "новые формы работы",
+            "vocab": "freelance, contract, wage",
+            "grammar": "present tenses + linkers",
+            "skills": "фокус — чтение: статья (+ все навыки)",
+            "stars": "понял статью"
+          },
+          {
+            "n": 8,
+            "title": "This Time Next Year I'll Be Working",
+            "topic": "карьера",
+            "vocab": "internship, promotion",
+            "grammar": "Future Continuous",
+            "skills": "фокус — говорение: планы (+ все навыки)",
+            "stars": "планы"
+          },
+          {
+            "n": 9,
+            "title": "Startup Stories",
+            "topic": "стартапы",
+            "vocab": "invest, profit, failure",
+            "grammar": "narrative tenses",
+            "skills": "фокус — аудирование: подкаст (+ все навыки)",
+            "stars": "понял подкаст"
+          },
+          {
+            "n": 10,
+            "title": "Money Smart",
+            "topic": "личные финансы",
+            "vocab": "budget, loan, saving",
+            "grammar": "mixed conditionals",
+            "skills": "фокус — говорение: советы (+ все навыки)",
+            "stars": "советы"
+          },
+          {
+            "n": 11,
+            "title": "Report: Teen Jobs Survey",
+            "topic": "отчёт по опросу",
+            "vocab": "survey, percentage, majority",
+            "grammar": "participle clauses, linkers",
+            "skills": "фокус — письмо + медиация: график (+ все навыки)",
+            "stars": "отчёт"
+          },
+          {
+            "n": 12,
+            "title": "Global Desk Review: Global Desk Business Issue",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Economy and Work»",
+            "grammar": "повтор: Future Continuous, narrative tenses, participle clauses",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Бизнес-кубок»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Art and Psychology",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Painted in 1889: Art Stories",
+            "topic": "искусство",
+            "vocab": "masterpiece, gallery, portrait",
+            "grammar": "participle clauses",
+            "skills": "фокус — чтение: описание (+ все навыки)",
+            "stars": "описал картину"
+          },
+          {
+            "n": 14,
+            "title": "Review: Film of the Year",
+            "topic": "кино",
+            "vocab": "plot, cast, review",
+            "grammar": "narrative tenses",
+            "skills": "фокус — письмо: рецензия (+ все навыки)",
+            "stars": "рецензия"
+          },
+          {
+            "n": 15,
+            "title": "Why We Do What We Do",
+            "topic": "психология",
+            "vocab": "motivation, habit, bias",
+            "grammar": "must have / might have",
+            "skills": "фокус — аудирование: лекция (+ все навыки)",
+            "stars": "понял лекцию"
+          },
+          {
+            "n": 16,
+            "title": "Memory Tricks",
+            "topic": "память",
+            "vocab": "remember, recall, focus",
+            "grammar": "gerund/infinitive, linkers",
+            "skills": "фокус — говорение: презентация (+ все навыки)",
+            "stars": "презентация"
+          },
+          {
+            "n": 17,
+            "title": "A Story with a Twist",
+            "topic": "сторителлинг",
+            "vocab": "suddenly, twist, ending",
+            "grammar": "narrative tenses",
+            "skills": "фокус — письмо: рассказ (+ все навыки)",
+            "stars": "рассказ"
+          },
+          {
+            "n": 18,
+            "title": "Global Desk Review: Art & Mind Exhibition",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Art and Psychology»",
+            "grammar": "повтор: participle clauses, narrative tenses, past modals",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Палитра»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Science",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Space: Where Will We Be Living?",
+            "topic": "космос",
+            "vocab": "colony, orbit, mission",
+            "grammar": "Future Continuous / Perfect",
+            "skills": "фокус — чтение: статья (+ все навыки)",
+            "stars": "понял статью"
+          },
+          {
+            "n": 20,
+            "title": "Discoveries by Accident",
+            "topic": "случайные открытия",
+            "vocab": "penicillin, accident, lab",
+            "grammar": "past modals, narrative tenses",
+            "skills": "фокус — аудирование: рассказ (+ все навыки)",
+            "stars": "понял рассказ"
+          },
+          {
+            "n": 21,
+            "title": "The Genetics Debate",
+            "topic": "генетика",
+            "vocab": "gene, cloning, ethical",
+            "grammar": "mixed conditionals",
+            "skills": "фокус — говорение: дебаты (+ все навыки)",
+            "stars": "дебаты"
+          },
+          {
+            "n": 22,
+            "title": "Explaining Science Simply",
+            "topic": "научпоп",
+            "vocab": "data, graph, explain",
+            "grammar": "participle clauses",
+            "skills": "фокус — медиация: пересказ (+ все навыки)",
+            "stars": "пересказ"
+          },
+          {
+            "n": 23,
+            "title": "Science Article for Global Desk",
+            "topic": "научная статья",
+            "vocab": "headline, quote, source",
+            "grammar": "linkers, все времена",
+            "skills": "фокус — письмо: статья (+ все навыки)",
+            "stars": "статья"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (B2-)",
+            "topic": "Итоговый урок: тест уровня + сертификат (формат ЦЭ/ЦТ)",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: Future forms, past modals, mixed conditionals, linkers",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 11,
+    "level": "B2 (C1)",
+    "heroes": "Global Desk: student newsroom & podcast",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Globalisation",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "One World, Many Voices",
+            "topic": "глобализация",
+            "vocab": "global, multinational",
+            "grammar": "tenses review",
+            "skills": "фокус — говорение: дискуссия (+ все навыки)",
+            "stars": "дискуссия"
+          },
+          {
+            "n": 2,
+            "title": "Never Before Has the World…",
+            "topic": "глобальные связи",
+            "vocab": "trade, migration",
+            "grammar": "inversion",
+            "skills": "фокус — чтение: формат ЦЭ (+ все навыки)",
+            "stars": "инверсия"
+          },
+          {
+            "n": 3,
+            "title": "It Is Said That English…",
+            "topic": "английский как lingua franca",
+            "vocab": "lingua franca, dialect",
+            "grammar": "complex passive",
+            "skills": "фокус — аудирование: B2 First (+ все навыки)",
+            "stars": "complex passive"
+          },
+          {
+            "n": 4,
+            "title": "Local vs Global Culture",
+            "topic": "идентичность",
+            "vocab": "identity, heritage",
+            "grammar": "cleft sentences",
+            "skills": "фокус — говорение: IELTS Part 3 (+ все навыки)",
+            "stars": "cleft sentences"
+          },
+          {
+            "n": 5,
+            "title": "Essay: Globalisation Pros and Cons",
+            "topic": "эссе",
+            "vocab": "impact, consequence",
+            "grammar": "linkers, emphasis",
+            "skills": "фокус — письмо: эссе ЦЭ/IELTS (+ все навыки)",
+            "stars": "эссе"
+          },
+          {
+            "n": 6,
+            "title": "Global Desk Review: Global Desk Special: Globalisation",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Globalisation»",
+            "grammar": "повтор: inversion, complex passive, cleft sentences",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Глобус редакции»"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Law and Society",
+        "lessons": [
+          {
+            "n": 7,
+            "title": "Rights and Responsibilities",
+            "topic": "право",
+            "vocab": "law, right, duty",
+            "grammar": "modals (повтор)",
+            "skills": "фокус — чтение: текст (+ все навыки)",
+            "stars": "понял текст"
+          },
+          {
+            "n": 8,
+            "title": "It Is Essential That He Be…",
+            "topic": "суд",
+            "vocab": "court, verdict, jury",
+            "grammar": "subjunctive",
+            "skills": "фокус — говорение: суд-кейс (+ все навыки)",
+            "stars": "subjunctive"
+          },
+          {
+            "n": 9,
+            "title": "Crime and Punishment",
+            "topic": "преступность",
+            "vocab": "offence, sentence",
+            "grammar": "complex passive: is believed to have",
+            "skills": "фокус — аудирование: репортаж (+ все навыки)",
+            "stars": "понял репортаж"
+          },
+          {
+            "n": 10,
+            "title": "What Society Needs Is…",
+            "topic": "общественные проблемы",
+            "vocab": "inequality, volunteer",
+            "grammar": "cleft: What… is",
+            "skills": "фокус — говорение: дебаты (+ все навыки)",
+            "stars": "дебаты"
+          },
+          {
+            "n": 11,
+            "title": "Proposal for the Town Council",
+            "topic": "предложение властям",
+            "vocab": "proposal, recommend",
+            "grammar": "subjunctive, formal register",
+            "skills": "фокус — письмо: proposal (B2 First) (+ все навыки)",
+            "stars": "proposal"
+          },
+          {
+            "n": 12,
+            "title": "Global Desk Review: Mock Trial",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Law and Society»",
+            "grammar": "повтор: subjunctive, complex passive, cleft, formal register",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Молоток судьи»"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Media Literacy",
+        "lessons": [
+          {
+            "n": 13,
+            "title": "Not Only Fake but Also…",
+            "topic": "фейки",
+            "vocab": "misinformation, verify",
+            "grammar": "inversion: not only",
+            "skills": "фокус — чтение: анализ (+ все навыки)",
+            "stars": "анализ"
+          },
+          {
+            "n": 14,
+            "title": "Algorithms Decide",
+            "topic": "алгоритмы",
+            "vocab": "filter bubble, echo chamber",
+            "grammar": "complex passive",
+            "skills": "фокус — аудирование: подкаст (+ все навыки)",
+            "stars": "понял подкаст"
+          },
+          {
+            "n": 15,
+            "title": "It Was the Headline That…",
+            "topic": "манипуляция заголовками",
+            "vocab": "clickbait, framing",
+            "grammar": "cleft, emphatic do",
+            "skills": "фокус — говорение: анализ (+ все навыки)",
+            "stars": "анализ"
+          },
+          {
+            "n": 16,
+            "title": "Fact-Checking Lab",
+            "topic": "фактчекинг",
+            "vocab": "source, claim, evidence",
+            "grammar": "reported speech (полный повтор)",
+            "skills": "фокус — медиация: проверка (+ все навыки)",
+            "stars": "фактчек"
+          },
+          {
+            "n": 17,
+            "title": "Article: Media Literacy for Teens",
+            "topic": "статья",
+            "vocab": "critical thinking, bias",
+            "grammar": "emphasis, linkers",
+            "skills": "фокус — письмо: article (+ все навыки)",
+            "stars": "статья"
+          },
+          {
+            "n": 18,
+            "title": "Global Desk Review: Global Desk Fact-Check Podcast",
+            "topic": "Повторение + проект + награда модуля",
+            "vocab": "лексика модуля «Media Literacy»",
+            "grammar": "повтор: inversion, emphasis, complex passive, reported speech",
+            "skills": "фокус — говорение: защита проекта (+ квиз на все навыки)",
+            "stars": "квиз, проект, трофей «Щит фактчекера»"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "University and Career",
+        "lessons": [
+          {
+            "n": 19,
+            "title": "Choosing a University",
+            "topic": "университет",
+            "vocab": "degree, faculty, tuition",
+            "grammar": "conditionals (полный повтор)",
+            "skills": "фокус — чтение: формат экзамена (+ все навыки)",
+            "stars": "понял текст"
+          },
+          {
+            "n": 20,
+            "title": "IELTS Speaking Practice",
+            "topic": "экзамен IELTS",
+            "vocab": "fluency, coherence",
+            "grammar": "все времена",
+            "skills": "фокус — говорение: IELTS Parts 1–3 (+ все навыки)",
+            "stars": "тренировка"
+          },
+          {
+            "n": 21,
+            "title": "ЦЭ/ЦТ Strategy Lab",
+            "topic": "стратегии ЦЭ/ЦТ",
+            "vocab": "task types, time management",
+            "grammar": "полный повтор грамматики",
+            "skills": "фокус — чтение + грамматика: тест (+ все навыки)",
+            "stars": "пробный тест"
+          },
+          {
+            "n": 22,
+            "title": "B2 First: Use of English & Listening",
+            "topic": "экзамен B2 First",
+            "vocab": "collocations, phrasal verbs",
+            "grammar": "word formation, key transformations",
+            "skills": "фокус — аудирование + UoE (+ все навыки)",
+            "stars": "пробный тест"
+          },
+          {
+            "n": 23,
+            "title": "Motivation Letter",
+            "topic": "мотивационное письмо",
+            "vocab": "ambition, achievement",
+            "grammar": "inversion, formal style",
+            "skills": "фокус — письмо: letter (+ все навыки)",
+            "stars": "письмо"
+          },
+          {
+            "n": 24,
+            "title": "Final Lesson: Level Test & Certificate (B2 (C1))",
+            "topic": "Итоговый урок: тест уровня + сертификат (формат ЦЭ/ЦТ, B2 First, IELTS)",
+            "vocab": "лексика всего года",
+            "grammar": "вся грамматика года; акцент: полный повтор грамматики, форматы ЦЭ/ЦТ, B2 First, IELTS",
+            "skills": "фокус — тест всех навыков: аудирование, чтение, письмо, говорение, медиация",
+            "stars": "тест, устная часть, сертификат"
+          }
+        ]
+      }
+    ]
+  }
+]
