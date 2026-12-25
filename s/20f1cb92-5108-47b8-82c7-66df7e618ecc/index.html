@@ -1,0 +1,292 @@
+<!doctype html>
+<!--
+  КАК ДОБАВИТЬ УРОК
+  1. Положите картинку-превью в папку сайта (например, scene8_zoo.jpg).
+  2. Добавьте её в блок <div id="thumbs" hidden> внизу страницы:
+       <img data-thumb="scene8_zoo.jpg" src="scene8_zoo.jpg" alt="Описание сцены" />
+     (картинки должны стоять в HTML, чтобы попасть в итоговую страницу).
+  3. Добавьте объект в массив LESSONS в скрипте внизу страницы:
+       { grade: 3, topic: "Animals", title: "Robo at the Zoo", grammar: "have got",
+         vocab: ["animals", "colours"], type: "Мультфильм", status: "Скоро",
+         thumb: "scene8_zoo.jpg", url: "" }
+     type: "Мультфильм" | "Рабочий лист" | "Игра" | "Тест"
+     status: "Доступно" | "Скоро" (для "Доступно" укажите url)
+  Материалы добавляются так же: массив MATERIALS, поле items — список
+  { title, url }. Пока items пуст, категория помечена «Скоро».
+  Всё рисует одна функция render().
+-->
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>English with Ben &amp; Robo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
+    />
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <link rel="stylesheet" href="hark-cards.css" />
+    <style>
+      .x-filters { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+      .x-filters__row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+      .x-filters__label { font: var(--type-label); color: var(--text-secondary); min-width: 56px; }
+      .x-filter {
+        font: var(--type-label);
+        color: var(--text-primary);
+        background: transparent;
+        border: 1px solid var(--stroke-primary);
+        border-radius: var(--r-pill);
+        min-height: var(--tap);
+        padding: 0 16px;
+        cursor: pointer;
+        transition: background var(--dur-quick) var(--ease-out), color var(--dur-quick) var(--ease-out);
+      }
+      .x-filter[aria-pressed="true"] { background: var(--fill-primary); color: var(--text-primary-on); border-color: var(--fill-primary); }
+      .x-filter:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+      .photo-card.x-soon .photo-card__photos img { opacity: 0.5; filter: grayscale(0.6); }
+      .photo-card.x-soon .photo-card__body { opacity: 0.7; }
+      .x-empty { font: var(--type-body); color: var(--text-secondary); }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="characters.jpg" alt="Бен, Мия и робот Робо" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Английский · 2–4 классы</p>
+            <h1>English with Ben &amp; Robo</h1>
+            <p class="hero__sub">Интерактивные уроки английского языка с Беном, Мией и роботом Робо</p>
+            <p class="hero__meta">Все уроки в одном месте для учителя и родителя</p>
+          </div>
+          <aside class="callout" aria-label="Первый шаг">
+            <p class="callout__head"><span class="hark-mark" data-size="16"></span> С чего начать</p>
+            <p class="callout__lead"><strong>A Day in My Life.</strong> Мультфильм для 4 класса, Present Simple.</p>
+            <a class="btn" href="../8e59fe78-31f0-418c-a375-9d9dfd9bdec5/" target="_blank" rel="noopener">Открыть первый урок</a>
+          </aside>
+        </section>
+
+        <section class="section" id="heroes" data-nav="Герои">
+          <div class="head">
+            <p class="head__eyebrow">Знакомьтесь с героями</p>
+            <h2>Бен, Мия и Робо ведут каждый урок.</h2>
+          </div>
+          <div class="photo-cards">
+            <article class="photo-card" id="ben">
+              <div class="photo-card__stage">
+                <div class="photo-card__photos"><img src="avatar_ben.jpg" alt="Бен" /></div>
+              </div>
+              <div class="photo-card__body">
+                <div class="photo-card__head"><h3>Ben</h3></div>
+                <p class="photo-card__note">Бену 10 лет. Весёлый, любит велосипед и английский.</p>
+              </div>
+            </article>
+            <article class="photo-card" id="mia">
+              <div class="photo-card__stage">
+                <div class="photo-card__photos"><img src="avatar_mia.jpg" alt="Мия" /></div>
+              </div>
+              <div class="photo-card__body">
+                <div class="photo-card__head"><h3>Mia</h3></div>
+                <p class="photo-card__note">Младшая сестра Бена. Любит качели, кашу и помогать маме.</p>
+              </div>
+            </article>
+            <article class="photo-card" id="robo">
+              <div class="photo-card__stage">
+                <div class="photo-card__photos"><img src="avatar_robo.jpg" alt="Робот Робо" /></div>
+              </div>
+              <div class="photo-card__body">
+                <div class="photo-card__head"><h3>Robo</h3></div>
+                <p class="photo-card__note">Маленький робот. Не знает, как живут люди, и всё время задаёт вопросы — так дети учатся строить вопросы.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="lessons" data-nav="Уроки">
+          <div class="head">
+            <p class="head__eyebrow">Уроки</p>
+            <h2>Выберите урок по классу и типу.</h2>
+            <p class="head__sub">Новые уроки появляются по мере готовности.</p>
+          </div>
+          <div class="x-filters">
+            <div class="x-filters__row" id="grade-filters" role="group" aria-label="Класс"><span class="x-filters__label">Класс</span></div>
+            <div class="x-filters__row" id="type-filters" role="group" aria-label="Тип"><span class="x-filters__label">Тип</span></div>
+          </div>
+          <div class="photo-cards" id="lesson-list"></div>
+          <p class="x-empty" id="lesson-empty" hidden>Пока нет уроков с такими фильтрами.</p>
+        </section>
+
+        <section class="section" id="materials" data-nav="Материалы">
+          <div class="head">
+            <p class="head__eyebrow">Материалы</p>
+            <h2>Закрепление к каждому уроку.</h2>
+          </div>
+          <figure class="band">
+            <img src="scene7_board.jpg" alt="Школьная доска с заданиями" />
+            <figcaption>Шпаргалки, словарики, листы и тесты</figcaption>
+          </figure>
+          <div class="cards" id="material-list"></div>
+        </section>
+
+        <section class="section" id="how" data-nav="Как пользоваться">
+          <div class="head">
+            <p class="head__eyebrow">Как пользоваться</p>
+            <h2>Четыре шага на одном уроке.</h2>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step__intro"><p class="step__num">01</p></div>
+              <div><h3>Выберите урок по классу и теме</h3></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">02</p></div>
+              <div><h3>Покажите мультфильм на экране</h3><p>Делайте паузы после сцен.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">03</p></div>
+              <div><h3>Дети повторяют реплики</h3><p>И выполняют задания Робо.</p></div>
+            </article>
+            <article class="step">
+              <div class="step__intro"><p class="step__num">04</p></div>
+              <div><h3>Закрепите материалами и тестом</h3></div>
+            </article>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>©JSG. Все права защищены. Персонажи Бен, Мия и Робо и все материалы принадлежат автору. Копирование и распространение без разрешения запрещено.</p>
+        <nav aria-label="Назад к разделам" data-auto></nav>
+        <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"><span class="hark-mark"></span><span>built by hark</span></a>
+      </footer>
+    </div>
+
+    <!-- Превью уроков: одна картинка на каждый thumb из LESSONS -->
+    <div id="thumbs" hidden>
+      <img data-thumb="scene1_bedroom.jpg" src="scene1_bedroom.jpg" alt="Бен в своей комнате утром" />
+      <img data-thumb="scene5_park.jpg" src="scene5_park.jpg" alt="Бен в парке на выходных" />
+      <img data-thumb="scene3_kitchen.jpg" src="scene3_kitchen.jpg" alt="Мия завтракает на кухне" />
+      <img data-thumb="scene4_school.jpg" src="scene4_school.jpg" alt="Робо в школе" />
+      <img data-thumb="scene6_evening.jpg" src="scene6_evening.jpg" alt="Вечер дома, Робо готовится ко сну" />
+    </div>
+
+    <script src="hark.js"></script>
+    <script>
+      var LESSONS = [
+        { grade: 4, topic: "Daily life", title: "A Day in My Life", grammar: "Present Simple",
+          vocab: ["morning routine", "meals", "school", "free time", "days of the week", "time"],
+          type: "Мультфильм", status: "Доступно", thumb: "scene1_bedroom.jpg",
+          url: "../8e59fe78-31f0-418c-a375-9d9dfd9bdec5/" },
+        { grade: 4, topic: "Weekend", title: "Ben's Weekend", grammar: "Present Simple vs Present Continuous",
+          vocab: [], type: "Мультфильм", status: "Скоро", thumb: "scene5_park.jpg", url: "" },
+        { grade: 4, topic: "Food", title: "Breakfast with Mia", grammar: "some / any, countable nouns",
+          vocab: [], type: "Мультфильм", status: "Скоро", thumb: "scene3_kitchen.jpg", url: "" },
+        { grade: 3, topic: "School", title: "Robo Goes to School", grammar: "can / can't, school things",
+          vocab: [], type: "Мультфильм", status: "Скоро", thumb: "scene4_school.jpg", url: "" },
+        { grade: 3, topic: "My Home", title: "Good Night, Robo", grammar: "there is / there are",
+          vocab: [], type: "Мультфильм", status: "Скоро", thumb: "scene6_evening.jpg", url: "" }
+      ];
+
+      var MATERIALS = [
+        { category: "Грамматика", desc: "Шпаргалки по временам.", items: [] },
+        { category: "Словарики", desc: "Карточки со звуком.", items: [] },
+        { category: "Рабочие листы", desc: "Листы для печати к каждому уроку.", items: [] },
+        { category: "Игры и тесты", desc: "Проверка и закрепление в игре.", items: [] }
+      ];
+
+      var GRADES = [0, 2, 3, 4];
+      var TYPES = ["Все", "Мультфильм", "Рабочий лист", "Игра", "Тест"];
+      var state = { grade: 0, type: "Все" };
+
+      function el(tag, cls, text) {
+        var n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (text != null) n.textContent = text;
+        return n;
+      }
+
+      function render() {
+        // Фильтры
+        var gRow = document.getElementById("grade-filters");
+        var tRow = document.getElementById("type-filters");
+        [gRow, tRow].forEach(function (r) { r.querySelectorAll(".x-filter").forEach(function (b) { b.remove(); }); });
+        GRADES.forEach(function (g) {
+          var b = el("button", "x-filter", g ? g + " класс" : "Все");
+          b.type = "button";
+          b.setAttribute("aria-pressed", String(state.grade === g));
+          b.onclick = function () { state.grade = g; render(); };
+          gRow.appendChild(b);
+        });
+        TYPES.forEach(function (t) {
+          var b = el("button", "x-filter", t);
+          b.type = "button";
+          b.setAttribute("aria-pressed", String(state.type === t));
+          b.onclick = function () { state.type = t; render(); };
+          tRow.appendChild(b);
+        });
+
+        // Уроки
+        var list = document.getElementById("lesson-list");
+        list.innerHTML = "";
+        var shown = LESSONS.filter(function (l) {
+          return (!state.grade || l.grade === state.grade) && (state.type === "Все" || l.type === state.type);
+        });
+        shown.forEach(function (l, i) {
+          var soon = l.status !== "Доступно";
+          var card = el("article", "photo-card" + (soon ? " x-soon" : ""));
+          card.id = "lesson-" + i;
+          var stage = el("div", "photo-card__stage");
+          stage.appendChild(el("p", "photo-card__rank", soon ? "Скоро" : "Доступно"));
+          var photos = el("div", "photo-card__photos");
+          var src = document.querySelector('#thumbs img[data-thumb="' + l.thumb + '"]');
+          if (src) { var img = src.cloneNode(true); img.removeAttribute("data-thumb"); photos.appendChild(img); }
+          stage.appendChild(photos);
+          card.appendChild(stage);
+          var body = el("div", "photo-card__body");
+          var head = el("div", "photo-card__head");
+          head.appendChild(el("h3", null, l.title));
+          body.appendChild(head);
+          body.appendChild(el("p", "photo-card__meta", l.grade + " класс · " + l.topic + " · " + l.type));
+          var note = l.grammar + (l.vocab.length ? ". Лексика: " + l.vocab.join(", ") + "." : ".");
+          body.appendChild(el("p", "photo-card__note", note));
+          if (!soon && l.url) {
+            var a = el("a", "link", "Открыть урок");
+            a.href = l.url; a.target = "_blank"; a.rel = "noopener";
+            body.appendChild(a);
+          }
+          card.appendChild(body);
+          list.appendChild(card);
+        });
+        document.getElementById("lesson-empty").hidden = shown.length > 0;
+
+        // Материалы
+        var mats = document.getElementById("material-list");
+        mats.innerHTML = "";
+        MATERIALS.forEach(function (m) {
+          var c = el("div");
+          c.appendChild(el("h3", null, m.category));
+          c.appendChild(el("p", null, m.desc));
+          if (m.items.length) {
+            var ul = el("ul");
+            m.items.forEach(function (it) {
+              var li = el("li"); var a = el("a", "link", it.title);
+              a.href = it.url; a.target = "_blank"; a.rel = "noopener";
+              li.appendChild(a); ul.appendChild(li);
+            });
+            c.appendChild(ul);
+          } else {
+            var p = el("p"); p.appendChild(el("span", "chip", "Скоро"));
+            c.appendChild(p);
+          }
+          mats.appendChild(c);
+        });
+      }
+
+      render();
+    </script>
+    <script src="hark-cards.js"></script>
+  </body>
+</html>
