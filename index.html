@@ -93,12 +93,12 @@
             <p class="hero__eyebrow">Учитель JSG · 1–11 класс</p>
             <h1>English Pathway</h1>
             <p class="hero__sub">Английский с 1 по 11 класс: от алфавита до B2/C1. Каждый урок: аудирование, чтение, говорение, письмо, медиация и звёзды ⭐</p>
-            <p class="hero__meta" id="hero-meta">11 классов · 4 модуля и 24 урока в каждом</p>
+            <p class="hero__meta" id="hero-meta">11 классов · 24–36 уроков в каждом</p>
           </div>
           <aside class="callout" aria-label="Готово сейчас">
             <p class="callout__head">Готово сейчас</p>
-            <p class="callout__lead"><strong>4 класс открыт.</strong> Все 24 урока можно проводить уже сегодня.</p>
-            <a class="btn" href="#grade" data-grade="4">Открыть 4 класс</a>
+            <p class="callout__lead"><strong>6 класс открыт.</strong> Все 36 уроков можно проводить уже сегодня.</p>
+            <a class="btn" href="#grade" data-grade="6">Открыть 6 класс</a>
           </aside>
         </section>
 
@@ -106,7 +106,7 @@
           <div class="head">
             <p class="head__eyebrow">Шаг 1</p>
             <h2>Выберите класс</h2>
-            <p class="head__sub">У каждого класса 4 модуля и 24 урока.</p>
+            <p class="head__sub">У каждого класса 4–6 модулей и 24–36 уроков.</p>
           </div>
           <div class="x-grades" id="grade-buttons" role="group" aria-label="Классы"></div>
         </section>
@@ -118,7 +118,7 @@
             <p class="head__sub" id="grade-heroes"></p>
           </div>
           <div class="steps" id="grade-modules"></div>
-          <p class="fineprint">🏆 Уроки 6, 12 и 18: повторение, мини-проект и награда модуля. 🎓 Урок 24: итоговый тест и сертификат.</p>
+          <p class="fineprint">🏆 Каждый 6-й урок: повторение, мини-проект и награда модуля. 🎓 Последний урок класса: итоговый тест и сертификат.</p>
         </section>
 
         <section class="section" id="lesson" data-nav="Урок">
@@ -167,13 +167,19 @@
 
         var total = 0;
         DATA.forEach(function (g) { g.modules.forEach(function (m) { total += m.lessons.length; }); });
-        document.getElementById("hero-meta").textContent = DATA.length + " классов · " + total + " уроков · 4 модуля и 24 урока в каждом классе";
+        document.getElementById("hero-meta").textContent = DATA.length + " классов · " + total + " уроков";
+        var lessonsWord = function (c) {
+          var m10 = c % 10, m100 = c % 100;
+          if (m10 === 1 && m100 !== 11) return "урок";
+          if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return "урока";
+          return "уроков";
+        };
 
         var btnWrap = document.getElementById("grade-buttons");
         btnWrap.innerHTML = DATA.map(function (g) {
           var count = 0, all = 0;
           g.modules.forEach(function (m) { m.lessons.forEach(function (l) { all++; if (isReady(l)) count++; }); });
-          var badge = g.ready ? "Готово ✅ " + count + " урока" : count > 0 ? "Готово " + count + " из " + all : "Скоро";
+          var badge = g.ready ? "Готово ✅ " + count + " " + lessonsWord(count) : count > 0 ? "Готово " + count + " из " + all : "Скоро";
           var green = g.ready || count > 0;
           return '<button type="button" class="x-grade' + (green ? " is-ready" : "") + '" data-grade="' + g.grade + '" aria-pressed="false" aria-controls="grade">' +
             '<span class="x-grade__name">' + g.grade + " класс</span>" +
@@ -181,17 +187,17 @@
             '<span class="x-grade__badge">' + esc(badge) + "</span></button>";
         }).join("");
 
-        function lessonRow(l) {
+        function lessonRow(l, lastN) {
           var ready = isReady(l);
-          var icon = l.n === 24 ? " 🎓" : l.n % 6 === 0 ? " 🏆" : "";
-          var note = l.n === 24 ? "Тест + сертификат" : l.n % 6 === 0 ? "Повторение + мини-проект + награда" : "";
+          var icon = l.n === lastN ? " 🎓" : l.n % 6 === 0 ? " 🏆" : "";
+          var note = l.n === lastN ? "Тест + сертификат" : l.n % 6 === 0 ? "Повторение + мини-проект + награда" : "";
           return '<li class="' + (ready ? "" : "x-soon") + '">' +
             '<span class="checklist__item">' + l.n + ". " + '<span lang="en">' + esc(l.title) + "</span>" + icon +
             "<small>" + esc(l.topic) + "</small>" +
             (l.summary ? '<small class="x-summary" lang="en">' + esc(l.summary) + "</small>" : "") + "</span>" +
             (ready ? '<span class="chip chip--solid">Готов</span>' : '<span class="chip">Скоро</span>') +
             '<span class="checklist__note">' + esc(note) + "</span>" +
-            (ready ? '<a class="btn" href="' + esc(l.url) + '" >Открыть урок</a>' : "") +
+            (ready ? '<a class="btn" href="' + esc(l.url) + '">Открыть урок</a>' : "") +
             "</li>";
         }
 
@@ -200,6 +206,8 @@
           if (!g) return;
           document.getElementById("grade-title").textContent = g.grade + " класс · " + g.level;
           document.getElementById("grade-heroes").textContent = "Герои: " + g.heroes;
+          var lastN = 0;
+          g.modules.forEach(function (m) { lastN += m.lessons.length; });
           document.getElementById("grade-modules").innerHTML = g.modules.map(function (m) {
             var first = m.lessons[0].n, last = m.lessons[m.lessons.length - 1].n;
             var done = m.lessons.filter(isReady).length;
@@ -207,8 +215,8 @@
               '<div class="step__intro"><p class="step__num">' + pad(m.n) + '</p><p class="step__eyebrow">Уроки ' + first + "–" + last + "</p></div>" +
               "<div><h3>Модуль " + m.n + ': <span lang="en">' + esc(m.title) + "</span></h3>" +
               '<ul class="step__pills"><li><b>' + m.lessons.length + "</b> уроков</li><li><b>" + done + "</b> готово</li></ul>" +
-              (m.url ? '<div class="links x-mod-links"><a class="btn" href="' + esc(m.url) + '" >Открыть модуль</a></div>' : "") +
-              '<ul class="checklist">' + m.lessons.map(lessonRow).join("") + "</ul></div></article>";
+              (m.url ? '<div class="links x-mod-links"><a class="btn" href="' + esc(m.url) + '">Открыть модуль</a></div>' : "") +
+              '<ul class="checklist">' + m.lessons.map(function (l) { return lessonRow(l, lastN); }).join("") + "</ul></div></article>";
           }).join("");
           Array.prototype.forEach.call(btnWrap.querySelectorAll(".x-grade"), function (b) {
             b.setAttribute("aria-pressed", String(Number(b.dataset.grade) === n));

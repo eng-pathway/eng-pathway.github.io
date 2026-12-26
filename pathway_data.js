@@ -1031,173 +1031,329 @@ window.PATHWAY = [
   "grade": 6,
   "level": "A2",
   "heroes": "Max, Zoe, Leo and AI assistant Nova (school media club)",
-  "ready": false,
+  "ready": true,
   "modules": [
    {
     "n": 1,
-    "title": "Friends and the Media Club",
+    "title": "Friends, Hobbies and the Media Club",
     "lessons": [
      {
       "n": 1,
       "title": "Welcome to the Media Club",
-      "topic": "знакомство, клуб",
-      "status": "Скоро"
+      "topic": "знакомство, медиаклуб",
+      "status": "Готов",
+      "url": "s/d360091b-ab40-48f5-9ace-a6b7107dbe8a/",
+      "summary": "Meet Max, Zoe, Leo and Nova. Grammar: general, special, alternative and tag questions with the right intonation; Present Simple vs Present Continuous. Speaking: an interview for the club."
      },
      {
       "n": 2,
-      "title": "Zoe's Best Friend",
-      "topic": "дружба, характер",
-      "status": "Скоро"
+      "title": "Zoe's Hobbies",
+      "topic": "хобби и увлечения",
+      "status": "Готов",
+      "url": "s/46a422a3-af6c-4e04-9a8d-f3744fc5d4be/",
+      "summary": "Hobbies. Grammar: love, enjoy, don't mind, hate + -ing; adverbs of manner (well, badly, quickly, carefully). Speaking: talking about your hobbies."
      },
      {
       "n": 3,
       "title": "What Were You Doing, Leo?",
-      "topic": "история дружбы",
-      "status": "Скоро"
+      "topic": "события в прошлом, история-загадка",
+      "status": "Готов",
+      "url": "s/f5c8a52e-1e0a-4752-88b5-abe30bdc9a4d/",
+      "summary": "A mystery at the club. Grammar: Past Continuous (was/were + -ing), while and when. Speaking: what were you doing yesterday at five o'clock?"
      },
      {
       "n": 4,
-      "title": "Have You Ever Had a Pen Friend?",
-      "topic": "опыт",
-      "status": "Скоро"
+      "title": "Have You Ever…?",
+      "topic": "опыт и впечатления",
+      "status": "Готов",
+      "url": "s/0454adcf-4f67-4846-9bab-66a67c2c29df/",
+      "summary": "Experiences. Grammar: Present Perfect with ever, never, just, already, yet. Speaking: Have you ever…? interviews."
      },
      {
       "n": 5,
       "title": "Nova's Friendship Tips",
-      "topic": "советы",
-      "status": "Скоро"
+      "topic": "дружба, советы",
+      "status": "Готов",
+      "url": "s/5a78f404-12fd-4856-b8f6-de70898fd69d/",
+      "summary": "Friendship. Grammar: should / shouldn't for advice, have to / don't have to for rules and needs. Speaking: giving advice to a friend."
      },
      {
       "n": 6,
-      "title": "Media Club Review: Club Profile Page",
+      "title": "Our Club Profile Page",
       "topic": "Повторение + проект + награда модуля",
-      "status": "Скоро"
+      "status": "Готов",
+      "url": "s/c2f74eb6-a3a0-409e-b837-fee89c2ed7b8/",
+      "summary": "Module 1 review: questions, hobbies + -ing, adverbs, Past Continuous, Present Perfect, should / have to. Project: Club Profile Page. Module trophy «Значок клуба»."
      }
     ]
    },
    {
     "n": 2,
-    "title": "Tech Life",
+    "title": "Home and Food",
     "lessons": [
      {
       "n": 7,
-      "title": "Max's New Gadget",
-      "topic": "гаджеты",
-      "status": "Скоро"
+      "title": "Helping About the House",
+      "topic": "домашние дела, бытовая техника",
+      "status": "Готов",
+      "url": "s/4c4d0e92-eba3-4155-bee9-a67b3397a7ac/",
+      "summary": "Chores and home appliances. Grammar: have to / has to / don't have to. Speaking: my jobs at home."
      },
      {
       "n": 8,
-      "title": "Nova Will Help You",
-      "topic": "ИИ и будущее",
-      "status": "Скоро"
+      "title": "Max's New Flat",
+      "topic": "квартира, комнаты, мебель",
+      "status": "Готов",
+      "url": "s/50f04c18-c228-4b54-9bf5-01b15f82736e/",
+      "summary": "A new flat: rooms and furniture. Grammar: somebody, anything, nothing, somewhere, nowhere. Speaking: describe your home."
      },
      {
       "n": 9,
-      "title": "We're Going to Make a Vlog",
-      "topic": "планы",
-      "status": "Скоро"
+      "title": "At the Market",
+      "topic": "покупки на рынке, цены, вес",
+      "status": "Готов",
+      "url": "s/9fb1aff7-6585-494d-97b5-3c139be2c0f2/",
+      "summary": "Shopping at the market: prices and weight. Grammar: a few / a little, few / little; hundred, thousand. Speaking: buying food."
      },
      {
       "n": 10,
-      "title": "Screen Time: Too Much?",
-      "topic": "экранное время",
-      "status": "Скоро"
+      "title": "At the Café",
+      "topic": "в кафе: меню, заказ, оплата",
+      "status": "Готов",
+      "url": "s/826a6853-d930-43cd-b241-707c0607e02e/",
+      "summary": "At the café: the menu, ordering and paying. Grammar: articles with food and meals. Speaking: order a meal."
      },
      {
       "n": 11,
-      "title": "Stay Safe Online",
-      "topic": "безопасность",
-      "status": "Скоро"
+      "title": "Draniki and Fish and Chips",
+      "topic": "национальные блюда Беларуси и Британии, рецепт",
+      "status": "Готов",
+      "url": "s/3bcee642-1c91-4b92-b121-781b78fb79f4/",
+      "summary": "National dishes of Belarus and the UK, a recipe. Grammar: Present Simple Passive (is / are made, served). Writing: a recipe."
      },
      {
       "n": 12,
-      "title": "Media Club Review: Tech Review Video",
+      "title": "Nova's Cooking Party: Our Club Cookbook",
       "topic": "Повторение + проект + награда модуля",
-      "status": "Скоро"
+      "status": "Готов",
+      "url": "s/20344364-509f-4053-957f-7f435b4835ea/",
+      "summary": "Module 2 review. Revise have to, somebody / anything / nowhere, a few / a little, articles with food and is / are made. Project: Our Club Cookbook. Module trophy."
      }
     ]
    },
    {
     "n": 3,
-    "title": "Sport",
+    "title": "School, Books and Films",
     "lessons": [
      {
       "n": 13,
-      "title": "Zoe Runs Fast",
-      "topic": "виды спорта",
-      "status": "Скоро"
+      "title": "Bells and Breaks",
+      "topic": "школа, расписание, правила",
+      "status": "Готов",
+      "url": "s/99ff030d-cc2b-4a03-a004-4c0c2f7e2fa8/",
+      "summary": "School subjects, timetables and rules. Grammar: from … to; have to / don't have to / mustn't. Speaking: my school day."
      },
      {
       "n": 14,
-      "title": "The Big Match",
-      "topic": "матч",
-      "status": "Скоро"
+      "title": "Schools in Belarus and the UK",
+      "topic": "школы в Беларуси и Великобритании",
+      "status": "Готов",
+      "url": "s/39a6f94f-031b-40c4-a47e-9bc2b768898b/",
+      "summary": "Schools in Belarus and the UK. Grammar: comparatives with than; so and such. Speaking: compare two schools."
      },
      {
       "n": 15,
-      "title": "Have You Ever Tried Curling?",
-      "topic": "необычные виды спорта",
-      "status": "Скоро"
+      "title": "Let's Go to the Cinema!",
+      "topic": "кино: приглашение, согласие и отказ",
+      "status": "Готов",
+      "url": "s/8c52c721-5a11-4a68-a9aa-ae186e867046/",
+      "summary": "Going to the cinema: invite, accept and decline. Grammar: will vs be going to. Speaking: invite a friend."
      },
      {
       "n": 16,
-      "title": "Sport in the UK and the USA",
-      "topic": "спорт англоязычных стран",
-      "status": "Скоро"
+      "title": "A Book or a Film?",
+      "topic": "книги и фильмы: моё мнение",
+      "status": "Готов",
+      "url": "s/7f13c9e8-374b-4588-bb67-da8423f7546b/",
+      "summary": "Books and films: give your opinion. Grammar: Present Perfect vs Past Simple; because. Speaking: a book or a film?"
      },
      {
       "n": 17,
-      "title": "Leo's Match Report",
-      "topic": "репортаж",
-      "status": "Скоро"
+      "title": "Leo's Film Review",
+      "topic": "отзыв о фильме, герои",
+      "status": "Готов",
+      "url": "s/b36e8df9-fd52-490c-96e3-c791ba2de052/",
+      "summary": "Writing a film review and describing characters. Grammar: -ing / -ed adjectives (boring / bored). Writing: a film review."
      },
      {
       "n": 18,
-      "title": "Media Club Review: Club Sports News",
+      "title": "Our Club Review Page",
       "topic": "Повторение + проект + награда модуля",
-      "status": "Скоро"
+      "status": "Готов",
+      "url": "s/3a1138bb-e058-42b9-8186-2c760f32ec6a/",
+      "summary": "Module 3 review. Revise school rules, comparatives, will / going to, Present Perfect vs Past Simple and film reviews. Project: Our Club Review Page. Module trophy."
      }
     ]
    },
    {
     "n": 4,
-    "title": "Around the World",
+    "title": "Belarus, the World and Nature",
     "lessons": [
      {
       "n": 19,
-      "title": "Hello from London",
-      "topic": "Великобритания",
-      "status": "Скоро"
+      "title": "Belarus — My Fair Land",
+      "topic": "Беларусь: география, символы, достопримечательности",
+      "status": "Готов",
+      "url": "s/aea968c2-cec4-4968-a94b-67d2d31a6820/",
+      "summary": "Belarus: geography, symbols and sights (Mir Castle, Minsk, Lake Narach). Grammar: articles with geographical names. Speaking: my country."
      },
      {
       "n": 20,
-      "title": "Schools Around the World",
-      "topic": "школы мира",
-      "status": "Скоро"
+      "title": "Hello from London",
+      "topic": "Великобритания: география, символы, достопримечательности",
+      "status": "Готов",
+      "url": "s/c2a6cc8e-3e6d-47c6-8be3-c54a38631474/",
+      "summary": "The UK: geography, symbols and London sights. Grammar: hundred, thousand, million (nine million people, millions of tourists). Speaking: a tour of London."
      },
      {
       "n": 21,
-      "title": "Thanksgiving and Bonfire Night",
-      "topic": "традиции США и UK",
-      "status": "Скоро"
+      "title": "Nature Wonders",
+      "topic": "природа Беларуси и Великобритании",
+      "status": "Готов",
+      "url": "s/2c9c89e3-c3a2-4b54-83be-b4f32e1a8e3d/",
+      "summary": "Nature in Belarus and the UK: forests, lakes, mountains, animals. Grammar: irregular plurals (deer, fish, sheep, wolves, leaves, geese, mice)."
      },
      {
       "n": 22,
-      "title": "Nova Plans a School Exchange",
-      "topic": "школьный обмен",
-      "status": "Скоро"
+      "title": "Animals in Danger",
+      "topic": "животные в опасности, Красная книга, Беловежская пуща",
+      "status": "Готов",
+      "url": "s/0ca440e5-0b86-4196-a9d2-297e720f42e3/",
+      "summary": "Animals in danger, the Red Book and the bison of Belovezhskaya Pushcha. Grammar: Present Simple Passive (receptive: bison are protected) and should / shouldn't."
      },
      {
       "n": 23,
-      "title": "Our School: A Guide for Guests",
-      "topic": "моя школа для иностранцев",
-      "status": "Скоро"
+      "title": "A Guide to Belarus for Guests",
+      "topic": "путеводитель по Беларуси для гостей (медиация + письмо)",
+      "status": "Готов",
+      "url": "s/30156b05-c6d5-4c6b-bb0b-cdfb45eb467d/",
+      "summary": "A guest from England in Minsk: sights, food and travel tips. Grammar: tourist questions (special and alternative) and advice with can / should. Mediation and writing a guide."
      },
      {
       "n": 24,
+      "title": "Review: Our Belarus Guide",
+      "topic": "Повторение + проект + награда модуля",
+      "status": "Готов",
+      "url": "s/7cd7bbd7-58cd-469a-9d5c-00dd767624b5/",
+      "summary": "Module 4 review: Belarus, the UK and nature. Revise articles with places, big numbers, irregular plurals, passive (receptive) and should. Project: Our Belarus Guide. Module trophy."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Tech Life",
+    "lessons": [
+     {
+      "n": 25,
+      "title": "Max's New Gadget",
+      "topic": "гаджеты",
+      "status": "Готов",
+      "url": "s/4c209da5-3da0-419a-9ad8-d1b22632644d/",
+      "summary": "Gadgets. Grammar: articles a / an / the. Speaking: describe a gadget."
+     },
+     {
+      "n": 26,
+      "title": "Nova Will Help You",
+      "topic": "технологии будущего",
+      "status": "Готов",
+      "url": "s/82efb97a-adb3-4760-9b77-c9f5c369eba8/",
+      "summary": "Technology and the future. Grammar: will / won't for predictions. Speaking: the world in 2050."
+     },
+     {
+      "n": 27,
+      "title": "We're Going to Make a Vlog",
+      "topic": "влог, планы",
+      "status": "Готов",
+      "url": "s/ae97c04e-f034-4fea-b91a-5dcae38fdee9/",
+      "summary": "Making a vlog. Grammar: will vs be going to (plans, predictions with evidence, quick decisions). Writing: a vlog plan."
+     },
+     {
+      "n": 28,
+      "title": "Screen Time: Too Much?",
+      "topic": "экранное время",
+      "status": "Готов",
+      "url": "s/71b032e2-9922-4498-aa71-277355ce32e1/",
+      "summary": "Screen time. Grammar: quantifiers a few, a little, lots of, much, many. Reading: an article."
+     },
+     {
+      "n": 29,
+      "title": "Stay Safe Online",
+      "topic": "безопасность в интернете",
+      "status": "Готов",
+      "url": "s/a2a40bc4-30b3-4301-86e2-dfc886492d66/",
+      "summary": "Online safety. Grammar: should / shouldn't and imperatives (Do… / Don't…). Mediation: explain safety rules."
+     },
+     {
+      "n": 30,
+      "title": "Nova's Review: Tech Review Video",
+      "topic": "Повторение + проект + награда модуля",
+      "status": "Готов",
+      "url": "s/06a55b1b-89b8-4431-a2b5-a66e5383bbda/",
+      "summary": "Module 5 review. Revise articles, will / going to, quantifiers and should. Project: a Tech Review Video. Module trophy."
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Sport and Healthy Life",
+    "lessons": [
+     {
+      "n": 31,
+      "title": "Zoe Runs Fast",
+      "topic": "спорт, день спорта в школе",
+      "status": "Готов",
+      "url": "s/65e98a2a-227a-4e2c-9633-cc8cb703234c/",
+      "summary": "School sports day. Grammar: adverbs of manner (quickly, well, hard) and comparative adverbs (faster than, more carefully). Speaking: an interview with a champion."
+     },
+     {
+      "n": 32,
+      "title": "The Big Match",
+      "topic": "футбольный матч, репортаж",
+      "status": "Готов",
+      "url": "s/813a46cc-4c18-4597-823c-7030969be604/",
+      "summary": "A football match report. Grammar: Past Continuous and Past Simple with when and while. Writing: a match report."
+     },
+     {
+      "n": 33,
+      "title": "Have You Ever Tried Curling?",
+      "topic": "необычные виды спорта, зимний спорт",
+      "status": "Готов",
+      "url": "s/dc3fe845-bd3a-45b8-b30b-06e8ce0912bb/",
+      "summary": "Trying a new sport. Grammar: Present Perfect with ever / never / just / already, and Past Simple for details. Speaking: Have you ever…?"
+     },
+     {
+      "n": 34,
+      "title": "Sport in the UK and the USA",
+      "topic": "спорт в Великобритании и США: Уимблдон, крикет, бейсбол",
+      "status": "Готов",
+      "url": "s/f30d5be1-0ff4-44f7-bf31-e5b20ac20e05/",
+      "summary": "Sport in the UK and the USA: Wimbledon, cricket, baseball, the Super Bowl. Grammar: articles with names (the UK, the USA, but London, Wimbledon). Reading: a magazine article."
+     },
+     {
+      "n": 35,
+      "title": "Healthy Habits",
+      "topic": "здоровый образ жизни: сон, еда, вода, движение",
+      "status": "Готов",
+      "url": "s/d1084a74-432a-4663-84e7-1ac819edf52b/",
+      "summary": "Healthy habits: sleep, food, water and exercise. Grammar: should / shouldn't, have to / don't have to, How much…? / How many…? Writing: my healthy week plan."
+     },
+     {
+      "n": 36,
       "title": "Final Lesson: Level Test & Certificate (A2)",
       "topic": "Итоговый урок: тест уровня + сертификат",
-      "status": "Скоро"
+      "status": "Готов",
+      "url": "s/882cbc7b-4223-45d9-a596-ca14d2d32954/",
+      "summary": "End-of-year level test. Grammar: all grammar of Grade 6. Skills: listening, reading, grammar and vocabulary, writing, speaking, mediation. A2 certificate."
      }
     ]
    }
